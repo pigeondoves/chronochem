@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "QCFB: Quasimetric Causal Fiber Bundle Retrosynthesis Navigator"
+message: "If you use this software or the Lean 4 formalization, please cite it as below."
+type: software
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-26"
+authors:
+  - name: "QCFB Contributors"

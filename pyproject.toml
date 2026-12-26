@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qcfb-nav"
+version = "0.1.0"
+description = "Offline quasimetric causal fiber bundle retrosynthesis navigator backed by mmap .qcfb monoliths and Lean 4 verified IQE lemmas."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+encode = [
+    "torch>=2.1",
+    "transformers>=4.40",
+]
+chem = [
+    "rdkit",
+]
+
+[project.scripts]
+qcfb-nav = "qcfb.nav:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

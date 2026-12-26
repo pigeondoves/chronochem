@@ -1,0 +1,50 @@
+.TH QCFB-NAV 1 "2026-12-26" "QCFB v4" "User Commands"
+.SH NAME
+qcfb-nav \- offline quasimetric causal fiber bundle retrosynthesis navigator
+.SH SYNOPSIS
+.B qcfb-nav
+[\fB\-\-lang\fR \fIen|ru|zh\fR]
+[\fB\-\-bundle\fR \fIPATH\fR]
+[\fB\-\-from\fR \fISMILES\fR]
+[\fB\-\-to\fR \fISMILES\fR]
+[\fB\-\-prefilter\fR \fIK\fR]
+[\fB\-\-sb\fR \fIFLOAT\fR]
+[\fB\-\-sg\fR \fIFLOAT\fR]
+[\fB\-\-sh\fR \fIFLOAT\fR]
+[\fB\-\-top\fR \fINT\fR]
+[\fB\-\-stock\-only\fR]
+[\fB\-\-repl\fR]
+[\fB\-\-add\fR \fISMILES\fR [\fB\-\-stock\fR]]
+[\fB\-\-demo\fR]
+.SH DESCRIPTION
+.B qcfb-nav
+maps a self-contained binary
+.I .qcfb
+monolith via
+.BR mmap (2)
+to search stock precursors and intermediate retrosynthesis bridges
+using the sub-Riemannian bundle score:
+.I sb * dB + sg * dGamma + sh * hinge(Phi).
+By default it performs an exact full scan (\fB\-\-prefilter 0\fR).
+.SH IMPORTANT OPTIONS
+.TP
+.BR \-\-prefilter " " \fIK\fR
+Optional 2-stage top-K prefilter by base sphere distance \fIdB\fR before computing exact \fIdGamma + hinge\fR.
+Default is \fB0\fR (exact full scan over all molecules).
+.TP
+.BR \-\-repl
+Start interactive shell supporting slash commands:
+\fB/fast [K]\fR (default 2048), \fB/exact\fR, \fB/lang en|ru|zh\fR, \fB/top N\fR, \fB/help\fR, \fB/q\fR.
+.TP
+.BR \-\-lang " " \fIen|ru|zh\fR
+Select CLI language (defaults to system locale, falling back to \fBen\fR).
+.TP
+.BR \-\-add " " \fISMILES\fR " [" \fB\-\-stock\fR "]"
+Encode a new molecule and append it to \fI~/chem/user_atlas.jsonl\fR without rewriting the main monolith.
+.SH FILES
+.I ~/chem/bundle_v4_full.qcfb
+(default when present),
+.I ~/chem/user_atlas.jsonl
+(user sidecar index).
+.SH SEE ALSO
+.I README.md

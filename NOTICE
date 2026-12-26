@@ -1,0 +1,25 @@
+QCFB Data & Model Provenance
+============================
+
+Software code in this repository is licensed under the MIT License (see LICENSE).
+External datasets and pretrained models used to build optional offline artifacts
+remain subject to their respective licenses:
+
+- COCONUT (Natural Products Database, Dec 2026 release)
+  License: CC0 1.0 Universal
+  Source:  https://coconut.naturalproducts.net/download
+
+- Rhea (Expert-curated biochemical reactions, queried via SPARQL)
+  License: CC BY 4.0
+  Source:  https://www.rhea-db.org/ | https://sparql.rhea-db.org/
+
+- RetroRules v3.1.0 (Reaction templates derived from Rhea, MetaNetX, USPTO)
+  License: CC BY 4.0
+  Source:  https://retrorules.org/download
+
+- PaRoutes v1.0.0 (Retrosynthesis route benchmark n1)
+  DOI:     https://doi.org/10.5281/zenodo.6275421
+  Paper:   https://doi.org/10.1039/D2DD00015F
+
+- ibm-research/MoLFormer-XL-both-10pct (Frozen molecular encoder)
+  Source:  https://huggingface.co/ibm-research/MoLFormer-XL-both-10pct
