@@ -2,23 +2,23 @@
 
 # chronochem — 基于拟度量因果纤维丛的离线逆合成导航器 (QCFB)
 
-基于冻结的 `MoLFormer-XL` 嵌入、紧致骨架基流形球面 B (S^127)、化学计量/环境纤维 F (R^64)、双线性 Ehresmann 联络 Gamma(db, f) 与区间拟度量嵌入 (IQE) 的轻量离线逆合成导航器。核心时间不对称引理已在纯 Lean 4 中完成形式化验证 (`formal/iqe_asymmetry.lean`)。
+基于冻结的 `MoLFormer-XL` 嵌入、紧致骨架基流形球面 $B \in \mathbb{S}^{127}$、化学计量/环境纤维 $F \in \mathbb{R}^{64}$、双线性 Ehresmann 联络 $\Gamma(db, f)$ 与区间拟度量嵌入 (IQE) 的轻量离线逆合成导航器。核心时间不对称引理已在纯 Lean 4 中完成形式化验证 (`formal/iqe_asymmetry.lean`)。
 
 ## 已验证的 Lean 4 引理
-1. **包含锥（引理 1）：** d_k(u, v) = 0 当且仅当 I_k(u) subseteq I_k(v) — 用于防止宽区间塌缩的 anti-hub 正则项。
-2. **Hodge 上边缘分解（引理 2）：** d_IQE(u, v) - d_IQE(v, u) = Phi(u) - Phi(v)。
-3. **可逆性判据（引理 3）：** d_IQE(u, v) = d_IQE(v, u) 当且仅当 Phi(u) = Phi(v)。
-4. **路径伸缩相消（引理 4）：** 闭合环路总不对称度为 0；在开路径 c -> x -> a 上线性 Phi(x) 会相消，因此导航采用非线性因果锥惩罚项 `hinge = ReLU(Phi(c) - Phi(x)) + ReLU(Phi(x) - Phi(a))`。
+1. **包含锥（引理 1）：** $d_k(u, v) = 0$ 当且仅当 $I_k(u) \subseteq I_k(v)$ — 用于防止宽区间塌缩的 anti-hub 正则项。
+2. **Hodge 上边缘分解（引理 2）：** $d_{\mathrm{IQE}}(u, v) - d_{\mathrm{IQE}}(v, u) = \Phi(u) - \Phi(v)$。
+3. **可逆性判据（引理 3）：** $d_{\mathrm{IQE}}(u, v) = d_{\mathrm{IQE}}(v, u)$ 当且仅当 $\Phi(u) = \Phi(v)$。
+4. **路径伸缩相消（引理 4）：** 闭合环路总不对称度为 0；在开路径 $c \to x \to a$ 上线性 $\Phi(x)$ 会相消，因此导航采用非线性因果锥惩罚项 $\mathrm{hinge}(x) = \mathrm{ReLU}(\Phi(c) - \Phi(x)) + \mathrm{ReLU}(\Phi(x) - \Phi(a))$。
 
 ## 基准测试（120 条未见 PaRoutes n1 两步真实路径，候选池=1650）
 
-| 模型 | USPTO `fwd<rev` | AUC | `Phi(a>b>c)` (vs rev) | R@1 | R@5 | R@10 | MRR (`med`) |
+| 模型 | USPTO `fwd<rev` | AUC | $\Phi(a > b > c)$ (vs rev) | R@1 | R@5 | R@10 | MRR (`med`) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | `v2` (基线) | 57.7% | 0.8851 | 28.3% (10.0%) | 45.0% | 75.0% | 81.7% | 0.5858 (2) |
 | `v3` (解冻 B) | 76.0% | **0.9263** | 49.2% (5.0%) | 45.0% | 70.8% | 78.3% | 0.5735 (2) |
 | **`v4` (冻结 B + Gamma/Phi)** | **76.0%** | 0.9196 | **55.8%** (5.0%) | **48.3%** | **76.7%** | **81.7%** | **0.6081 (2)** |
 
-Lean 4 恒等式在 `float32` 下的最大误差：`L2_err = 2.38e-06`，`L4_drift = 1.91e-06`。
+Lean 4 恒等式在 `float32` 下的最大误差：$L_2\text{-err} = 2.38 \times 10^{-6}$，$L_4\text{-drift} = 1.91 \times 10^{-6}$。
 
 ## 离线单体文件 (`bundle_v4_full.qcfb`)
 - 包含 **144,140** 个规范化分子（**13,645** 个原料库分子），体积 **65.6 MB**，`mmap` 零拷贝读取，图谱内检索无需 SQLite 与 PyTorch。

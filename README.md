@@ -17,23 +17,23 @@ tags:
 
 # chronochem — Quasimetric Causal Fiber Bundle Retrosynthesis Navigator (QCFB)
 
-A compact offline retrosynthesis navigator built on frozen `MoLFormer-XL` embeddings, a compact base scaffold sphere B (S^127), a stoichiometric/environment fiber F (R^64), a bilinear Ehresmann connection Gamma(db, f), and an Interval Quasimetric Embedding (IQE) with core asymmetry lemmas formally verified in pure Lean 4 (`formal/iqe_asymmetry.lean`).
+A compact offline retrosynthesis navigator built on frozen `MoLFormer-XL` embeddings, a compact base scaffold sphere $B \in \mathbb{S}^{127}$, a stoichiometric/environment fiber $F \in \mathbb{R}^{64}$, a bilinear Ehresmann connection $\Gamma(db, f)$, and an Interval Quasimetric Embedding (IQE) with core asymmetry lemmas formally verified in pure Lean 4 (`formal/iqe_asymmetry.lean`).
 
 ## Verified Lean 4 Lemmas
-1. **Inclusion cone (Lemma 1):** d_k(u, v) = 0 iff I_k(u) subseteq I_k(v) — motivates anti-hub interval-width regularization.
-2. **Hodge coboundary (Lemma 2):** d_IQE(u, v) - d_IQE(v, u) = Phi(u) - Phi(v).
-3. **Reversibility criterion (Lemma 3):** d_IQE(u, v) = d_IQE(v, u) iff Phi(u) = Phi(v).
-4. **Path telescoping (Lemma 4):** closed cycles have zero total asymmetry; on open paths c -> x -> a linear Phi(x) cancels out, so navigation uses the nonlinear cone penalty `hinge = ReLU(Phi(c) - Phi(x)) + ReLU(Phi(x) - Phi(a))`.
+1. **Inclusion cone (Lemma 1):** $d_k(u, v) = 0 \iff I_k(u) \subseteq I_k(v)$ — motivates anti-hub interval-width regularization.
+2. **Hodge coboundary (Lemma 2):** $d_{\mathrm{IQE}}(u, v) - d_{\mathrm{IQE}}(v, u) = \Phi(u) - \Phi(v)$.
+3. **Reversibility criterion (Lemma 3):** $d_{\mathrm{IQE}}(u, v) = d_{\mathrm{IQE}}(v, u) \iff \Phi(u) = \Phi(v)$.
+4. **Path telescoping (Lemma 4):** closed cycles have zero total asymmetry; on open paths $c \to x \to a$ linear $\Phi(x)$ cancels out, so navigation uses the nonlinear cone penalty $\mathrm{hinge}(x) = \mathrm{ReLU}(\Phi(c) - \Phi(x)) + \mathrm{ReLU}(\Phi(x) - \Phi(a))$.
 
 ## Benchmarks (120 unseen 2-step PaRoutes n1 trees, pool=1650)
 
-| Model | USPTO `fwd<rev` | AUC | `Phi(a>b>c)` (vs rev) | R@1 | R@5 | R@10 | MRR (`med`) |
+| Model | USPTO `fwd<rev` | AUC | $\Phi(a > b > c)$ (vs rev) | R@1 | R@5 | R@10 | MRR (`med`) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | `v2` (baseline) | 57.7% | 0.8851 | 28.3% (10.0%) | 45.0% | 75.0% | 81.7% | 0.5858 (2) |
 | `v3` (unfrozen B) | 76.0% | **0.9263** | 49.2% (5.0%) | 45.0% | 70.8% | 78.3% | 0.5735 (2) |
 | **`v4` (frozen B + Gamma/Phi)** | **76.0%** | 0.9196 | **55.8%** (5.0%) | **48.3%** | **76.7%** | **81.7%** | **0.6081 (2)** |
 
-Live `float32` Lean 4 residuals: `L2_err = 2.38e-06`, `L4_drift = 1.91e-06`.
+Live `float32` Lean 4 residuals: $L_2\text{-err} = 2.38 \times 10^{-6}$, $L_4\text{-drift} = 1.91 \times 10^{-6}$.
 
 ## Offline Monolith (`bundle_v4_full.qcfb`)
 - **144,140** canonical molecules (**13,645** stock), **65.6 MB** self-contained binary `.qcfb` (`mmap`, zero SQLite/PyTorch at query time).
