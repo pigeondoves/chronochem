@@ -21,10 +21,16 @@
 Точность тождеств Lean 4 в `float32`: $L_2\text{-err} = 2.38 \times 10^{-6}$, $L_4\text{-drift} = 1.91 \times 10^{-6}$.
 
 ## Оффлайн-монолит (`bundle_v4_full.qcfb`)
+
+[assets/01_overview_ru.png]
 - **144 140** канонических молекул (**13 645** стоковых), **65.6 MB** в едином бинарном `.qcfb` (`mmap`, без SQLite и PyTorch при поиске).
 - Скачивается из [GitHub Releases](https://github.com/pigeondoves/chronochem/releases/tag/v0.1.0) или [Hugging Face](https://huggingface.co/dimpablo/chronochem) с проверкой по `SHA256SUMS`.
 
 ## Быстрый старт
+
+[assets/02_demo_ru.png]
+
+[assets/04_bridge_ru.png]
 
     pip install -e .
     qcfb-nav --lang ru --bundle /path/to/bundle_v4_full.qcfb --demo

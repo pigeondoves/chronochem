@@ -394,11 +394,11 @@ def main():
     if not args.src and not args.dst and not args.demo:
         print(f"{tr['title']} | {os.path.basename(args.bundle)} ({sz_mb:.2f} MB) | N={m.N} | {tr['stock_lbl']}={int(m.is_stock.sum())} | RDKit={HAS_RDKIT}")
         print(f"\n{tr['examples']}")
-        print(f"  qcfb-nav --lang {args.lang} --demo")
-        print(f"  qcfb-nav --lang {args.lang} --prefilter 2048 --to 'BrCCCCCCOCCCCC#Cc1cnccn1'")
-        print(f"  qcfb-nav --lang {args.lang} --from 'OCCCCO' --to 'BrCCCCCCOCCCCC#Cc1cnccn1'")
-        print(f"  qcfb-nav --lang {args.lang} --repl")
-        print(f"  qcfb-nav --lang {args.lang} --add 'CC(=O)Oc1ccccc1C(=O)O' --stock")
+        print(f"  chronochem --lang {args.lang} --demo")
+        print(f"  chronochem --lang {args.lang} --prefilter 2048 --to 'BrCCCCCCOCCCCC#Cc1cnccn1'")
+        print(f"  chronochem --lang {args.lang} --from 'OCCCCO' --to 'BrCCCCCCOCCCCC#Cc1cnccn1'")
+        print(f"  chronochem --lang {args.lang} --repl")
+        print(f"  chronochem --lang {args.lang} --add 'CC(=O)Oc1ccccc1C(=O)O' --stock")
         m.close()
         return
 
