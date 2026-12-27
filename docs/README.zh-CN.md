@@ -45,3 +45,10 @@ Lean 4 恒等式在 `float32` 下的最大误差：$L_2\text{-err} = 2.38 \times
 
 
 说明：原创代码与模型产物采用 BSL 1.1（`BUSL-1.1`），并将于 `2030-12-27` 转为 `Apache-2.0`。此前以 MIT 发布的版本仍遵循 MIT；第三方数据集保留原许可证（见 `NOTICE`）。
+
+## 参与贡献与联系方式
+
+欢迎参与贡献、合作交流，或咨询 BSL 1.1 商业授权：
+
+- **Telegram:** [@pigeondoves](https://t.me/pigeondoves)
+- **Email:** [dimpablo@yandex.ru](mailto:dimpablo@yandex.ru)

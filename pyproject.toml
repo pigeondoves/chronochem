@@ -3,6 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
+authors = [{ name = "pigeondoves / dimpablo", email = "dimpablo@yandex.ru" }]
 name = "qcfb-nav"
 version = "0.1.0"
 description = "Offline quasimetric causal fiber bundle retrosynthesis navigator backed by mmap .qcfb monoliths and Lean 4 verified IQE lemmas."

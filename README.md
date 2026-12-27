@@ -67,3 +67,10 @@ For sub-second interactive queries (same top-3 hits in our test: ~1.59 s bridge 
 
 ## License & Provenance
 Code is released under the Business Source License 1.1 (`BUSL-1.1`) (`LICENSE`). Dataset and model attributions are documented in `NOTICE`.
+
+## Contributing & Contact
+
+Interested in contributing, collaborating, or commercial licensing under BSL 1.1?
+
+- **Telegram:** [@pigeondoves](https://t.me/pigeondoves)
+- **Email:** [dimpablo@yandex.ru](mailto:dimpablo@yandex.ru)
