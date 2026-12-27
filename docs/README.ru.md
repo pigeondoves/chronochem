@@ -22,30 +22,30 @@
 
 ## Оффлайн-монолит (`bundle_v4_full.qcfb`)
 
-[assets/01_overview_ru.png]
+![chronochem обзор монолита](assets/01_overview_ru.png)
 - **144 140** канонических молекул (**13 645** стоковых), **65.6 MB** в едином бинарном `.qcfb` (`mmap`, без SQLite и PyTorch при поиске).
 - Скачивается из [GitHub Releases](https://github.com/pigeondoves/chronochem/releases/tag/v0.1.0) или [Hugging Face](https://huggingface.co/dimpablo/chronochem) с проверкой по `SHA256SUMS`.
 
 ## Быстрый старт
 
-[assets/02_demo_ru.png]
+![chronochem демо](assets/02_demo_ru.png)
 
-[assets/04_bridge_ru.png]
+![chronochem поиск моста](assets/04_bridge_ru.png)
 
     pip install -e .
-    qcfb-nav --lang ru --bundle /path/to/bundle_v4_full.qcfb --demo
-    qcfb-nav --lang ru --to 'BrCCCCCCOCCCCC#Cc1cnccn1'
-    qcfb-nav --lang ru --from 'OCCCCO' --to 'BrCCCCCCOCCCCC#Cc1cnccn1' --sb 2.0 --sg 0.5 --sh 0.25
-    qcfb-nav --lang ru --add 'CC(=O)Oc1ccccc1C(=O)O' --stock
+    chronochem --lang ru --bundle /path/to/bundle_v4_full.qcfb --demo
+    chronochem --lang ru --to 'BrCCCCCCOCCCCC#Cc1cnccn1'
+    chronochem --lang ru --from 'OCCCCO' --to 'BrCCCCCCOCCCCC#Cc1cnccn1' --sb 2.0 --sg 0.5 --sh 0.25
+    chronochem --lang ru --add 'CC(=O)Oc1ccccc1C(=O)O' --stock
 
 ## Точный режим vs опциональный предфильтр (важно)
 
-[assets/03_stock_ru.png]
+![chronochem поиск стока с prefilter 2048](assets/03_stock_ru.png)
 По умолчанию `qcfb-nav` делает **честный полный проход** (`--prefilter 0`) по всем 144k молекулам.
 Для быстрого интерактивного отклика (~1.59 с мост / ~0.59 с поиск стока при том же топ-3) включайте 2-ступенчатый предфильтр явно:
 
-    qcfb-nav --lang ru --prefilter 2048 --from 'OCCCCO' --to 'BrCCCCCCOCCCCC#Cc1cnccn1'
-    qcfb-nav --lang ru --repl
+    chronochem --lang ru --prefilter 2048 --from 'OCCCCO' --to 'BrCCCCCCOCCCCC#Cc1cnccn1'
+    chronochem --lang ru --repl
     # Внутри --repl: /fast [K] | /exact | /lang en|ru|zh | /top N | /help | /q
 
 ## Лицензия и источники

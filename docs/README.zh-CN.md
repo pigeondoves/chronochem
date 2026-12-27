@@ -27,17 +27,17 @@ Lean 4 恒等式在 `float32` 下的最大误差：$L_2\text{-err} = 2.38 \times
 ## 快速开始
 
     pip install -e .
-    qcfb-nav --lang zh --bundle /path/to/bundle_v4_full.qcfb --demo
-    qcfb-nav --lang zh --to 'BrCCCCCCOCCCCC#Cc1cnccn1'
-    qcfb-nav --lang zh --from 'OCCCCO' --to 'BrCCCCCCOCCCCC#Cc1cnccn1' --sb 2.0 --sg 0.5 --sh 0.25
-    qcfb-nav --lang zh --add 'CC(=O)Oc1ccccc1C(=O)O' --stock
+    chronochem --lang zh --bundle /path/to/bundle_v4_full.qcfb --demo
+    chronochem --lang zh --to 'BrCCCCCCOCCCCC#Cc1cnccn1'
+    chronochem --lang zh --from 'OCCCCO' --to 'BrCCCCCCOCCCCC#Cc1cnccn1' --sb 2.0 --sg 0.5 --sh 0.25
+    chronochem --lang zh --add 'CC(=O)Oc1ccccc1C(=O)O' --stock
 
 ## 精确全扫与可选两阶段预筛（重要）
 默认情况下，`qcfb-nav` 对图谱中的全部 144k 分子执行 **精确全扫** (`--prefilter 0`)。
 如需亚秒级交互响应（在相同 top-3 结果下桥接约 1.59 s / 原料检索约 0.59 s），可显式开启：
 
-    qcfb-nav --lang zh --prefilter 2048 --from 'OCCCCO' --to 'BrCCCCCCOCCCCC#Cc1cnccn1'
-    qcfb-nav --lang zh --repl
+    chronochem --lang zh --prefilter 2048 --from 'OCCCCO' --to 'BrCCCCCCOCCCCC#Cc1cnccn1'
+    chronochem --lang zh --repl
     # 交互命令: /fast [K] | /exact | /lang en|ru|zh | /top N | /help | /q
 
 ## 许可与数据来源

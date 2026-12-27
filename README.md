@@ -37,30 +37,30 @@ Live `float32` Lean 4 residuals: $L_2\text{-err} = 2.38 \times 10^{-6}$, $L_4\te
 
 ## Offline Monolith (`bundle_v4_full.qcfb`)
 
-[docs/assets/01_overview_en.png]
+![chronochem monolith overview](docs/assets/01_overview_en.png)
 - **144,140** canonical molecules (**13,645** stock), **65.6 MB** self-contained binary `.qcfb` (`mmap`, zero SQLite/PyTorch at query time).
 - Download from [GitHub Releases](https://github.com/pigeondoves/chronochem/releases/tag/v0.1.0) or [Hugging Face](https://huggingface.co/dimpablo/chronochem) and verify with `SHA256SUMS`.
 
 ## Quick Start
 
-[docs/assets/02_demo_en.png]
+![chronochem live demo](docs/assets/02_demo_en.png)
 
-[docs/assets/04_bridge_en.png]
+![chronochem bridge search](docs/assets/04_bridge_en.png)
 
     pip install -e .
-    qcfb-nav --lang en --bundle /path/to/bundle_v4_full.qcfb --demo
-    qcfb-nav --lang en --to 'BrCCCCCCOCCCCC#Cc1cnccn1'
-    qcfb-nav --lang en --from 'OCCCCO' --to 'BrCCCCCCOCCCCC#Cc1cnccn1' --sb 2.0 --sg 0.5 --sh 0.25
-    qcfb-nav --lang en --add 'CC(=O)Oc1ccccc1C(=O)O' --stock
+    chronochem --lang en --bundle /path/to/bundle_v4_full.qcfb --demo
+    chronochem --lang en --to 'BrCCCCCCOCCCCC#Cc1cnccn1'
+    chronochem --lang en --from 'OCCCCO' --to 'BrCCCCCCOCCCCC#Cc1cnccn1' --sb 2.0 --sg 0.5 --sh 0.25
+    chronochem --lang en --add 'CC(=O)Oc1ccccc1C(=O)O' --stock
 
 ## Exact Full Scan vs Optional 2-Stage Prefilter (Important)
 
-[docs/assets/03_stock_en.png]
+![chronochem stock search with prefilter 2048](docs/assets/03_stock_en.png)
 By default, `qcfb-nav` performs an **exact full scan** (`--prefilter 0`) across all 144k molecules.
 For sub-second interactive queries (same top-3 hits in our test: ~1.59 s bridge / ~0.59 s stock), opt in explicitly:
 
-    qcfb-nav --lang en --prefilter 2048 --from 'OCCCCO' --to 'BrCCCCCCOCCCCC#Cc1cnccn1'
-    qcfb-nav --lang en --repl
+    chronochem --lang en --prefilter 2048 --from 'OCCCCO' --to 'BrCCCCCCOCCCCC#Cc1cnccn1'
+    chronochem --lang en --repl
     # Inside --repl: /fast [K] | /exact | /lang en|ru|zh | /top N | /help | /q
 
 ## License & Provenance
