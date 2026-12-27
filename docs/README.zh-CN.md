@@ -1,6 +1,6 @@
 [English](../README.md) | [Русский](README.ru.md) | **简体中文**
 
-# QCFB — 基于拟度量因果纤维丛的离线逆合成导航器
+# chronochem — 基于拟度量因果纤维丛的离线逆合成导航器 (QCFB)
 
 基于冻结的 MoLFormer-XL 嵌入、紧致骨架基流形球面 B (S^127)、化学计量/环境纤维 F (R^64)、
 双线性 Ehresmann 联络 Gamma(db, f) 与区间拟度量嵌入 (IQE) 的轻量离线逆合成导航器。

@@ -1,6 +1,6 @@
 **English** | [Русский](docs/README.ru.md) | [简体中文](docs/README.zh-CN.md)
 
-# QCFB — Quasimetric Causal Fiber Bundle Retrosynthesis Navigator
+# chronochem — Quasimetric Causal Fiber Bundle Retrosynthesis Navigator (QCFB)
 
 A compact offline retrosynthesis navigator built on frozen MoLFormer-XL embeddings,
 a compact base scaffold sphere B (S^127), a stoichiometric/environment fiber F (R^64),
