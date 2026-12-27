@@ -24,6 +24,7 @@ chem = [
 ]
 
 [project.scripts]
+chronochem = "qcfb.nav:main"
 qcfb-nav = "qcfb.nav:main"
 
 [tool.setuptools.packages.find]
