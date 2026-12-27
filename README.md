@@ -1,5 +1,7 @@
 ---
-license: mit
+license: other
+license_name: bsl-1.1
+license_link: LICENSE
 language:
   - en
   - ru
@@ -64,4 +66,4 @@ For sub-second interactive queries (same top-3 hits in our test: ~1.59 s bridge 
     # Inside --repl: /fast [K] | /exact | /lang en|ru|zh | /top N | /help | /q
 
 ## License & Provenance
-Code is released under the MIT License (`LICENSE`). Dataset and model attributions are documented in `NOTICE`.
+Code is released under the Business Source License 1.1 (`BUSL-1.1`) (`LICENSE`). Dataset and model attributions are documented in `NOTICE`.

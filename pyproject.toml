@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Offline quasimetric causal fiber bundle retrosynthesis navigator backed by mmap .qcfb monoliths and Lean 4 verified IQE lemmas."
 readme = "README.md"
 requires-python = ">=3.10"
-license = "MIT"
+license = "BUSL-1.1"
 license-files = ["LICENSE", "NOTICE"]
 dependencies = [
     "numpy>=1.24",
