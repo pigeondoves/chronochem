@@ -74,3 +74,19 @@ Interested in contributing, collaborating, or commercial licensing under BSL 1.1
 
 - **Telegram:** [@pigeondoves](https://t.me/pigeondoves)
 - **Email:** [dimpablo@yandex.ru](mailto:dimpablo@yandex.ru)
+
+## chronoshelf: Vulkan RADV, 3-Layer Shelf & `--helpAI`
+
+Experimental local workflow combining `chronoshelf.py`, `hardcode_audit.py` (with explicit blind-spot reporting), balanced `vk_spirits/rr_fg_index.json` (`rhea` / `metanetx` / `uspto`), and pure-C Vulkan compute shaders (`vk_spirits/`):
+
+- **Stage 1 (`qcfb_score.comp`, 3,424 B):** 144,140 exact molecules (`B + hinge(Phi)`) in **10.39 ms** (`13.88 M mol/s`); 4 async compute queues (576,560 evals) in **26.76 ms** (`21.55 M mol/s`), `max|gpu-cpu| = 1.91e-06`.
+- **Stage 2 (`qcfb_v4_tiled.comp`, 5,080 B):** exact bilinear Ehresmann defect `dG1 + dG2` on `K = 4,096` in **250.15 ms** (vs **822.75 ms** CPU NumPy, **3.29x faster**), `max|dG_gpu - dG_cpu| = 1.43e-06`, `top5_match = True`.
+- **Strict lookup contract:** exact matches auto-accept (`[OK | source]`); partial SQLite `LIKE` matches always show `1..5` choices; unresolved names always emit `[?]` even in non-TTY pipe mode.
+
+![chronoshelf audit and RADV RAVEN demo](docs/assets/01_audit_demo.png)
+
+![chronoshelf helpAI automation guide](docs/assets/02_help_ai.png)
+
+![chronoshelf strict lookup and pipe contract](docs/assets/03_pipe_contract.png)
+
+Key references: IQE (`10.48550/arXiv.2211.15120`), PaRoutes (`10.1039/D2DD00015F`), RetroRules 2026 (`10.1093/nar/gkaf1261`), Gao et al. (`10.1021/acscentsci.8b00357`), ORD (`10.1021/jacs.1c09820`).

@@ -52,3 +52,16 @@ Lean 4 恒等式在 `float32` 下的最大误差：$L_2\text{-err} = 2.38 \times
 
 - **Telegram:** [@pigeondoves](https://t.me/pigeondoves)
 - **Email:** [dimpablo@yandex.ru](mailto:dimpablo@yandex.ru)
+
+## chronoshelf：Vulkan RADV、三层试剂架与 `--helpAI`
+
+集成 `chronoshelf.py`、`hardcode_audit.py`（显式盲区审计）、均衡索引 `vk_spirits/rr_fg_index.json`（`rhea` / `metanetx` / `uspto`）及纯 C Vulkan 计算着色器（`vk_spirits/`）：
+
+- **Stage 1 (`qcfb_score.comp`, 3,424 B)：** `144,140` 分子全扫 **10.39 ms**；4 异步计算队列 **26.76 ms**（`max|gpu-cpu| = 1.91e-06`）。
+- **Stage 2 (`qcfb_v4_tiled.comp`, 5,080 B)：** `K = 4,096` 精确 `dG1 + dG2` **250.15 ms**（较 NumPy **3.29×** 加速，`max|gpu-cpu| = 1.43e-06`）。
+
+![chronoshelf audit and RADV RAVEN demo](assets/01_audit_demo.png)
+
+![chronoshelf helpAI automation guide](assets/02_help_ai.png)
+
+![chronoshelf strict lookup and pipe contract](assets/03_pipe_contract.png)

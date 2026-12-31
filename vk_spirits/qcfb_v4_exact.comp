@@ -1,0 +1,94 @@
+#version 450
+layout(local_size_x = 64, local_size_y = 1, local_size_z = 1) in;
+
+layout(std430, binding = 0) readonly buffer BaseBuf   { uint B_u32[]; };
+layout(std430, binding = 1) readonly buffer FiberBuf  { uint F_u32[]; };
+layout(std430, binding = 2) readonly buffer PhiBuf    { uint P_u32[]; };
+layout(std430, binding = 3) readonly buffer WgBuf     { float Wg[]; };
+layout(std430, binding = 4) readonly buffer TmpSrcBuf { float tmp_src[]; };
+layout(std430, binding = 5) readonly buffer QBuf      { float Q[]; };
+layout(std430, binding = 6) writeonly buffer OutBuf   { float scores[]; };
+
+layout(push_constant) uniform PC {
+    uint start_idx;
+    uint count;
+    uint use_wg;   // 1 = full exact dG1+dG2, 0 = fast dB+hinge
+    uint pad;
+} pc;
+
+// Q layout: bs[128], bt[128], fs[64], ft[64], bg[64], ps, pt, sb, sg, sh
+void main() {
+    uint lid = gl_GlobalInvocationID.x;
+    if (lid >= pc.count) return;
+    uint idx = pc.start_idx + lid;
+
+    uint b_off = idx * 64u;
+    uint f_off = idx * 32u;
+
+    float db1[128];
+    float db2[128];
+    float s1 = 0.0;
+    float s2 = 0.0;
+    for (uint k = 0u; k < 64u; ++k) {
+        vec2 v = unpackHalf2x16(B_u32[b_off + k]);
+        uint i0 = k * 2u;
+        float d1a = v.x - Q[i0];
+        float d1b = v.y - Q[i0 + 1u];
+        db1[i0] = d1a; db1[i0 + 1u] = d1b;
+        s1 += d1a * d1a + d1b * d1b;
+
+        float d2a = Q[128u + i0] - v.x;
+        float d2b = Q[128u + i0 + 1u] - v.y;
+        db2[i0] = d2a; db2[i0 + 1u] = d2b;
+        s2 += d2a * d2a + d2b * d2b;
+    }
+    float dB = sqrt(s1) + sqrt(s2);
+
+    vec2 ph2 = unpackHalf2x16(P_u32[idx >> 1u]);
+    float phi_x = ((idx & 1u) == 0u) ? ph2.x : ph2.y;
+    float ps = Q[448u];
+    float pt = Q[449u];
+    float sb = Q[450u];
+    float sg = Q[451u];
+    float sh = Q[452u];
+    float hinge = max(0.0, ps - phi_x) + max(0.0, phi_x - pt);
+
+    float dG = 0.0;
+    if (pc.use_wg != 0u) {
+        float fx[64];
+        for (uint k = 0u; k < 32u; ++k) {
+            vec2 fv = unpackHalf2x16(F_u32[f_off + k]);
+            fx[k * 2u] = fv.x;
+            fx[k * 2u + 1u] = fv.y;
+        }
+        float dg1_sq = 0.0;
+        float dg2_sq = 0.0;
+        for (uint o = 0u; o < 64u; ++o) {
+            float bg_o = Q[384u + o];
+            uint t_base = o * 128u;
+            uint w_base = o * 8192u; // 128 * 64
+            float g1 = bg_o;
+            float g2 = bg_o;
+            for (uint i = 0u; i < 128u; ++i) {
+                float d1i = db1[i];
+                float d2i = db2[i];
+                g1 += d1i * tmp_src[t_base + i];
+                uint wi = w_base + i * 64u;
+                float acc = 0.0;
+                for (uint j = 0u; j < 64u; ++j) {
+                    acc += Wg[wi + j] * fx[j];
+                }
+                g2 += d2i * acc;
+            }
+            float fs_o = Q[256u + o];
+            float ft_o = Q[320u + o];
+            float e1 = (fx[o] - fs_o) - 0.1 * g1;
+            float e2 = (ft_o - fx[o]) - 0.1 * g2;
+            dg1_sq += e1 * e1;
+            dg2_sq += e2 * e2;
+        }
+        dG = sqrt(dg1_sq) + sqrt(dg2_sq);
+    }
+
+    scores[idx] = sb * dB + sg * dG + sh * hinge;
+}

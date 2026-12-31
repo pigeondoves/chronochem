@@ -60,3 +60,19 @@
 
 - **Telegram:** [@pigeondoves](https://t.me/pigeondoves)
 - **Email:** [dimpablo@yandex.ru](mailto:dimpablo@yandex.ru)
+
+## chronoshelf: Vulkan RADV, 3-слойная полка и `--helpAI`
+
+Новый локальный контур (`chronoshelf.py`, `hardcode_audit.py` с явным блоком слепых пятен, сбалансированный `vk_spirits/rr_fg_index.json` по `rhea` / `metanetx` / `uspto` и compute-шейдеры на чистом C в `vk_spirits/`):
+
+- **Stage 1 (`qcfb_score.comp`, 3 424 B):** все `144 140` молекул (`B + hinge(Phi)`) за **10.39 ms** (`13.88 M mol/s`); 4 async compute-очереди (`576 560` оценок) за **26.76 ms** (`21.55 M mol/s`), `max|gpu-cpu| = 1.91e-06`.
+- **Stage 2 (`qcfb_v4_tiled.comp`, 5 080 B):** точный билинейный `dG1 + dG2` по `K = 4096` за **250.15 ms** (против **822.75 ms** на CPU NumPy, **в 3.29× быстрее**), `max|dG_gpu - dG_cpu| = 1.43e-06`, `top5_match = True`.
+- **Строгий контракт поиска:** автопринятие только при точном совпадении (`[OK | source]`), частичные `LIKE`-совпадения выводят список `1..5`, а отсутствие имени всегда печатает `[?]` даже в pipe-режиме.
+
+![chronoshelf аудит и RADV RAVEN демо](assets/01_audit_demo.png)
+
+![chronoshelf helpAI справка](assets/02_help_ai.png)
+
+![chronoshelf строгий поиск и pipe-контракт](assets/03_pipe_contract.png)
+
+DOI: IQE (`10.48550/arXiv.2211.15120`), PaRoutes (`10.1039/D2DD00015F`), RetroRules 2026 (`10.1093/nar/gkaf1261`), Gao et al. (`10.1021/acscentsci.8b00357`), ORD (`10.1021/jacs.1c09820`).

@@ -1,0 +1,4429 @@
+{
+  "meta": {
+    "scanned": 120000,
+    "rhea_meta_count": 19005,
+    "signatures_kept": 132
+  },
+  "buckets": {
+    "rearr:alkene+carbonyl": {
+      "count": 15988,
+      "sources": {
+        "rhea": 8405,
+        "metanetx": 6962,
+        "uspto": 621
+      },
+      "top_ecs": [
+        "1.14.15.33",
+        "2.5.1",
+        "1.21.3.6",
+        "5.4.4.7"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-06DA3C-FB1DBF-D6BF06",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:52644",
+          "eq": "D-xylono-1,4-lactone 5-phosphate + H2O = 5-phospho-D-xylonate + H(+)"
+        },
+        {
+          "tid": "RR:03-1BC60B-29C4A1-C9CC38",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[O;H0:1]=[P;H0:2](-[O;H1:3])(-[O;H0:4]-[C;H2:5]-[C;H1:6]=[C;H0:7](-[C;H2:8]-[C;H2:9]-[C;H1"
+        },
+        {
+          "tid": "RR:03-491500-8E2C77-47E809",
+          "src": "metanetx",
+          "rcnt": 5,
+          "smarts": "[O;H0:1]=[C;H0:2](-[C;H1:3]=[O;H0:4])-[c;H0:5]>>[O;H0:1]=[C;H0:2](-[C;H2:3]-[O;H1:4])-[c;H"
+        },
+        {
+          "tid": "RR:03-8E2C77-491500-D10C4E",
+          "src": "metanetx",
+          "rcnt": 5,
+          "smarts": "[O;H0:1]=[C;H0:2](-[C;H2:3]-[O;H1:4])-[c;H0:5]>>[O;H0:1]=[C;H0:2](-[C;H1:3]=[O;H0:4])-[c;H"
+        }
+      ]
+    },
+    "rearr:amide+amine": {
+      "count": 10130,
+      "sources": {
+        "rhea": 3221,
+        "metanetx": 4100,
+        "uspto": 2809
+      },
+      "top_ecs": [
+        "3.4.16.4",
+        "3.4.21.39",
+        "2.7.1.130",
+        "2.4.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-E4CE97-3BE11B-C27202",
+          "src": "rhea",
+          "rcnt": 6,
+          "rhea": "RHEA:59608",
+          "eq": "beta-alanyl-L-lysine + H2O = beta-alanine + L-lysine"
+        },
+        {
+          "tid": "RR:03-1BE5A2-E3CC24-53BFE5",
+          "src": "rhea",
+          "rcnt": 4,
+          "smarts": "[C;H3:1]-[C;H0:2](=[O;H0:3])-[N;H1:4]-[C;H1:5]1-[C;H1:6](-[O;H0:7]-[P;H0:8](=[O;H0:9])(-[O"
+        },
+        {
+          "tid": "RR:03-FF7FCC-32671D-E2599A",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[S;H1:1]-[S;H0:2]-[C;H2:3]-[C;H1:4](-[N;H2:5])-[C;H0:6](=[O;H0:7])-[O;H1:8]>>[N;H2]-[C;H1]"
+        },
+        {
+          "tid": "RR:03-218C1F-5F4D83-7E6051",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[C;H3:1]-[C;H0:2](=[O;H0:3])-[N;H1:4]-[C;H1:5]1-[C;H1:6](-[O;H1:7])-[C;H2:8]-[C;H0:9](-[O;"
+        }
+      ]
+    },
+    "->+amide+amine": {
+      "count": 9263,
+      "sources": {
+        "rhea": 3459,
+        "metanetx": 4144,
+        "uspto": 1660
+      },
+      "top_ecs": [
+        "2.1.1",
+        "2.4.1",
+        "2.4.1.M64",
+        "2.4.1.361"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-4E0E7E-013F27-49A248",
+          "src": "rhea",
+          "rcnt": 3,
+          "rhea": "RHEA:17565",
+          "eq": "myo-inositol + S-adenosyl-L-methionine = 1D-1-O-methyl-myo-inositol + S-adenosyl-L-homocysteine + H(+)"
+        },
+        {
+          "tid": "RR:03-043E0A-51E8AD-E01AB6",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:51016",
+          "eq": "7,8-dihydroneopterin 3'-phosphate = glycolaldehyde phosphate + 6-hydroxymethyl-7,8-dihydropterin"
+        },
+        {
+          "tid": "RR:03-2AEA9A-3652E7-0C1685",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[S;H1:1]-[S;H0:2]-[C;H2:3]-[C;H1:4]>>[N;H2]-[C;H1](-[C;H2]-[S;H0:1]-[S;H0:2]-[C;H2:3]-[C;H"
+        },
+        {
+          "tid": "RR:03-DA1824-0C36E1-DC2E7A",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[S;H1:1]-[S;H0:2]-[C;H2:3]>>[N;H2]-[C;H1](-[C;H2]-[S;H0:1]-[S;H0:2]-[C;H2:3])-[C;H0](=[O;H"
+        }
+      ]
+    },
+    "->+alkene": {
+      "count": 8580,
+      "sources": {
+        "rhea": 3864,
+        "metanetx": 3999,
+        "uspto": 717
+      },
+      "top_ecs": [
+        "2.4.1",
+        "2.6.1",
+        "4.2.1",
+        "4.1.2.61"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-AB2BD1-108EC7-A723CB",
+          "src": "rhea",
+          "rcnt": 3,
+          "smarts": "[C;H3:1]-[C;H0:2](=[O;H0:3])-[N;H1:4]-[C;H1:5]1-[C;H1:6](-[O;H1:7])-[O;H0:8]-[C;H1:9](-[C;"
+        },
+        {
+          "tid": "RR:03-ABF59D-5B5355-5FE063",
+          "src": "rhea",
+          "rcnt": 3,
+          "rhea": "RHEA:14377",
+          "eq": "(3R)-3-hydroxy-L-aspartate = glyoxylate + glycine"
+        },
+        {
+          "tid": "RR:03-0C36E1-9FF775-A8BC72",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H2:1]-[C;H1:2](-[C;H2:3]-[S;H0:4]-[S;H0:5]-[C;H2:6])-[C;H0:7](=[O;H0:8])-[O;H1:9]>>[N;H"
+        },
+        {
+          "tid": "RR:03-599312-AF52C2-FFFA29",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[O;H1:1]-[C;H0:2](-[C;H2:3]-[O;H1:4])=[O;H0:5]>>[O;H0:1]=[C;H1:2]-[C;H2:3]-[O;H1:4].[O;H2:"
+        }
+      ]
+    },
+    "rearr:carbonyl+oh_or_ester": {
+      "count": 7662,
+      "sources": {
+        "rhea": 3047,
+        "metanetx": 2732,
+        "uspto": 1883
+      },
+      "top_ecs": [
+        "2.4.1",
+        "3.1.1.95",
+        "2.4.1.328",
+        "1.14.13.105"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-DB1780-832CD5-13342A",
+          "src": "rhea",
+          "rcnt": 3,
+          "smarts": "[c;H1:1]:[n;H0:2](-[C;H1:3]1-[O;H0:4]-[C;H1:5](-[C;H2:6]-[O;H0:7]-[P;H0:8](=[O;H0:9])(-[O;"
+        },
+        {
+          "tid": "RR:03-02D9DF-1AC7F5-3121A4",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:31835",
+          "eq": "dTDP-4-dehydro-6-deoxy-alpha-D-glucose = dTDP-3-dehydro-6-deoxy-alpha-D-galactose"
+        },
+        {
+          "tid": "RR:03-439C26-57693D-4E01D3",
+          "src": "metanetx",
+          "rcnt": 10,
+          "smarts": "[C;H1:1]-[C;H1:2](-[O;H1:3])-[C;H2:4]-[O;H0:5]-[P;H0:6](=[O;H0:7])(-[O;H1:8])-[O;H1:9]>>[O"
+        },
+        {
+          "tid": "RR:03-2F5DCC-140204-E2415B",
+          "src": "metanetx",
+          "rcnt": 10,
+          "smarts": "[O;H1]-[P;H0:1](-[O;H0:2]-[P;H0:3](-[O;H0:4]-[C;H2:5]-[C;H1:6]1-[O;H0:7]-[C;H1:8](-[n;H0:9"
+        }
+      ]
+    },
+    "rearr:oh_or_ester": {
+      "count": 6012,
+      "sources": {
+        "rhea": 2079,
+        "metanetx": 2261,
+        "uspto": 1672
+      },
+      "top_ecs": [
+        "2.4.1.387",
+        "2.4.1",
+        "3.2.1.21",
+        "3.2.1.194"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-4069B3-4E0E7E-2E9E66",
+          "src": "rhea",
+          "rcnt": 3,
+          "rhea": "RHEA:17565",
+          "eq": "myo-inositol + S-adenosyl-L-methionine = 1D-1-O-methyl-myo-inositol + S-adenosyl-L-homocysteine + H(+)"
+        },
+        {
+          "tid": "RR:03-D025DE-D9A3F8-0CA39B",
+          "src": "rhea",
+          "rcnt": 4,
+          "smarts": "[O;H0:1]=[N;H0;+1:2](-[O;H0:3])-[c;H0:4](:[c;H1:5]:[c;H1:6]):[c;H1:7]>>[O;H0:1]=[N;H0;+0:2"
+        },
+        {
+          "tid": "RR:03-5E37E1-3561EE-47A3C2",
+          "src": "metanetx",
+          "rcnt": 15,
+          "smarts": "[C;H1:1]-[O;H0:2]-[C;H1:3](-[O;H0:4]-[c;H0:5](:[c;H1:6]):[c;H1:7])-[C;H1:8](-[O;H1:9])-[C;"
+        },
+        {
+          "tid": "RR:03-1ED6A5-669690-2E18FC",
+          "src": "metanetx",
+          "rcnt": 11,
+          "smarts": "[O;H1:1]-[C;H2:2]-[C;H1:3]1-[O;H0:4]-[C;H1:5](-[O;H1:6])-[C;H1:7](-[O;H1:8])-[C;H1:9](-[O;"
+        }
+      ]
+    },
+    "rearr:alkene+amide": {
+      "count": 5213,
+      "sources": {
+        "rhea": 2516,
+        "metanetx": 2436,
+        "uspto": 261
+      },
+      "top_ecs": [
+        "3.1.1.109",
+        "2.3.1",
+        "4.99.1.8",
+        "1.14.13.211"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-08EF40-B8846E-5BF7E0",
+          "src": "rhea",
+          "rcnt": 4,
+          "rhea": "RHEA:78763",
+          "eq": "deacetylipecoside + H2O = deacetylipecoside aglycone + D-glucose"
+        },
+        {
+          "tid": "RR:03-0DB8C7-475D3B-3648CE",
+          "src": "rhea",
+          "rcnt": 4,
+          "rhea": "RHEA:60384",
+          "eq": "enterobactin + H2O = N-(2,3-dihydroxybenzoyl)-L-serine trimer"
+        },
+        {
+          "tid": "RR:03-FD6F4D-5654B9-7EA928",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H3:1]-[C;H1:2]=[C;H1:3]-[C;H0:4](=[O;H0:5])-[S;H0:6]-[C;H2:7]-[C;H2:8]-[N;H1:9]>>[O;H1]"
+        },
+        {
+          "tid": "RR:03-35B360-905E19-5A74A4",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H2:1]=[C;H0:2](-[C;H2:3]-[C;H0:4](=[O;H0:5])-[S;H0:6]-[C;H2:7]-[C;H2:8]-[N;H1:9]-[C;H0:"
+        }
+      ]
+    },
+    "->+alkene+carbonyl": {
+      "count": 4969,
+      "sources": {
+        "rhea": 1731,
+        "metanetx": 1817,
+        "uspto": 1421
+      },
+      "top_ecs": [
+        "2.7.8.29",
+        "2.4.1",
+        "2.3.1",
+        "2.5.1.36"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-ED3C23-D5CF36-DECF01",
+          "src": "rhea",
+          "rcnt": 4,
+          "smarts": "[C;H0:1](-[O;H0:2])-[N;H1:3]>>[N;H2:3].[O;H0]=[C;H0:1].[O;H1:2]"
+        },
+        {
+          "tid": "RR:03-087816-B053B2-846584",
+          "src": "rhea",
+          "rcnt": 3,
+          "smarts": "[N;H1:1]-[C;H1:2]1-[C;H1:3](-[O;H1:4])-[O;H0:5]-[C;H1:6](-[C;H2:7])-[C;H1:8]-[C;H1:9]-1>>["
+        },
+        {
+          "tid": "RR:03-E5B584-D2D6F5-7C70A7",
+          "src": "metanetx",
+          "rcnt": 12,
+          "smarts": "[O;H1:1]-[C;H2:2]-[C;H1:3](-[O;H1:4])-[C;H1:5](-[O;H1:6])-[C;H1:7](-[O;H1:8])-[C;H2:9]>>[O"
+        },
+        {
+          "tid": "RR:03-930020-B41DCD-E74330",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "([O;H0:1]-[C;H2:2].[O;H0:3]-[C;H1:4])>>([O;H0]=[C;H1:2].[O;H1:3].[C;H2:4]).[O;H1:1]"
+        }
+      ]
+    },
+    "->+halide": {
+      "count": 4843,
+      "sources": {
+        "rhea": 170,
+        "metanetx": 88,
+        "uspto": 4585
+      },
+      "top_ecs": [
+        "3.1.2.29",
+        "3.8.1",
+        "2.4.1.311",
+        "1.8.5.7"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-051C37-A8025B-BF636F",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H1:1]-[C;H2:2]-[c;H0:3]1:[c;H1:4]:[n;H1:5]:[c;H0:6]2:[c;H1:7]:[c;H1:8]:[c;H1:9]:[c;H1:1"
+        },
+        {
+          "tid": "RR:03-0EEBFE-F891A4-CC4287",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:28542",
+          "eq": "fluoroacetyl-CoA + H2O = fluoroacetate + CoA + H(+)"
+        },
+        {
+          "tid": "RR:03-680C08-1E6622-E1A757",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[O;H1:1]-[c;H0:2](:[c;H1:3]):[c;H1:4]:[c;H1:5]:[c;H0:6]>>[Cl;H0]-[c;H0:4](:[c;H0:2](-[O;H1"
+        },
+        {
+          "tid": "RR:03-00F7ED-AD77D4-58820B",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H0:1]-[N;H1:2]-[C;H2:3]-[C;H2:4]-[C;H0:5](=[O;H0:6])-[N;H1:7]-[C;H2:8]-[C;H2:9]-[S;H1:1"
+        }
+      ]
+    },
+    "->+amide+carbonyl": {
+      "count": 4672,
+      "sources": {
+        "rhea": 951,
+        "metanetx": 810,
+        "uspto": 2911
+      },
+      "top_ecs": [
+        "2.4.1",
+        "2.4.1.301",
+        "2.4.1.318",
+        "4.1.2.47"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-415661-344730-23F048",
+          "src": "rhea",
+          "rcnt": 4,
+          "smarts": "[N;H1:1]-[C;H1:2]1-[C;H1:3]-[O;H0:4]-[C;H1:5](-[C;H3:6])-[C;H1:7](-[O;H1:8])-[C;H1:9]-1-[O"
+        },
+        {
+          "tid": "RR:03-F929D2-944437-B2E53C",
+          "src": "rhea",
+          "rcnt": 4,
+          "smarts": "[C;H0:1]-[N;H1:2]-[C;H1:3]1-[C;H1:4](-[O;H0:5])-[O;H0:6]-[C;H1:7](-[C;H3:8])-[C;H1:9](-[O;"
+        },
+        {
+          "tid": "RR:03-A1E967-831C59-9CDD0A",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H2:1]-[c;H0:2](:[c;H1:3]):[c;H1:4]>>[C;H3]-[C;H1](-[C;H3])-[C;H2]-[C;H1](-[N;H2])-[C;H0"
+        },
+        {
+          "tid": "RR:03-383594-2F1F80-97D1F1",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[S;H1:1]-[S;H0:2]-[C;H2:3]-[C;H1:4](-[N;H2:5])-[C;H0:6]>>[N;H2]-[C;H1](-[C;H2]-[S;H0:1]-[S"
+        }
+      ]
+    },
+    "->+carbonyl": {
+      "count": 3895,
+      "sources": {
+        "rhea": 1441,
+        "metanetx": 1438,
+        "uspto": 1016
+      },
+      "top_ecs": [
+        "2.4.1",
+        "2.1.1",
+        "1.14.14.178",
+        "2.8.3.25"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-708C11-E26D02-8B19FD",
+          "src": "rhea",
+          "rcnt": 4,
+          "smarts": "[C;H1:1]-[C;H1:2](-[C;H1:3](-[C;H1:4](-[O;H0:5])-[C;H3:6])-[O;H1:7])-[O;H1:8]>>[C;H1:1]-[C"
+        },
+        {
+          "tid": "RR:03-63D841-95C563-784435",
+          "src": "rhea",
+          "rcnt": 3,
+          "smarts": "[C;H3:1]-[C;H1:2](-[O;H1:3])-[C;H2:4]-[O;H1:5]>>[C;H3:1]-[C;H1:2](-[O;H1:3])-[C;H1:4]=[O;H"
+        },
+        {
+          "tid": "RR:03-AA6743-7B7459-E73A52",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H1:1]1(-[O;H1:2])-[O;H0:3]-[C;H1:4](-[C;H2:5]-[O;H1:6])-[C;H1:7](-[O;H1:8])-[C;H1:9](-["
+        },
+        {
+          "tid": "RR:03-445EF1-C7FBEB-9BF12E",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[O;H0:1]=[P;H0:2](-[O;H1:3])(-[O;H1:4])-[O;H0:5]-[C;H1:6]1-[C;H1:7](-[C;H2:8]-[O;H1:9])-[O"
+        }
+      ]
+    },
+    "->+alkene+amide": {
+      "count": 3574,
+      "sources": {
+        "rhea": 1262,
+        "metanetx": 1782,
+        "uspto": 530
+      },
+      "top_ecs": [
+        "2.4.1",
+        "2.6.1",
+        "2.4.2.27",
+        "2.4.1.17"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-02D9DF-05D801-DDDC4F",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:31619",
+          "eq": "dTDP-3-amino-3,6-dideoxy-alpha-D-galactopyranose + 2-oxoglutarate = dTDP-3-dehydro-6-deoxy-alpha-D-galactose + L-glutamate"
+        },
+        {
+          "tid": "RR:03-19C9BA-D37A75-24A151",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:19393",
+          "eq": "L-lysine + pyruvate = (S)-2-amino-6-oxohexanoate + L-alanine"
+        },
+        {
+          "tid": "RR:03-4E57E4-DA31FB-F0FE13",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[n;H0:1]:[c;H0:2]1:[c;H0:3]:[n;H0:4]:[c;H1:5]:[n;H0:6]:1-[C;H1:7]1-[O;H0:8]-[C;H1:9](-[C;H"
+        },
+        {
+          "tid": "RR:03-57A441-A11321-7CF13F",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[c;H0:1]:[c;H0:2]1:[c;H0:3](:[n;H0:4]:[c;H1:5]):[n;H0:6](-[C;H1:7]2-[O;H0:8]-[C;H1:9](-[C;"
+        }
+      ]
+    },
+    "->+oh_or_ester": {
+      "count": 3388,
+      "sources": {
+        "rhea": 1572,
+        "metanetx": 1080,
+        "uspto": 736
+      },
+      "top_ecs": [
+        "4.2.3",
+        "3.8.1.5",
+        "1.3.99.17",
+        "4.2.3.56"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-764B62-902856-A968CF",
+          "src": "rhea",
+          "rcnt": 6,
+          "smarts": "[c;H0:1]:[c;H0:2]:[c;H1:3]:[c;H1:4]>>[O;H1]-[c;H0:3](:[c;H0:1]):[c;H0:2]:[c;H1:4]"
+        },
+        {
+          "tid": "RR:03-614B90-F46D5B-40E337",
+          "src": "rhea",
+          "rcnt": 4,
+          "rhea": "RHEA:29203",
+          "eq": "dimethyl sulfoxide + menaquinol-8 = dimethyl sulfide + menaquinone-8 + H2O"
+        },
+        {
+          "tid": "RR:03-891DC6-33B8CE-229916",
+          "src": "metanetx",
+          "rcnt": 6,
+          "smarts": "[C;H3:1]-[C;H0:2](=[C;H1:3])-[C;H1:4]>>[O;H0]=[C;H0:1](-[O;H1])-[C;H0:2](=[C;H1:3])-[C;H1:"
+        },
+        {
+          "tid": "RR:03-996078-A54696-71E95A",
+          "src": "metanetx",
+          "rcnt": 5,
+          "smarts": "[n;H0:1]:[c;H0:2](-[Cl;H0;+0:3]):[n;H0:4]>>[Cl;H0;-1:3].[O;H1]-[c;H0:2](:[n;H0:1]):[n;H0:4"
+        }
+      ]
+    },
+    "-alkene->": {
+      "count": 2956,
+      "sources": {
+        "rhea": 1182,
+        "metanetx": 1225,
+        "uspto": 549
+      },
+      "top_ecs": [
+        "3.1.1.107",
+        "3.1.1.109",
+        "4.2.1.120",
+        "3.1.4.56"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-2B3F79-FF2944-CB30DE",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[C;H3:1]-[C;H0:2](-[C;H3:3])=[C;H1:4]-[C;H2:5]-[C;H2:6]-[C;H0:7](-[C;H3:8])=[C;H1:9]-[C;H2"
+        },
+        {
+          "tid": "RR:03-43A04F-8A69F2-A667BC",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:52644",
+          "eq": "D-xylono-1,4-lactone 5-phosphate + H2O = 5-phospho-D-xylonate + H(+)"
+        },
+        {
+          "tid": "RR:03-D728D0-F21563-0B8546",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[O;H0:1]=[C;H0:2](-[O;H1:3])-[C;H2:4]-[C;H2:5]-[C;H2:6]-[C;H2:7]-[C;H1:8]1-[S;H0:9]-[C;H2:"
+        },
+        {
+          "tid": "RR:03-4EFE06-8138A4-183C6B",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[O;H0:1]=[C;H0:2]1-[O;H0:3]-[C;H2:4]-[C;H1:5]-[C;H1:6]-[C;H1:7]-1-[O;H1:8]>>[O;H1]-[C;H0:2"
+        }
+      ]
+    },
+    "->+amine": {
+      "count": 2501,
+      "sources": {
+        "rhea": 477,
+        "metanetx": 575,
+        "uspto": 1449
+      },
+      "top_ecs": [
+        "2.8.2",
+        "2.8.2.24",
+        "2.1.1.151",
+        "2.1.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-00BF67-A6EC87-CA0E75",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:31615",
+          "eq": "dTDP-3-amino-3,6-dideoxy-alpha-D-galactopyranose + 2 S-adenosyl-L-methionine = dTDP-D-ravidosamine + 2 S-adenosyl-L-homocysteine + 2 H(+)"
+        },
+        {
+          "tid": "RR:03-136B95-8116AA-D51C53",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[O;H0:1]=[N;H0;+1:2](-[O;H0;-1:3])-[c;H0:4]1:[c;H1:5]:[c;H1:6]:[n;H0:7]:[c;H0:8](:[c;H1:9]"
+        },
+        {
+          "tid": "RR:03-6B8EB5-857635-AFC6D6",
+          "src": "metanetx",
+          "rcnt": 6,
+          "smarts": "[O;H0:1]=[C;H0:2](-[O;H1:3])-[C;H0:4]1=[N;H0:5]-[C;H2:6]-[C;H1:7](-[O;H1:8])-[C;H2:9]-1>>["
+        },
+        {
+          "tid": "RR:03-FBCDE5-8DE765-B3F2B7",
+          "src": "metanetx",
+          "rcnt": 10,
+          "smarts": "[C;H0:1]=[N;H0:2]-[O;H0:3]-[S;H0:4](=[O;H0:5])(=[O;H0:6])-[O;H1:7]>>[C;H0:1]=[N;H0:2]-[O;H"
+        }
+      ]
+    },
+    "->+amide": {
+      "count": 1856,
+      "sources": {
+        "rhea": 795,
+        "metanetx": 593,
+        "uspto": 468
+      },
+      "top_ecs": [
+        "2.4.1.327",
+        "4.99.1.10",
+        "2.4.1",
+        "1.14.12.23"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-2682CA-9ADF16-6145F4",
+          "src": "rhea",
+          "rcnt": 3,
+          "smarts": "[c;H1:1]:[c;H0:2](-[O;H1:3]):[c;H0:4](-[O;H1:5]):[c;H1:6]>>[O;H0;-1]-[N;H0;+1](=[O;H0])-[c"
+        },
+        {
+          "tid": "RR:03-F9BEAB-B61B85-83206F",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[C;H0:1](-[O;H1:2])-[C;H0:3]=[C;H1:4]-[N;H1:5]-[C;H0:6]>>[C;H0:1]=[O;H0:2].[N;H3:5].[O;H0]"
+        },
+        {
+          "tid": "RR:03-2E9BA9-D52EC5-D63A9C",
+          "src": "metanetx",
+          "rcnt": 4,
+          "smarts": "[O;H0:1]=[C;H0:2](-[O;H1:3])-[C;H1:4](-[C;H2:5]-[c;H0:6])-[N;H0:7](-[O;H1:8])-[O;H1:9]>>[C"
+        },
+        {
+          "tid": "RR:03-A31F8A-18D8B1-DEDA06",
+          "src": "metanetx",
+          "rcnt": 4,
+          "smarts": "[O;H0:1]=[C;H0:2](-[O;H1:3])-[C;H1:4](-[C;H2:5])-[N;H0:6](-[O;H1:7])-[O;H1:8]>>[C;H1:4](-["
+        }
+      ]
+    },
+    "-alkene+carbonyl->": {
+      "count": 1572,
+      "sources": {
+        "rhea": 526,
+        "metanetx": 438,
+        "uspto": 608
+      },
+      "top_ecs": [
+        "1.14.14.37",
+        "1.3.1.29",
+        "5.5.1.24",
+        "1.3.1.56"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-B264E9-A42432-3B28FC",
+          "src": "rhea",
+          "rcnt": 3,
+          "smarts": "[C;H0:1]-[C;H0:2]1=[C;H1:3]-[C;H0:4](=[O;H0:5])-[C;H1:6]=[C;H0:7](-[O;H0:8])-[C;H0:9]-1(-["
+        },
+        {
+          "tid": "RR:03-077C5B-0EAE1D-AC9F12",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[C;H3:1]-[C;H0:2](-[C;H3:3])=[C;H1:4]-[C;H2:5]-[C;H2:6]-[C;H0:7](-[C;H3:8])=[C;H1:9]-[C;H2"
+        },
+        {
+          "tid": "RR:03-D2D6F5-E5B584-A1B826",
+          "src": "metanetx",
+          "rcnt": 12,
+          "smarts": "[O;H0:1]=[C;H1:2]-[C;H1:3](-[O;H1:4])-[C;H1:5](-[O;H1:6])-[C;H1:7](-[O;H1:8])-[C;H2:9]>>[O"
+        },
+        {
+          "tid": "RR:03-31E251-0B2A72-D35960",
+          "src": "metanetx",
+          "rcnt": 6,
+          "smarts": "[O;H0:1]=[C;H0:2]1-[O;H0:3]-[C;H1:4](-[C;H1:5](-[O;H1:6])-[C;H2:7])-[C;H1:8]-[C;H1:9]-1>>["
+        }
+      ]
+    },
+    "-amine->": {
+      "count": 1415,
+      "sources": {
+        "rhea": 313,
+        "metanetx": 211,
+        "uspto": 891
+      },
+      "top_ecs": [
+        "1.14.99.57",
+        "2.1.1",
+        "2.1.1.324",
+        "1.14.19.71"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-1D8ACB-930461-7D3FAC",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:31615",
+          "eq": "dTDP-3-amino-3,6-dideoxy-alpha-D-galactopyranose + 2 S-adenosyl-L-methionine = dTDP-D-ravidosamine + 2 S-adenosyl-L-homocysteine + 2 H(+)"
+        },
+        {
+          "tid": "RR:03-15FFD8-30ED12-9556D5",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:52484",
+          "eq": "(3R)-3-hydroxy-16-methoxy-2,3-dihydrotabersonine + A = (3R)-1,2-didehydro-3-hydroxy-16-methoxy-2,3-dihydrotabersonine + AH2"
+        },
+        {
+          "tid": "RR:03-857635-6B8EB5-EF9D20",
+          "src": "metanetx",
+          "rcnt": 6,
+          "smarts": "[O;H0:1]=[C;H0:2](-[O;H1:3])-[C;H1:4]1-[C;H2:5]-[C;H1:6](-[O;H1:7])-[C;H2:8]-[N;H1:9]-1>>["
+        },
+        {
+          "tid": "RR:03-0BAC86-510C87-8A554B",
+          "src": "metanetx",
+          "rcnt": 4,
+          "smarts": "[O;H0:1]-[c;H0:2]1:[c;H1:3]:[c;H1:4]:[c;H0:5]2:[c;H0:6](-[C;H2:7]-[C;H1:8]3-[N;H1:9]-[C;H0"
+        }
+      ]
+    },
+    "-amine->+amide+carbonyl": {
+      "count": 1404,
+      "sources": {
+        "rhea": 25,
+        "metanetx": 5,
+        "uspto": 1374
+      },
+      "top_ecs": [
+        "1.14.13.250",
+        "2.3.1.326",
+        "2.3.1.102",
+        "1.14.99.67"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-0C2DF0-BDB2D8-17E7DE",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H3:1]-[N;H1:2]-[C;H0:3](=[N;H1:4])-[N;H1:5]-[C;H2:6]-[C;H2:7]-[C;H2:8]-[C;H1:9]>>[O;H0]"
+        },
+        {
+          "tid": "RR:03-258D36-9A652B-952C88",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:22388",
+          "eq": "N(6)-hydroxy-L-lysine + acetyl-CoA = N(6)-acetyl-N(6)-hydroxy-L-lysine + CoA"
+        },
+        {
+          "tid": "RR:03-258D36-9A652B-943150",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H1:1](-[O;H1:2])-[C;H2:3]-[C;H2:4]-[C;H2:5]-[C;H2:6]-[C;H2:7]>>[C;H3]-[C;H0](=[O;H0])-["
+        },
+        {
+          "tid": "RR:03-71D873-E2B071-B3D7B6",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H2;+0:1]-[C;H2:2]>>[O;H0;-1]-[N;H0;+1:1](=[O;H0])-[C;H2:2]"
+        }
+      ]
+    },
+    "->+amine+halide": {
+      "count": 1269,
+      "sources": {
+        "metanetx": 3,
+        "uspto": 1266
+      },
+      "top_ecs": [
+        "1.17.4.2",
+        "1.17.4.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-2174EF-16A332-BAB76C",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[O;H0;+0:1]=[C;H0:2](-[O;H1:3])-[C;H2:4]-[C;H2:5]-[C;H2:6]-[C;H2:7]-[C;H1:8]1-[C;H2:9]-[C;"
+        },
+        {
+          "tid": "RR:03-4B7556-6F70D0-C92F6E",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[O;H1]-[C;H1:1]1-[C;H2:2]-[S;H0:3]-[S;H0:4]-[C;H2:5]-[C;H1:6]-1-[O;H1:7]>>[C;H3]-[N;H1]-[C"
+        },
+        {
+          "tid": "RR:03-E618DF-3F5DBA-930E0E",
+          "src": "uspto",
+          "rcnt": 449,
+          "smarts": "[C;H0:1]-[N;H0:2]>>[Cl;H0]-[C;H0:1].[N;H1:2]"
+        },
+        {
+          "tid": "RR:03-71D873-3F5DBA-83C4AD",
+          "src": "uspto",
+          "rcnt": 441,
+          "smarts": "[N;H0:1]-[C;H0:2]>>[Cl;H0]-[C;H0:2].[N;H1:1]"
+        }
+      ]
+    },
+    "-carbonyl->": {
+      "count": 1216,
+      "sources": {
+        "rhea": 348,
+        "metanetx": 286,
+        "uspto": 582
+      },
+      "top_ecs": [
+        "1.1.1",
+        "1.1.3.50",
+        "1.3.1.45",
+        "4.2.1.105"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-E26D02-708C11-056B07",
+          "src": "rhea",
+          "rcnt": 4,
+          "smarts": "[C;H1:1]-[C;H1:2](-[C;H0:3](-[C;H1:4](-[O;H0:5])-[C;H3:6])=[O;H0:7])-[O;H1:8]>>[C;H1:1]-[C"
+        },
+        {
+          "tid": "RR:03-17CDBC-7C5CAF-63B9D0",
+          "src": "rhea",
+          "rcnt": 3,
+          "smarts": "[O;H0:1]-[C;H1:2](-[C;H1:3]=[O;H0:4])-[C;H1:5]>>[O;H0:1]-[C;H1:2](-[C;H2:3]-[O;H1:4])-[C;H"
+        },
+        {
+          "tid": "RR:03-C26B77-0FFEFD-2B4551",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[C;H3:1]-[O;H0:2]-[c;H0:3]1:[c;H1:4]:[c;H1:5]:[c;H0:6](-[C;H1:7]=[O;H0:8]):[c;H1:9]:[c;H1:"
+        },
+        {
+          "tid": "RR:03-0364BF-4BF9A9-E3DDC3",
+          "src": "metanetx",
+          "rcnt": 13,
+          "smarts": "[C;H0:1](=[O;H0:2])-[O;H1:3]>>[C;H2:1]-[O;H1:2].[O;H2:3]"
+        }
+      ]
+    },
+    "-halide->": {
+      "count": 1151,
+      "sources": {
+        "metanetx": 10,
+        "uspto": 1141
+      },
+      "top_ecs": [
+        "3.8.1.7",
+        "3.8.1",
+        "1.97.1",
+        "3.5.99.3"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-91B763-1D9EDC-43BF61",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[Cl;H0]-[C;H1:1]=[C;H1:2]-[C;H0:3](=[O;H0:4])-[O;H1:5]>>[O;H0]=[C;H1:1]-[C;H2:2]-[C;H0:3]("
+        },
+        {
+          "tid": "RR:03-1FF3B2-AB0165-ED9617",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[Cl;H0]-[c;H0:1]1:[c;H0:2](-[O;H1:3]):[c;H1:4]:[c;H1:5]:[c;H0:6](-[O;H1:7]):[c;H1:8]:1>>[O"
+        },
+        {
+          "tid": "RR:03-C9C5E3-B1B9C3-7E18C3",
+          "src": "uspto",
+          "rcnt": 120,
+          "smarts": "[Br;H0]-[c;H0:1]>>[N;H0]#[C;H0]-[c;H0:1]"
+        },
+        {
+          "tid": "RR:03-E21F90-8E3667-584088",
+          "src": "uspto",
+          "rcnt": 99,
+          "smarts": "[Cl;H0]-[c;H0:1]>>[c;H1:1]"
+        }
+      ]
+    },
+    "rearr:amide+carbonyl": {
+      "count": 1086,
+      "sources": {
+        "rhea": 279,
+        "metanetx": 318,
+        "uspto": 489
+      },
+      "top_ecs": [
+        "2.4.1",
+        "3.1.1.105",
+        "1.14.14.97",
+        "2.1.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-08E15B-C57081-D8F802",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "([C;H2:1]-[N;H0;+0:2](-[C;H3:3])-[C;H2:4].[c;H0:5]-[C;H0:6](=[O;H0:7])-[C;H2:8])>>[C;H2:1]"
+        },
+        {
+          "tid": "RR:03-A97D75-B84ECE-76AE8A",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[c;H0:1]1:[c;H0:2]-[C;H2:3]-[N;H0;+0:4](-[C;H3:5])-[C;H2:6]-[C;H2:7]-[c;H0:8]:[c;H0:9](:[c"
+        },
+        {
+          "tid": "RR:03-7E4D43-C57081-7FB468",
+          "src": "metanetx",
+          "rcnt": 4,
+          "smarts": "([C;H2:1]-[N;H0;+0:2](-[C;H3:3])-[C;H2:4].[c;H0:5]-[C;H0:6](-[C;H2:7])=[O;H0:8])>>[C;H2:1]"
+        },
+        {
+          "tid": "RR:03-13C51E-760150-00F302",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[C;H2:1]-[C;H1:2]1-[C;H2:3]-[C;H0:4](=[O;H0:5])-[N;H0:6]-1>>[C;H3]-[C;H1:3]1-[C;H1:2](-[C;"
+        }
+      ]
+    },
+    "->+alkene+amine": {
+      "count": 813,
+      "sources": {
+        "rhea": 156,
+        "metanetx": 179,
+        "uspto": 478
+      },
+      "top_ecs": [
+        "3.5.5.1",
+        "1.14.15.23",
+        "3.2.1.187",
+        "4.2.1.103"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-64A26F-E18761-9DE5A4",
+          "src": "rhea",
+          "rcnt": 4,
+          "rhea": "RHEA:26554",
+          "eq": "angiotensin II + H2O = angiotensin-(1-7) + L-phenylalanine"
+        },
+        {
+          "tid": "RR:03-4D6C6C-D72237-ECD96F",
+          "src": "rhea",
+          "rcnt": 3,
+          "smarts": "[O;H0:1]-[C;H2:2]-[N;H0:3](-[c;H0:4])-[C;H0:5]>>[O;H0]=[C;H1:2]-[O;H0:1].[c;H0:4]-[N;H1:3]"
+        },
+        {
+          "tid": "RR:03-881251-0BE93C-4DF234",
+          "src": "metanetx",
+          "rcnt": 14,
+          "smarts": "[C;H1:1]=[N;H0:2]>>([O;H0]=[C;H0:1]-[O;H1].[N;H2:2])"
+        },
+        {
+          "tid": "RR:03-304E70-108E4E-D64CD7",
+          "src": "metanetx",
+          "rcnt": 8,
+          "smarts": "[c;H1:1]1:[c;H1:2]:[c;H1:3]:[c;H0:4]2:[n;H1:5]:[c;H1:6]:[c;H1:7]:[c;H0:8]:2:[c;H1:9]:1>>[O"
+        }
+      ]
+    },
+    "-alkene->+amide+amine": {
+      "count": 804,
+      "sources": {
+        "rhea": 276,
+        "metanetx": 334,
+        "uspto": 194
+      },
+      "top_ecs": [
+        "2.6.1",
+        "3.1.1.87",
+        "2.6.1.28",
+        "6.3"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-2DBAC1-5D67DC-F654F1",
+          "src": "rhea",
+          "rcnt": 3,
+          "rhea": "RHEA:14377",
+          "eq": "(3R)-3-hydroxy-L-aspartate = glyoxylate + glycine"
+        },
+        {
+          "tid": "RR:03-C363D7-67BEE9-1E478D",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:25152",
+          "eq": "L-phenylalanine + 2-oxoglutarate = 3-phenylpyruvate + L-glutamate"
+        },
+        {
+          "tid": "RR:03-33A6A6-D71381-B0BCF5",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[O;H0:1]=[C;H1:2]-[C;H2:3]-[C;H2:4]-[C;H0:5](=[O;H0:6])-[O;H1:7]>>[C;H3]-[C;H0](-[C;H0](=["
+        },
+        {
+          "tid": "RR:03-EE9589-0C2577-C8E203",
+          "src": "metanetx",
+          "rcnt": 8,
+          "smarts": "([C;H0:1]-[S;H0:2].[N;H0:3]=[C;H0:4]-[O;H1:5].[N;H0:6]=[C;H0:7]-[O;H1:8])>>([S;H1:2].[N;H1"
+        }
+      ]
+    },
+    "-amide+carbonyl->": {
+      "count": 705,
+      "sources": {
+        "rhea": 70,
+        "metanetx": 83,
+        "uspto": 552
+      },
+      "top_ecs": [
+        "3.5",
+        "3.5.4.11",
+        "1.1.1.415",
+        "1.1.3.44"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-344730-415661-DF0702",
+          "src": "rhea",
+          "rcnt": 4,
+          "smarts": "[N;H1:1]-[C;H1:2]1-[C;H1:3]-[O;H0:4]-[C;H1:5](-[C;H3:6])-[C;H0:7](=[O;H0:8])-[C;H1:9]-1-[O"
+        },
+        {
+          "tid": "RR:03-944437-F929D2-BE4ABC",
+          "src": "rhea",
+          "rcnt": 4,
+          "smarts": "[C;H0:1]-[N;H1:2]-[C;H1:3]1-[C;H1:4](-[O;H0:5])-[O;H0:6]-[C;H1:7](-[C;H3:8])-[C;H0:9](=[O;"
+        },
+        {
+          "tid": "RR:03-0E7B94-037F02-9E16CA",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H3]-[C;H0](=[O;H0])-[N;H1:1]-[C;H1:2]1-[C;H1:3](-[O;H0:4]-[C;H1:5]2-[C;H1:6](-[C;H2:7]-"
+        },
+        {
+          "tid": "RR:03-340002-0B6A08-023822",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H3]-[C;H0](=[O;H0])-[N;H1:1]-[C;H1:2](-[C;H1:3](-[O;H0:4])-[O;H0:5])-[C;H1:6](-[C;H1:7]"
+        }
+      ]
+    },
+    "-amide+carbonyl->+amine": {
+      "count": 650,
+      "sources": {
+        "rhea": 4,
+        "metanetx": 6,
+        "uspto": 640
+      },
+      "top_ecs": [
+        "1.7.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-625A4A-7E9F5D-C1633D",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[O;H0:1]-[C;H1:2](-[C;H1:3])-[C;H0:4](-[C;H2:5]-[C;H1:6])(-[C;H3:7])-[N;H0:8]=[O;H0:9]>>[O"
+        },
+        {
+          "tid": "RR:03-6A834B-BE61F0-79F399",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H1:1]-[C;H0:2](-[C;H2:3])(-[C;H3:4])-[N;H0:5]=[O;H0:6]>>[C;H1:1]-[C;H0:2](-[C;H2:3])(-["
+        },
+        {
+          "tid": "RR:03-E2B071-71D873-418D80",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[O;H0;-1]-[N;H0;+1:1](=[O;H0])-[C;H2:2]>>[N;H2;+0:1]-[C;H2:2]"
+        },
+        {
+          "tid": "RR:03-0CF467-3D2B8A-C73023",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H3:1]-[c;H0:2]1:[c;H1:3]:[c;H1:4]:[c;H0:5](-[N;H0;+1:6](=[O;H0:7])-[O;H0;-1:8]):[c;H1:9"
+        }
+      ]
+    },
+    "->+halide+oh_or_ester": {
+      "count": 647,
+      "sources": {
+        "metanetx": 8,
+        "uspto": 639
+      },
+      "top_ecs": [
+        "1.8.5.7",
+        "4.4.1.23",
+        "1.4.3.4"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-1F5B7A-AC0A71-5E4CCD",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[S;H0:1]-[C;H2:2]-[C;H2:3]-[S;H1:4]>>[Cl;H0]-[C;H1](-[O;H1])-[C;H2]-[S;H0:4]-[C;H2:3]-[C;H"
+        },
+        {
+          "tid": "RR:03-79F881-DF0C4B-F5455E",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H2:1]-[C;H2:2]-[S;H1:3]>>[Cl;H0]-[C;H1](-[O;H1])-[C;H2]-[S;H0:3]-[C;H2:2]-[C;H2:1]"
+        },
+        {
+          "tid": "RR:03-940949-A474A6-E14C98",
+          "src": "uspto",
+          "rcnt": 710,
+          "smarts": "[c;H0:1]-[c;H0:2]>>[Br;H0]-[c;H0:1].[O;H1]-[B;H0](-[O;H1])-[c;H0:2]"
+        },
+        {
+          "tid": "RR:03-940949-A474A6-5529BD",
+          "src": "uspto",
+          "rcnt": 344,
+          "smarts": "[c;H0:1]-[c;H0:2]>>[Br;H0]-[c;H0:2].[O;H1]-[B;H0](-[O;H1])-[c;H0:1]"
+        }
+      ]
+    },
+    "rearr:other": {
+      "count": 609,
+      "sources": {
+        "rhea": 102,
+        "metanetx": 108,
+        "uspto": 399
+      },
+      "top_ecs": [
+        "1.3.1.107",
+        "2.1.1.67",
+        "1.5.3.12",
+        "2.1.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-0BBDA1-E18847-FA4FDB",
+          "src": "rhea",
+          "rcnt": 3,
+          "smarts": "[c;H0:1]:[c;H0:2]1:[c;H0:3](:[c;H0:4])-[C;H2:5]-[N;H0;+0:6](-[C;H3:7])-[c;H0:8]2:[c;H0:9]("
+        },
+        {
+          "tid": "RR:03-23D94A-4EC0D4-CEBF2A",
+          "src": "rhea",
+          "rcnt": 3,
+          "smarts": "[C;H3:1]-[N;H0;+0:2]1-[C;H2:3]-[c;H0:4](:[c;H0:5]):[c;H0:6](:[c;H1:7])-[c;H0:8](:[c;H1:9])"
+        },
+        {
+          "tid": "RR:03-83E987-E2988A-82F6AF",
+          "src": "metanetx",
+          "rcnt": 4,
+          "smarts": "[C;H3:1]-[C;H1:2]-[C;H0:3]>>[C;H3]-[C;H1:1](-[C;H2:2])-[C;H0:3]"
+        },
+        {
+          "tid": "RR:03-B7BA94-C4BD1A-2585F5",
+          "src": "metanetx",
+          "rcnt": 4,
+          "smarts": "[S;H2:1]>>[N;H0]#[C;H0]-[S;H1:1]"
+        }
+      ]
+    },
+    "-oh_or_ester->": {
+      "count": 557,
+      "sources": {
+        "rhea": 94,
+        "metanetx": 211,
+        "uspto": 252
+      },
+      "top_ecs": [
+        "1.3.99.17",
+        "4.2.1.131",
+        "3.8.1.5",
+        "1.17.7.2"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-A3E276-20DC52-649F72",
+          "src": "rhea",
+          "rcnt": 3,
+          "rhea": "RHEA:14949",
+          "eq": "quinoline-4-carboxylate + A + H2O = 2-oxo-1,2-dihydroquinoline-4-carboxylate + AH2"
+        },
+        {
+          "tid": "RR:03-45AEBB-49123F-4E5065",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:13661",
+          "eq": "N-formimidoyl-L-aspartate + H2O = N-formyl-L-aspartate + NH4(+)"
+        },
+        {
+          "tid": "RR:03-8676D0-47DFD5-57A85B",
+          "src": "metanetx",
+          "rcnt": 6,
+          "smarts": "[C;H2:1]-[C;H1:2](-[C;H1:3]1-[C;H1:4](-[O;H1:5])-[C;H2:6]-[C;H0:7](=[C;H1:8]-[C;H0:9])-[C;"
+        },
+        {
+          "tid": "RR:03-CA9AFC-B27860-522875",
+          "src": "metanetx",
+          "rcnt": 6,
+          "smarts": "[C;H1:1]-[C;H1:2]1-[C;H1:3](-[O;H1:4])-[C;H2:5]-[C;H0:6](=[C;H1:7])-[C;H0:8]-[C;H1:9]-1>>["
+        }
+      ]
+    },
+    "-alkene->+amide": {
+      "count": 555,
+      "sources": {
+        "rhea": 90,
+        "metanetx": 114,
+        "uspto": 351
+      },
+      "top_ecs": [
+        "3.2.1.182",
+        "3.5.1.101",
+        "3.2.1",
+        "3.5.1.100"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-33ED05-D33500-FAA12A",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[O;H0:1]=[C;H0:2](-[c;H0:3])-[N;H1:4]-[C;H1:5](-[c;H0:6])-[C;H2:7]-[c;H0:8]1:[c;H0:9]2:[c;"
+        },
+        {
+          "tid": "RR:03-6C44FD-1EFFF2-2B39BB",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[O;H0:1]=[C;H0:2]1-[c;H0:3](:[c;H1:4]):[c;H0:5]-[n;H0:6]:[c;H0:7](:[n;H0:8])-[C;H1:9](-[C;"
+        },
+        {
+          "tid": "RR:03-81CF39-A2FEB1-0713A7",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[O;H0:1]=[C;H0:2](-[O;H1:3])-[C;H2:4]-[C;H2:5]-[C;H2:6]-[C;H2:7]-[C;H1:8]1-[S;H0:9]-[C;H2:"
+        },
+        {
+          "tid": "RR:03-A948FF-57B642-759FA8",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[O;H0:1]=[C;H1:2]-[C;H2:3]-[C;H2:4]-[C;H2:5]-[N;H2:6]>>[C;H3]-[C;H0](-[C;H0](=[O;H0])-[O;H"
+        }
+      ]
+    },
+    "rearr:amine+oh_or_ester": {
+      "count": 527,
+      "sources": {
+        "rhea": 257,
+        "metanetx": 211,
+        "uspto": 59
+      },
+      "top_ecs": [
+        "2.4.1.301",
+        "5.4.4.1",
+        "2.1.1",
+        "2.1.1.336"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-101BFD-02DFD7-8BA082",
+          "src": "rhea",
+          "rcnt": 4,
+          "rhea": "RHEA:80659",
+          "eq": "cephaeline + S-adenosyl-L-methionine = emetine + S-adenosyl-L-homocysteine + H(+)"
+        },
+        {
+          "tid": "RR:03-663BB5-537AE6-6815D8",
+          "src": "rhea",
+          "rcnt": 4,
+          "rhea": "RHEA:12176",
+          "eq": "phenylethanolamine + S-adenosyl-L-methionine = N-methylphenylethanolamine + S-adenosyl-L-homocysteine + H(+)"
+        },
+        {
+          "tid": "RR:03-16DD5B-289E35-B9E245",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "([C;H0:1]-[N;H1:2].[C;H0:3]-[O;H1:4])>>([O;H1]-[C;H0:3].[N;H2:2]).[C;H0:1]-[O;H1:4]"
+        },
+        {
+          "tid": "RR:03-209E8C-5A4806-1BF3C4",
+          "src": "metanetx",
+          "rcnt": 5,
+          "smarts": "[N;H2:1]-[C;H1:2](-[C;H2:3]-[S;H0:4]-[C;H0:5](-[C;H2:6]-[c;H0:7](:[c;H1:8]):[c;H1:9])=[N;H"
+        }
+      ]
+    },
+    "-halide->+oh_or_ester": {
+      "count": 502,
+      "sources": {
+        "metanetx": 11,
+        "uspto": 491
+      },
+      "top_ecs": [
+        "3.8.1",
+        "3.8.1.6",
+        "3.8.1.7",
+        "3.8.1.8"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-9C20DC-219A76-7D2FB0",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[Cl;H0]-[c;H0:1](:[n;H0:2]:[c;H0:3]):[n;H0:4]:[c;H0:5]>>[O;H1]-[c;H0:1](:[n;H0:2]:[c;H0:3]"
+        },
+        {
+          "tid": "RR:03-B324CB-611E19-3FE775",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[Cl;H0]-[c;H0:1](:[n;H0:2]):[n;H0:3]>>[O;H1]-[c;H0:1](:[n;H0:2]):[n;H0:3]"
+        },
+        {
+          "tid": "RR:03-E21F90-F8161A-73558D",
+          "src": "uspto",
+          "rcnt": 74,
+          "smarts": "[Cl;H0]-[c;H0:1]>>[C;H3]-[O;H0]-[c;H0:1]"
+        },
+        {
+          "tid": "RR:03-E21F90-0E0E89-4880C1",
+          "src": "uspto",
+          "rcnt": 55,
+          "smarts": "[Cl;H0]-[c;H0:1]>>[C;H2]1-[C;H2]-[N;H0](-[c;H0:1])-[C;H2]-[C;H2]-[O;H0]-1"
+        }
+      ]
+    },
+    "-halide->+amine": {
+      "count": 484,
+      "sources": {
+        "uspto": 484
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-E21F90-71D873-F4D09C",
+          "src": "uspto",
+          "rcnt": 80,
+          "smarts": "[Cl;H0]-[c;H0:1]>>[N;H2]-[c;H0:1]"
+        },
+        {
+          "tid": "RR:03-E21F90-B8B360-F9646A",
+          "src": "uspto",
+          "rcnt": 46,
+          "smarts": "[Cl;H0]-[c;H0:1]>>[N;H2]-[N;H1]-[c;H0:1]"
+        }
+      ]
+    },
+    "rearr:amine": {
+      "count": 465,
+      "sources": {
+        "rhea": 83,
+        "metanetx": 83,
+        "uspto": 299
+      },
+      "top_ecs": [
+        "2.5.1.44",
+        "2.5.1.45",
+        "1.4.1.18",
+        "2.1.1.67"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-401109-D2E6AA-12D29E",
+          "src": "rhea",
+          "rcnt": 3,
+          "smarts": "[N;H1:1]-[C;H1:2](-[C;H2:3]-[S;H0:4]-[S;H0:5]-[C;H2:6]-[C;H1:7](-[N;H1:8])-[C;H0:9])-[C;H0"
+        },
+        {
+          "tid": "RR:03-0A445A-757845-8F4BCF",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[N;H2:1]-[C;H2:2]-[C;H2:3]-[C;H2:4]-[C;H2:5]-[C;H1:6](-[C;H0:7])-[N;H2:8]>>[C;H0:7]-[C;H1:"
+        },
+        {
+          "tid": "RR:03-401109-D2E6AA-8EC2E4",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H1:1]-[C;H1:2](-[C;H2:3]-[S;H0:4]-[S;H0:5]-[C;H2:6]-[C;H1:7](-[N;H2:8])-[C;H0:9])-[C;H0"
+        },
+        {
+          "tid": "RR:03-71D873-3754BA-57578B",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H2:1]-[C;H3:2]>>[C;H3]-[N;H1:1]-[C;H3:2]"
+        }
+      ]
+    },
+    "rearr:halide": {
+      "count": 378,
+      "sources": {
+        "rhea": 74,
+        "metanetx": 47,
+        "uspto": 257
+      },
+      "top_ecs": [
+        "1.14.19.60",
+        "1.14.19.59",
+        "1.14.19.58",
+        "1.3.98"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-294BD5-859217-106466",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H1:1]-[C;H2:2]-[c;H0:3]1:[c;H1:4]:[n;H1:5]:[c;H0:6]2:[c;H0:7](-[Cl;H0:8]):[c;H1:9]:[c;H"
+        },
+        {
+          "tid": "RR:03-846D60-C6B9D5-7522AE",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[c;H0:1]1:[c;H1:2]:[n;H1:3]:[c;H0:4]2:[c;H0:5](-[Cl;H0:6]):[c;H0:7](-[Cl;H0;+0:8]):[c;H1:9"
+        },
+        {
+          "tid": "RR:03-3713D2-360AD1-E26491",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[Cl;H0;+0:1]-[c;H0:2]1:[c;H1:3]:[c;H1:4]:[c;H0:5]:[c;H0:6](:[c;H0:7]):[c;H1:8]:1>>[Cl;H0;-"
+        },
+        {
+          "tid": "RR:03-A301BA-8D9294-A125A6",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[Br;H0;+0:1]-[c;H0:2](:[c;H1:3]:[c;H1:4]):[c;H1:5]:[c;H0:6]>>[Br;H0;-1:1].[c;H1:4]:[c;H1:3"
+        }
+      ]
+    },
+    "-halide->+amide+amine": {
+      "count": 354,
+      "sources": {
+        "uspto": 354
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-1F26DE-514CD1-21A8F4",
+          "src": "uspto",
+          "rcnt": 10,
+          "smarts": "[Cl;H0]-[S;H0:1](=[O;H0:2])(=[O;H0:3])-[c;H0:4]>>[C;H3]-[N;H1]-[S;H0:1](=[O;H0:2])(=[O;H0:"
+        },
+        {
+          "tid": "RR:03-E21F90-5D0AB9-A313EC",
+          "src": "uspto",
+          "rcnt": 9,
+          "smarts": "[Cl;H0]-[C;H0:1]>>[C;H3]-[c;H0]1:[n;H0]:[c;H0](-[N;H1]-[C;H0:1]):[s;H0]:[c;H0]:1-[C;H0](=["
+        }
+      ]
+    },
+    "->+carbonyl+oh_or_ester": {
+      "count": 350,
+      "sources": {
+        "rhea": 64,
+        "metanetx": 43,
+        "uspto": 243
+      },
+      "top_ecs": [
+        "1.8.1.5",
+        "2.8.3.25",
+        "2.5.1.35",
+        "3.1.1.82"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-B7BA94-BDAD44-FD75DB",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:33151",
+          "eq": "(R)-dihydrolipoamide + acetyl-CoA = (R)-S(6)-acetyldihydrolipoamide + CoA"
+        },
+        {
+          "tid": "RR:03-135A6A-760852-7F53AE",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:59184",
+          "eq": "2,4-diacetylphloroglucinol + H2O = 2-acetylphloroglucinol + acetate"
+        },
+        {
+          "tid": "RR:03-E618DF-70012F-0E1EDB",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H1:1]-[n;H0:2]>>[C;H3]-[c;H0]1:[c;H1]:[n;H0](-[C;H1]2-[C;H2]-[C;H1](-[O;H1])-[C;H1](-[C"
+        },
+        {
+          "tid": "RR:03-D97969-2E13B3-DCF3E8",
+          "src": "metanetx",
+          "rcnt": 4,
+          "smarts": "[S;H0:1]-[S;H0:2]>>([C;H3]-[C;H1](-[C;H3])-[C;H0](=[O;H0])-[S;H0:1].[S;H1:2])"
+        }
+      ]
+    },
+    "rearr:halide+oh_or_ester": {
+      "count": 326,
+      "sources": {
+        "rhea": 48,
+        "metanetx": 54,
+        "uspto": 224
+      },
+      "top_ecs": [
+        "3.8.1",
+        "1.21.4.5",
+        "3.1.8.1",
+        "4.3.3.5"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-00C845-C3C2F5-3F087E",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:56832",
+          "eq": "2,6-dichlorohydroquinone + glutathione disulfide + chloride + H(+) = 2,3,6-trichlorohydroquinone + 2 glutathione"
+        },
+        {
+          "tid": "RR:03-07047B-14731C-174D3E",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[O;H1:1]-[Cl;H0;+0:2]>>[Cl;H0;-1:2].[O;H1]-[O;H1:1]"
+        },
+        {
+          "tid": "RR:03-57EBAD-1940A9-B6229C",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[O;H1:1]-[c;H0:2](:[c;H1:3]):[c;H0:4](:[c;H1:5]:[c;H0:6])-[Cl;H0;+0:7]>>[Cl;H0;-1:7].[O;H1"
+        },
+        {
+          "tid": "RR:03-9CD6A6-B43C35-E3ADDB",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[O;H1:1]-[c;H0:2](:[c;H1:3]):[c;H1:4]:[c;H0:5](:[c;H1:6])-[Cl;H0:7]>>[Cl;H0]-[c;H0:4](:[c;"
+        }
+      ]
+    },
+    "-amine->+alkene+carbonyl": {
+      "count": 293,
+      "sources": {
+        "rhea": 20,
+        "metanetx": 23,
+        "uspto": 250
+      },
+      "top_ecs": [
+        "1.14.19.50",
+        "1.14.15.43",
+        "1.7.1",
+        "3.4.21.26"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-3754BA-AC1493-DA6D6C",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[C;H2:1]-[N;H1:2]-[C;H2:3]>>[O;H0]=[C;H0](-[O;H1])-[C;H2]-[N;H0:2](-[C;H2:1])-[C;H2:3]"
+        },
+        {
+          "tid": "RR:03-53662C-32904E-A2EE13",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[O;H1:1]-[c;H0:2]1:[c;H1:3]:[c;H1:4]:[c;H0:5](-[C;H2:6]-[C;H2:7]-[N;H1:8]-[C;H2:9]-[c;H0:1"
+        },
+        {
+          "tid": "RR:03-332518-9205E3-CDA6A4",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[c;H0:1]1(-[O;H1:2]):[c;H0:3](-[Cl;H0:4]):[c;H1:5]:[c;H0:6](-[N;H1:7]-[c;H0:8](:[c;H1:9]:["
+        },
+        {
+          "tid": "RR:03-E618DF-B00FED-D3D738",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H1:1]-[N;H2:2]>>[O;H1]-[N;H0:2]=[C;H0:1]"
+        }
+      ]
+    },
+    "->+carbonyl+halide": {
+      "count": 285,
+      "sources": {
+        "rhea": 2,
+        "metanetx": 11,
+        "uspto": 272
+      },
+      "top_ecs": [
+        "3.1.8.1",
+        "1.14.19.55",
+        "1.14.12.23",
+        "3.1.2.29"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-4B7FE7-58230F-45E3F2",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "([C;H0:1](-[O;H1:2])-[c;H0:3].[c;H1:4])>>([Br;H0]-[c;H0:3].[Br;H0]-[c;H0:4]).[C;H0:1]=[O;H"
+        },
+        {
+          "tid": "RR:03-37F347-A63DF7-728E39",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H0:1](-[O;H1:2])-[c;H0:3]>>[Br;H0]-[c;H0:3].[C;H0:1]=[O;H0:2]"
+        },
+        {
+          "tid": "RR:03-79F881-A7A2AC-FFF883",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H2:1]-[C;H2:2]-[S;H1:3]>>[F;H0]-[C;H2]-[C;H0](=[O;H0])-[S;H0:3]-[C;H2:2]-[C;H2:1]"
+        },
+        {
+          "tid": "RR:03-B7BA94-769A82-04C208",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[S;H1:1]>>[Cl;H0]-[C;H1](-[C;H0](=[O;H0])-[O;H1])-[S;H0:1]"
+        }
+      ]
+    },
+    "->+amide+oh_or_ester": {
+      "count": 269,
+      "sources": {
+        "rhea": 75,
+        "metanetx": 76,
+        "uspto": 118
+      },
+      "top_ecs": [
+        "2.5.1.159",
+        "2.5.1.121",
+        "2.1.1.152",
+        "1.3.98.6"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-8E1360-DEAA23-BA6FC1",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:17881",
+          "eq": "N-sulfo-D-glucosamine + H2O = D-glucosamine + sulfate"
+        },
+        {
+          "tid": "RR:03-07E70D-94D7C9-27C977",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H3:1]-[C;H0:2](=[C;H1:3]-[C;H2:4]-[n;H0;+1:5]1:[c;H1:6]:[n;H0:7]:[c;H0:8]:[c;H0:9](:[n;"
+        },
+        {
+          "tid": "RR:03-6C77CC-6B2555-D4618D",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H3:1]-[C;H0:2](-[C;H3:3])(-[C;H1:4]=[C;H2:5])-[c;H0:6]1:[c;H0:7]2:[c;H0:8]3:[c;H0:9](:["
+        },
+        {
+          "tid": "RR:03-170184-85D178-73834A",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[N;H1:1]=[C;H0:2](-[N;H2:3])-[N;H0:4](-[C;H2:5]-[C;H0:6])-[C;H3:7]>>[N;H1:1]=[C;H0:2](-[N;"
+        }
+      ]
+    },
+    "-alkene+carbonyl->+amine": {
+      "count": 255,
+      "sources": {
+        "rhea": 28,
+        "metanetx": 20,
+        "uspto": 207
+      },
+      "top_ecs": [
+        "1.14.17",
+        "4.3.1.33",
+        "1.4.2.3",
+        "4.2.1.87"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-6D4CC6-EB65B0-45A6FD",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:18173",
+          "eq": "(R)-octopamine = (4-hydroxyphenyl)acetaldehyde + NH4(+)"
+        },
+        {
+          "tid": "RR:03-574041-96E16D-236595",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[c;H0:1]-[C;H0:2]1-[C;H1:3]=[C;H1:4]-[C;H0:5](=[O;H0:6])-[C;H2:7]-[C;H1:8]-1-[N;H0:9]>>([O"
+        },
+        {
+          "tid": "RR:03-7261D2-CD1205-E0DC13",
+          "src": "metanetx",
+          "rcnt": 6,
+          "smarts": "[C;H2:1]-[C;H0:2]1(-[C;H1:3])-[c;H0:4]:[c;H0:5](:[c;H1:6])-[N;H0:7]=[C;H0:8]-1-[C;H0:9](-["
+        },
+        {
+          "tid": "RR:03-04C0F0-608829-77E93F",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[O;H0]=[C;H0:1](-[C;H2:2])-[O;H1:3]>>[C;H3]-[N;H1]-[C;H2:1]-[C;H2:2].[O;H2:3]"
+        }
+      ]
+    },
+    "-amide->": {
+      "count": 233,
+      "sources": {
+        "rhea": 98,
+        "metanetx": 92,
+        "uspto": 43
+      },
+      "top_ecs": [
+        "1.14.13.222",
+        "4.99.1.10",
+        "1.1.1.394",
+        "1.14.14.22"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-1BB442-24BCAC-1FAD58",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[C;H0:1]=[C;H1:2]-[C;H2:3]-[C;H2:4]-[C;H0:5](-[C;H3:6])=[C;H1:7]-[C;H2:8]-[C;H0:9]1(-[O;H1"
+        },
+        {
+          "tid": "RR:03-5145DA-D1BCC7-C05F75",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[C;H1:1]-[C;H2:2]-[C;H0:3]1(-[O;H1:4])-[C;H0:5](=[O;H0:6])-[C;H0:7](-[C;H3:8])=[N;H0;+1:9]"
+        },
+        {
+          "tid": "RR:03-8398BA-857635-76E16B",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[O;H0:1]=[C;H0:2](-[O;H1:3])-[C;H1:4]1-[C;H2:5]-[C;H0:6](=[O;H0:7])-[C;H2:8]-[N;H1:9]-1>>["
+        },
+        {
+          "tid": "RR:03-015AD0-37B8A5-DDD487",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H2:1]-[O;H0:2]-[c;H0:3]1:[c;H1:4]:[c;H1:5]:[c;H0:6]2:[c;H0:7]3:[c;H0:8]:1-[O;H0:9]-[C;H"
+        }
+      ]
+    },
+    "-oh_or_ester->+amine": {
+      "count": 221,
+      "sources": {
+        "rhea": 18,
+        "metanetx": 18,
+        "uspto": 185
+      },
+      "top_ecs": [
+        "3.5.99",
+        "3.5.4.45",
+        "3.5.4.42",
+        "3.5.99.5"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-B06911-B81131-5AE8E8",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[C;H0:1]-[N;H0:2](-[O;H1:3])-[c;H0:4]>>[C;H0:1]-[N;H1:2]-[c;H0:4].[O;H2:3]"
+        },
+        {
+          "tid": "RR:03-C0BD22-CAA925-D8B0B8",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:14025",
+          "eq": "L-sepiapterin + H2O + H(+) = (S)-xanthopterin-B2 + NH4(+)"
+        },
+        {
+          "tid": "RR:03-B0DA14-AB3C40-9E7425",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[n;H0:1]:[c;H0:2](:[n;H0:3])-[O;H1:4]>>[N;H2]-[c;H0:2](:[n;H0:1]):[n;H0:3].[O;H2:4]"
+        },
+        {
+          "tid": "RR:03-823049-BE6649-4BD657",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[C;H0:1](=[C;H1:2])(-[C;H0:3])-[O;H1:4]>>[N;H2]-[C;H0:1](=[C;H1:2])-[C;H0:3].[O;H2:4]"
+        }
+      ]
+    },
+    "rearr:alkene+amine": {
+      "count": 217,
+      "sources": {
+        "rhea": 101,
+        "metanetx": 75,
+        "uspto": 41
+      },
+      "top_ecs": [
+        "1.10.3.16",
+        "1.5.1.57",
+        "3.1.3.101",
+        "2.7.1.187"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-64D137-70B5D3-61F003",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:51016",
+          "eq": "7,8-dihydroneopterin 3'-phosphate = glycolaldehyde phosphate + 6-hydroxymethyl-7,8-dihydropterin"
+        },
+        {
+          "tid": "RR:03-004CD8-8BEACA-846D29",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[O;H1:1]-[C;H1:2]1-[C;H1:3]2-[C;H1:4]3-[N;H1:5]-[c;H0:6]:[c;H0:7]-[C;H0:8]-3(-[C;H2:9])-[C"
+        },
+        {
+          "tid": "RR:03-8CFF3E-366CF5-EF78A0",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "([O;H0:1]=[C;H0:2](-[C;H2:3]-[C;H2:4])-[O;H1:5].[C;H2:6]-[C;H2:7]-[N;H2:8])>>[O;H0:1]=[C;H"
+        },
+        {
+          "tid": "RR:03-26BDFD-4E43F2-A734DD",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H1:1]=[C;H0:2](-[N;H2:3])-[N;H1:4]-[O;H0:5]-[C;H2:6]>>[N;H2:4]-[O;H0:5]-[C;H2:6].[O;H0]"
+        }
+      ]
+    },
+    "-amide->+alkene": {
+      "count": 203,
+      "sources": {
+        "rhea": 62,
+        "metanetx": 44,
+        "uspto": 97
+      },
+      "top_ecs": [
+        "4.4.1.4",
+        "1.10.3.15",
+        "3.5.1",
+        "6.3.2.20"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-78C8FC-640DE1-D521B7",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[N;H2:1]-[C;H2:2]-[C;H2:3]-[C;H2:4]-[C;H2:5]-[C;H1:6](-[C;H0:7](=[O;H0:8])-[O;H1:9])-[N;H2"
+        },
+        {
+          "tid": "RR:03-096FD0-651B0D-E5DAB1",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H3:1]-[N;H0:2](-[C;H3:3])(-[C;H3:4])-[C;H2:5]-[C;H1:6](-[O;H1:7])-[P;H0:8](-[O;H1:9])(="
+        },
+        {
+          "tid": "RR:03-714F9E-CAABFE-EBEB78",
+          "src": "metanetx",
+          "rcnt": 10,
+          "smarts": "[N;H1:1]-[C;H2:2]-[C;H0:3]=[O;H0:4]>>[N;H2:1].[O;H0]=[C;H1:2]-[C;H1:3]-[O;H1:4]"
+        },
+        {
+          "tid": "RR:03-E84C01-21941A-704D9A",
+          "src": "metanetx",
+          "rcnt": 8,
+          "smarts": "[C;H1:1]-[N;H1:2]-[C;H2:3]-[C;H0:4](=[O;H0:5])-[C;H1:6]>>[C;H1:1]-[N;H2:2].[O;H0]=[C;H1:3]"
+        }
+      ]
+    },
+    "-amine->+halide": {
+      "count": 200,
+      "sources": {
+        "uspto": 200
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-8E1360-BDBED5-20C47C",
+          "src": "uspto",
+          "rcnt": 16,
+          "smarts": "[N;H1:1]>>[F;H0]-[c;H0]1:[c;H1]:[c;H1]:[c;H0](-[C;H2]-[N;H0:1]):[c;H1]:[c;H1]:1"
+        },
+        {
+          "tid": "RR:03-8E1360-C58B8F-24CFC8",
+          "src": "uspto",
+          "rcnt": 12,
+          "smarts": "[N;H1:1]>>[Cl;H0]-[C;H2]-[C;H2]-[C;H2]-[N;H0:1]"
+        }
+      ]
+    },
+    "rearr:carbonyl+halide": {
+      "count": 199,
+      "sources": {
+        "rhea": 39,
+        "metanetx": 25,
+        "uspto": 135
+      },
+      "top_ecs": [
+        "1.17.4.1",
+        "3.8.1.7",
+        "3.1.8.1",
+        "2.1.1.374"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-027DDB-9DE54A-3E1E11",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H0:1]1-[C;H0:2](=[O;H0:3])-[c;H0:4]2:[c;H0:5](-[O;H1:6]):[c;H1:7]:[c;H1:8]:[c;H0:9](-[C"
+        },
+        {
+          "tid": "RR:03-9E5F83-A8C424-BD6114",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:25189",
+          "eq": "chloroacetate + H2O = glycolate + chloride + H(+)"
+        },
+        {
+          "tid": "RR:03-28012D-75D921-1228CE",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[c;H0:1]1:[c;H0:2](-[O;H1:3]):[c;H0:4]2:[c;H1:5]:[c;H1:6]:[c;H0:7](-[O;H0:8]-[C;H1:9]3-[O;"
+        },
+        {
+          "tid": "RR:03-357191-974CCF-A33F8F",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H2:1]-[C;H2:2]-[S;H0:3]-[C;H0:4](=[O;H0:5])-[C;H2:6]-[F;H0:7]>>[C;H2:1]-[C;H2:2]-[S;H1:"
+        }
+      ]
+    },
+    "-amine->+oh_or_ester": {
+      "count": 192,
+      "sources": {
+        "rhea": 13,
+        "metanetx": 20,
+        "uspto": 159
+      },
+      "top_ecs": [
+        "4.3.3",
+        "1.21.98.2",
+        "1.14.15.23",
+        "1.14.14.110"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-3754BA-F8CE93-27B2EE",
+          "src": "rhea",
+          "rcnt": 3,
+          "smarts": "[C;H0:1]-[N;H1:2]-[c;H0:3]>>[O;H1]-[N;H0:2](-[C;H0:1])-[c;H0:3]"
+        },
+        {
+          "tid": "RR:03-8E1360-9721D4-E877F4",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:19321",
+          "eq": "N,N-dimethylaniline N-oxide = N-methylaniline + formaldehyde"
+        },
+        {
+          "tid": "RR:03-8B6C01-85AE11-3660B1",
+          "src": "metanetx",
+          "rcnt": 4,
+          "smarts": "[N;H1:1](-[C;H0:2])-[c;H0:3]>>[C;H3]-[C;H2]-[C;H2]-[C;H2]-[O;H0]-[C;H2]-[N;H0:1](-[C;H0:2]"
+        },
+        {
+          "tid": "RR:03-3754BA-F8CE93-9AE7D3",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[C;H1:1]-[N;H1:2]-[c;H0:3]>>[O;H1]-[N;H0:2](-[C;H1:1])-[c;H0:3]"
+        }
+      ]
+    },
+    "-alkene+carbonyl->+oh_or_ester": {
+      "count": 185,
+      "sources": {
+        "rhea": 112,
+        "metanetx": 59,
+        "uspto": 14
+      },
+      "top_ecs": [
+        "4.2.1.138",
+        "4.2.1.161",
+        "1.14.13.107",
+        "4.2.1.174"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-C67362-9520FA-DBD215",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:19769",
+          "eq": "phaseollidin hydrate = phaseollidin + H2O"
+        },
+        {
+          "tid": "RR:03-6EA3B8-77F59C-28F487",
+          "src": "rhea",
+          "rcnt": 4,
+          "smarts": "[C;H0:1]-[C;H1:2]1-[C;H2:3]-[C;H2:4]-[C;H0:5](-[C;H3:6])=[C;H1:7]-[C;H2:8]-1>>[O;H0]1-[C;H"
+        },
+        {
+          "tid": "RR:03-3007F8-77F59C-4DE9C8",
+          "src": "metanetx",
+          "rcnt": 6,
+          "smarts": "[C;H0:1]-[C;H1:2]1-[C;H2:3]-[C;H1:4]=[C;H0:5](-[C;H3:6])-[C;H2:7]-[C;H2:8]-1>>[O;H0]1-[C;H"
+        },
+        {
+          "tid": "RR:03-5A170E-5A6F9F-442C69",
+          "src": "metanetx",
+          "rcnt": 6,
+          "smarts": "[C;H1:1]=[C;H0:2]-[C;H2:3]>>[O;H0]1-[C;H0:2](-[C;H2:1])-[C;H1:3]-1"
+        }
+      ]
+    },
+    "-halide->+amide+carbonyl": {
+      "count": 185,
+      "sources": {
+        "metanetx": 3,
+        "uspto": 182
+      },
+      "top_ecs": [
+        "1.17.4.1",
+        "1.17.4.2"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-5239D5-AA5B0C-4DB11E",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[Cl;H0]-[c;H0:1]1:[c;H1:2]:[c;H1:3]:[c;H0:4]2:[c;H0:5](:[c;H1:6]:1)-[C;H0](-[c;H0]1:[c;H1]"
+        },
+        {
+          "tid": "RR:03-C9C5E3-B708D1-56B163",
+          "src": "uspto",
+          "rcnt": 29,
+          "smarts": "[Br;H0]-[c;H0:1]>>[C;H3]-[C;H0](-[C;H3])(-[C;H3])-[O;H0]-[C;H0](=[O;H0])-[N;H0]1-[C;H2]-[C"
+        },
+        {
+          "tid": "RR:03-E21F90-B708D1-C81303",
+          "src": "uspto",
+          "rcnt": 20,
+          "smarts": "[Cl;H0]-[c;H0:1]>>[C;H3]-[C;H0](-[C;H3])(-[C;H3])-[O;H0]-[C;H0](=[O;H0])-[N;H0]1-[C;H2]-[C"
+        }
+      ]
+    },
+    "-amine->+amide+oh_or_ester": {
+      "count": 177,
+      "sources": {
+        "rhea": 7,
+        "metanetx": 7,
+        "uspto": 163
+      },
+      "top_ecs": [
+        "1.14.99.67",
+        "1.14.99.68",
+        "1.7.99.M1",
+        "1.7.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-71D873-E2B071-F5957F",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[N;H2;+0:1]-[c;H0:2]>>[O;H0;-1]-[N;H0;+1:1](=[O;H0])-[c;H0:2]"
+        },
+        {
+          "tid": "RR:03-9CA1C5-6A9F78-CF2F93",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H2:1]-[C;H0:2]12-[C;H2:3]-[C;H2:4]-[C;H2:5]-[N;H0;+0:6]3-[C;H2:7]-[C;H2:8]-[C;H0:9]4(-["
+        },
+        {
+          "tid": "RR:03-A1E967-C688D1-7994D2",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H2;+0:1]-[c;H0:2](:[c;H1:3]):[c;H0:4]>>[O;H0;-1]-[N;H0;+1:1](=[O;H0])-[c;H0:2](:[c;H1:3"
+        },
+        {
+          "tid": "RR:03-A1E967-C688D1-79B298",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H2;+0:1]-[c;H0:2](:[c;H1:3]):[c;H1:4]>>[O;H0;-1]-[N;H0;+1:1](=[O;H0])-[c;H0:2](:[c;H1:3"
+        }
+      ]
+    },
+    "-halide->+alkene+carbonyl": {
+      "count": 176,
+      "sources": {
+        "metanetx": 3,
+        "uspto": 173
+      },
+      "top_ecs": [
+        "4.5.1.5",
+        "4.5.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-0993EE-2AA721-F4EF38",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[Cl;H0]-[C;H2:1]-[C;H1:2]>>[O;H0]=[C;H0](-[O;H1])-[C;H2]-[S;H0]-[C;H2:1]-[C;H1:2]"
+        },
+        {
+          "tid": "RR:03-6AAAD3-340FA8-F7C48D",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[Cl;H0]-[C;H2:1]-[C;H1:2](-[N;H2:3])-[C;H0:4]>>[O;H0]=[C;H0](-[O;H1])-[C;H2]-[S;H0]-[C;H2:"
+        },
+        {
+          "tid": "RR:03-C9C5E3-6D4CC6-2C836A",
+          "src": "uspto",
+          "rcnt": 57,
+          "smarts": "[Br;H0]-[c;H0:1]>>[O;H0]=[C;H1]-[c;H0:1]"
+        },
+        {
+          "tid": "RR:03-C9C5E3-5A170E-FDC137",
+          "src": "uspto",
+          "rcnt": 27,
+          "smarts": "[Br;H0]-[c;H0:1]>>[C;H2]=[C;H1]-[c;H0:1]"
+        }
+      ]
+    },
+    "-halide->+amine+oh_or_ester": {
+      "count": 170,
+      "sources": {
+        "uspto": 170
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-E21F90-2348D4-16111C",
+          "src": "uspto",
+          "rcnt": 12,
+          "smarts": "[Cl;H0]-[c;H0:1]>>[O;H1]-[C;H2]-[C;H2]-[N;H1]-[c;H0:1]"
+        },
+        {
+          "tid": "RR:03-E21F90-68C434-58DFEA",
+          "src": "uspto",
+          "rcnt": 10,
+          "smarts": "[Cl;H0]-[c;H0:1]>>[N;H2]-[c;H0]1:[c;H1]:[c;H1]:[c;H0](-[O;H0]-[c;H0:1]):[c;H1]:[c;H1]:1"
+        }
+      ]
+    },
+    "->+amine+oh_or_ester": {
+      "count": 163,
+      "sources": {
+        "rhea": 14,
+        "metanetx": 32,
+        "uspto": 117
+      },
+      "top_ecs": [
+        "1.14.12.22",
+        "4.2.1.65",
+        "1.2.1.88",
+        "2.4"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-88A45C-0BE93C-FF4147",
+          "src": "rhea",
+          "rcnt": 6,
+          "smarts": "[N;H0:1]=[C;H1:2]>>([O;H0]=[C;H0:2]-[O;H1].[N;H2:1])"
+        },
+        {
+          "tid": "RR:03-F6F2BD-1E46E6-76A6FC",
+          "src": "rhea",
+          "rcnt": 4,
+          "smarts": "[N;H0:1](-[C;H1:2])=[C;H1:3]-[C;H2:4]>>([O;H0]=[C;H0:3](-[O;H1])-[C;H2:4].[N;H2:1]-[C;H1:2"
+        },
+        {
+          "tid": "RR:03-935783-CBDA4F-791E23",
+          "src": "metanetx",
+          "rcnt": 6,
+          "smarts": "[C;H1:1]-[N;H0:2]=[C;H1:3]-[C;H2:4]>>([O;H0]=[C;H0:3](-[O;H1])-[C;H2:4].[C;H1:1]-[N;H2:2])"
+        },
+        {
+          "tid": "RR:03-935783-CBDA4F-0712A8",
+          "src": "metanetx",
+          "rcnt": 6,
+          "smarts": "[C;H1:1]-[N;H0:2]=[C;H1:3]-[C;H1:4]>>([O;H0]=[C;H0:3](-[O;H1])-[C;H1:4].[C;H1:1]-[N;H2:2])"
+        }
+      ]
+    },
+    "-amide+amine->": {
+      "count": 158,
+      "sources": {
+        "rhea": 48,
+        "metanetx": 103,
+        "uspto": 7
+      },
+      "top_ecs": [
+        "1.14.15.17",
+        "4.2.1.84",
+        "1.14.13.224",
+        "1.21.98.2"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-E173EA-6711BB-C50040",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[O;H0:1]=[C;H0:2]1-[N;H1:3]-[C;H0:4](-[c;H0:5]2:[c;H1:6]:[n;H1:7]:[c;H0:8]:[c;H0:9]:2:[c;H"
+        },
+        {
+          "tid": "RR:03-021E26-466254-3C9699",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H3:1]-[C;H1:2](-[C;H3:3])-[C;H2:4]-[C;H1:5]1-[C;H0:6](=[O;H0:7])-[N;H1;+0:8]-[C;H1:9](-"
+        },
+        {
+          "tid": "RR:03-54666F-6F33E2-36246B",
+          "src": "metanetx",
+          "rcnt": 10,
+          "smarts": "([C;H0:1](=[O;H0:2])-[O;H1:3].[N;H2:4])>>[C;H1:1]=[N;H0:4].[O;H2:2].[O;H2:3]"
+        },
+        {
+          "tid": "RR:03-0D6E84-B8BD72-14EC0C",
+          "src": "metanetx",
+          "rcnt": 11,
+          "smarts": "[c;H0:1]1:[c;H1:2]:[c;H0:3]2:[c;H0:4](:[c;H1:5]:[c;H0:6]:1)-[N;H0:7](-[C;H2:8]-[C;H1:9])-["
+        }
+      ]
+    },
+    "-amide+oh_or_ester->+amine": {
+      "count": 153,
+      "sources": {
+        "metanetx": 9,
+        "uspto": 144
+      },
+      "top_ecs": [
+        "1.7.99.M1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-46DE4C-9B9906-67DFB1",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H0;+1:1](-[c;H0:2](:[c;H1:3]):[c;H1:4])(=[O;H0:5])-[O;H0;-1:6]>>[N;H2;+0:1]-[c;H0:2](:["
+        },
+        {
+          "tid": "RR:03-599F00-83077C-4FCE5F",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H0;+1:1](-[c;H0:2])(=[O;H0:3])-[O;H0;-1:4]>>[N;H2;+0:1]-[c;H0:2].[O;H2;+0:4].[O;H2:3]"
+        },
+        {
+          "tid": "RR:03-E2B071-71D873-38A034",
+          "src": "uspto",
+          "rcnt": 461,
+          "smarts": "[O;H0;-1]-[N;H0;+1:1](=[O;H0])-[c;H0:2]>>[N;H2;+0:1]-[c;H0:2]"
+        },
+        {
+          "tid": "RR:03-C688D1-A1E967-9182AC",
+          "src": "uspto",
+          "rcnt": 253,
+          "smarts": "[O;H0;-1]-[N;H0;+1:1](=[O;H0])-[c;H0:2](:[c;H1:3]):[c;H1:4]>>[N;H2;+0:1]-[c;H0:2](:[c;H1:3"
+        }
+      ]
+    },
+    "rearr:amine+halide": {
+      "count": 150,
+      "sources": {
+        "rhea": 31,
+        "metanetx": 26,
+        "uspto": 93
+      },
+      "top_ecs": [
+        "3.5.4.43",
+        "1.14.19.60",
+        "1.14.19.59",
+        "5.4.4.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-038070-84A04A-319481",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[N;H2:1]-[C;H1:2](-[C;H2:3]-[c;H0:4]1:[c;H1:5]:[n;H1:6]:[c;H0:7]2:[c;H1:8]:[c;H1:9]:[c;H0:"
+        },
+        {
+          "tid": "RR:03-035804-2B3D76-D46C5C",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H3:1]-[C;H0:2]1(-[C;H3:3])-[c;H0:4]2:[n;H1:5]:[c;H0:6]3:[c;H1:7]:[c;H1:8]:[c;H0:9](-[Br"
+        },
+        {
+          "tid": "RR:03-5CF581-EB5A11-7F3D43",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H2:1]-[c;H0:2]1:[n;H0:3]:[c;H0:4](-[O;H1:5]):[n;H0:6]:[c;H0:7](-[Cl;H0;+0:8]):[n;H0:9]:"
+        },
+        {
+          "tid": "RR:03-3841DC-84A04A-5D99A7",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[Cl;H0;+0:1]-[c;H0:2]1:[c;H1:3]:[c;H1:4]:[c;H0:5]2:[n;H1:6]:[c;H1:7]:[c;H0:8](-[C;H2:9]-[C"
+        }
+      ]
+    },
+    "-oh_or_ester->+halide": {
+      "count": 150,
+      "sources": {
+        "rhea": 12,
+        "metanetx": 35,
+        "uspto": 103
+      },
+      "top_ecs": [
+        "3.8.1.5",
+        "3.8.1.7",
+        "3.8.1.8",
+        "3.8.1.6"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-50B700-AF1954-3C46A5",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:11312",
+          "eq": "atrazine + H2O = hydroxyatrazine + chloride + H(+)"
+        },
+        {
+          "tid": "RR:03-0C2BB1-740D51-616A6F",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:11944",
+          "eq": "(3R,6R)-1,3,4,6-tetrachlorocyclohexa-1,4-diene + 2 H2O = 2,5-dichlorocyclohexa-2,5-dien-1,4-diol + 2 chloride + 2 H(+)"
+        },
+        {
+          "tid": "RR:03-B0DA14-F3ABC2-FA5AE2",
+          "src": "metanetx",
+          "rcnt": 7,
+          "smarts": "[n;H0:1]:[c;H0:2](:[n;H0:3])-[O;H1:4]>>[Cl;H0]-[c;H0:2](:[n;H0:1]):[n;H0:3].[O;H2:4]"
+        },
+        {
+          "tid": "RR:03-A23F8A-A23AB8-C88724",
+          "src": "metanetx",
+          "rcnt": 6,
+          "smarts": "[c;H0:1]:[n;H0:2]:[c;H0:3](:[n;H0:4]:[c;H0:5])-[O;H1:6]>>[Cl;H0]-[c;H0:3](:[n;H0:4]:[c;H0:"
+        }
+      ]
+    },
+    "-halide->+carbonyl+oh_or_ester": {
+      "count": 142,
+      "sources": {
+        "uspto": 142
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-0E6682-87C32E-5A85EC",
+          "src": "uspto",
+          "rcnt": 20,
+          "smarts": "[Br;H0]-[c;H0:1]1:[c;H1:2]:[c;H1:3]:[c;H0:4]:[c;H1:5]:[c;H1:6]:1>>[C;H3]-[C;H2]-[O;H0]-[C;"
+        },
+        {
+          "tid": "RR:03-A301BA-292277-8F8708",
+          "src": "uspto",
+          "rcnt": 20,
+          "smarts": "[Br;H0]-[c;H0:1](:[c;H1:2]:[c;H1:3]):[c;H1:4]:[c;H1:5]>>[C;H3]-[C;H2]-[O;H0]-[C;H0](=[O;H0"
+        }
+      ]
+    },
+    "-amine->+amide": {
+      "count": 123,
+      "sources": {
+        "rhea": 29,
+        "metanetx": 14,
+        "uspto": 80
+      },
+      "top_ecs": [
+        "1.14.14.42",
+        "1.14.19.52",
+        "6.7.1.2",
+        "1.7.1.16"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-2A5EAF-B3DE8C-7E1E09",
+          "src": "rhea",
+          "rcnt": 5,
+          "smarts": "[O;H0:1]=[C;H0:2](-[O;H1:3])-[C;H1:4](-[C;H2:5]-[C;H2:6]-[C;H2:7])-[N;H2:8]>>[O;H0:1]=[C;H"
+        },
+        {
+          "tid": "RR:03-1939EB-8415FC-CDFE63",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:80915",
+          "eq": "17,18-epoxy-17-hydroxycur-19-ene + acetyl-CoA = diaboline + CoA"
+        },
+        {
+          "tid": "RR:03-7322A0-65C414-038261",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[O;H0:1]=[C;H0:2](-[O;H1:3])-[C;H1:4](-[C;H2:5]-[C;H1:6])-[N;H2:7]>>[O;H0:1]=[C;H0:2]=[O;H"
+        },
+        {
+          "tid": "RR:03-4817A4-7F9065-9C5353",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H2;+0:1]-[c;H0:2]1:[c;H1:3]:[c;H0:4](-[C;H1:5]=[C;H1:6]-[C;H0:7]):[c;H1:8]:[c;H1:9]:[c;"
+        }
+      ]
+    },
+    "-oh_or_ester->+alkene+carbonyl": {
+      "count": 121,
+      "sources": {
+        "rhea": 48,
+        "metanetx": 59,
+        "uspto": 14
+      },
+      "top_ecs": [
+        "4.2.1",
+        "4.2.1.137",
+        "4.2.1.138",
+        "4.2.1.161"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-9520FA-730A53-1027D2",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:19769",
+          "eq": "phaseollidin hydrate = phaseollidin + H2O"
+        },
+        {
+          "tid": "RR:03-018575-1380B7-616B3A",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:30455",
+          "eq": "(1S,4aS)-1,4a-dimethyl-1,2,3,4,4a,5,6,8a-octahydronaphthalene + H2O = (-)-geosmin"
+        },
+        {
+          "tid": "RR:03-43EE49-BA5FCF-E7AFE9",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H3:1]-[C;H0:2](-[C;H2:3]-[C;H0:4](-[C;H2:5])(-[C;H1:6])-[O;H1:7])-[C;H2:8]>>([C;H2:1]=["
+        },
+        {
+          "tid": "RR:03-5DB5D2-413FEB-D618A5",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H3:1]-[C;H0:2]12-[C;H2:3]-[C;H2:4]-[C;H2:5]-[C;H0:6](-[O;H1:7])(-[C;H2:8]-1)-[C;H1:9]1-"
+        }
+      ]
+    },
+    "-carbonyl+oh_or_ester->": {
+      "count": 119,
+      "sources": {
+        "rhea": 11,
+        "metanetx": 18,
+        "uspto": 90
+      },
+      "top_ecs": [
+        "1.3.99.17",
+        "2.3.1",
+        "4.2.1.27",
+        "3.8.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-2DBC9B-257E50-1377D3",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:25928",
+          "eq": "3-methylquinoline + A + H2O = 3-methylquinolin-2(1H)-one + AH2"
+        },
+        {
+          "tid": "RR:03-2ECABA-604658-3C35A0",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:25936",
+          "eq": "8-methylquinoline + A + H2O = 8-methylquinolin-2(1H)-one + AH2"
+        },
+        {
+          "tid": "RR:03-96F500-2151F0-6931D5",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[C;H3]-[C;H0](=[O;H0])-[O;H1:1]>>[O;H2:1]"
+        },
+        {
+          "tid": "RR:03-150A0D-A7D0B2-5625F2",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H3:1]-[c;H0:2]1:[c;H0:3](=[O;H0:4]):[n;H1:5]:[c;H0:6]2:[c;H1:7]:[c;H1:8]:[c;H1:9]:[c;H1"
+        }
+      ]
+    },
+    "-amine->+alkene+amide": {
+      "count": 118,
+      "sources": {
+        "rhea": 12,
+        "metanetx": 3,
+        "uspto": 103
+      },
+      "top_ecs": [
+        "6.7.1.2",
+        "6.7.1.1",
+        "1.14.14.33",
+        "1.14.13"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-327D8D-C38324-E4145B",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[N;H2;+0:1]-[c;H0:2]1:[c;H1:3]:[c;H0:4]:[c;H1:5]:[c;H1:6]:[c;H0:7]:1-[O;H1:8]>>[N;H0;+1](="
+        },
+        {
+          "tid": "RR:03-ABD6B2-D09925-14E021",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[N;H2;+0:1]-[c;H0:2]1:[c;H1:3]:[c;H0:4](-[C;H1:5]):[c;H1:6]:[c;H1:7]:[c;H0:8]:1-[O;H1:9]>>"
+        },
+        {
+          "tid": "RR:03-C9C466-8AB158-43F4DA",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H0:1]-[C;H2:2]-[N;H1:3]-[C;H2:4]-[C;H2:5]-[N;H1:6]-[C;H2:7]-[C;H0:8]>>[O;H0]=[C;H0](-[O"
+        },
+        {
+          "tid": "RR:03-D7C4B5-33F3CF-7BED6D",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H2:1]-[N;H1:2]-[C;H2:3]-[C;H2:4]-[N;H1:5]-[C;H2:6]>>[O;H0]=[C;H0](-[O;H1])-[C;H2]-[N;H0"
+        }
+      ]
+    },
+    "-alkene+amine->": {
+      "count": 116,
+      "sources": {
+        "rhea": 29,
+        "metanetx": 35,
+        "uspto": 52
+      },
+      "top_ecs": [
+        "4.2.1.65",
+        "4.2.1.103",
+        "1.21.99.1",
+        "1.13.12.13"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-D26E99-FD76EC-4889FB",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[C;H0:1]1-[C;H2:2]-[C;H0:3](-[C;H0:4](=[O;H0:5])-[O;H0:6])=[C;H0:7]2-[C;H0:8](-[C;H2:9])(-"
+        },
+        {
+          "tid": "RR:03-244588-3E5A4F-1972F5",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[O;H0:1]=[C;H0:2](-[C;H2:3]-[c;H0:4]1:[c;H1:5]:[c;H1:6]:[c;H1:7]:[c;H1:8]:[c;H1:9]:1)-[N;H"
+        },
+        {
+          "tid": "RR:03-31E3BA-4B88B0-08550D",
+          "src": "metanetx",
+          "rcnt": 4,
+          "smarts": "[O;H0:1]=[C;H0:2]1-[C;H2:3]-[C;H2:4]-[C;H0:5](-[C;H0:6])=[C;H1:7]-[N;H1:8]-1>>[O;H1:1]-[c;"
+        },
+        {
+          "tid": "RR:03-94DE4B-15CCCD-30CD29",
+          "src": "metanetx",
+          "rcnt": 4,
+          "smarts": "[O;H0:1]=[C;H0:2]1-[C;H2:3]-[C;H2:4]-[C;H0:5]=[C;H1:6]-[N;H1:7]-1>>[O;H1:1]-[c;H0:2]1:[c;H"
+        }
+      ]
+    },
+    "->+amide+halide": {
+      "count": 108,
+      "sources": {
+        "rhea": 10,
+        "metanetx": 10,
+        "uspto": 88
+      },
+      "top_ecs": [
+        "1.14.15.23",
+        "1.2.3.1",
+        "2.5.1.159",
+        "2.5.1.M17"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-082772-F5C4E3-DAA3BA",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[O;H0:1]-[C;H1:2]=[O;H0:3]>>[C;H3]-[C;H2]-[c;H0]1:[c;H1]:[c;H1]:[c;H1]:[c;H0](-[C;H2]-[C;H"
+        },
+        {
+          "tid": "RR:03-0198F3-070D67-D1B5DA",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H2:1]-[C;H2:2]-[C;H2:3]-[O;H0:4]-[C;H1:5]=[O;H0:6]>>[C;H3]-[C;H2]-[c;H0]1:[c;H1]:[c;H1]"
+        },
+        {
+          "tid": "RR:03-30E291-6661B7-69FD13",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H3:1]-[C;H0:2](-[C;H3:3])=[C;H1:4]-[C;H2:5]-[O;H0:6]-[P;H0:7](=[O;H0:8])(-[O;H1:9])-[O;"
+        },
+        {
+          "tid": "RR:03-89A51B-F5C4E3-0E9B29",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[C;H1:1](-[O;H0:2])=[O;H0:3]>>[C;H3]-[C;H2]-[c;H0]1:[c;H1]:[c;H1]:[c;H1]:[c;H0](-[C;H2]-[C"
+        }
+      ]
+    },
+    "-alkene->+amide+halide": {
+      "count": 105,
+      "sources": {
+        "rhea": 3,
+        "metanetx": 3,
+        "uspto": 99
+      },
+      "top_ecs": [
+        "1.21.98.2",
+        "1.21.3.9"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-2DF0CE-F3D6FF-660187",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[N;H1:1]=[C;H0:2](-[C;H0:3])-[C;H2:4]-[c;H0:5]>>[Cl;H0]-[c;H0]1:[c;H1]:[c;H1]:[c;H1]:[c;H0"
+        },
+        {
+          "tid": "RR:03-8D2CEA-503B58-EC60C2",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[N;H1:1]=[C;H0:2]-[C;H2:3]>>[Cl;H0]-[c;H0]1:[c;H1]:[c;H1]:[c;H1]:[c;H0]2:[c;H0](-[c;H0]3:["
+        },
+        {
+          "tid": "RR:03-5D5823-F3D6FF-99A98B",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[N;H1:1]=[C;H0:2](-[C;H2:3]-[c;H0:4])-[C;H0:5]>>[Cl;H0]-[c;H0]1:[c;H1]:[c;H1]:[c;H1]:[c;H0"
+        },
+        {
+          "tid": "RR:03-B2E748-874432-CACE1E",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H1:1]=[C;H0:2](-[C;H2:3]-[c;H0:4](:[c;H1:5]):[c;H0:6])-[C;H0:7]>>[Cl;H0]-[c;H0]1:[c;H1]"
+        }
+      ]
+    },
+    "-halide->+amide": {
+      "count": 98,
+      "sources": {
+        "uspto": 98
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-76EEEC-56EA8D-7B1156",
+          "src": "uspto",
+          "rcnt": 8,
+          "smarts": "[Cl;H0]-[C;H0:1](=[O;H0:2])-[c;H0:3]>>[C;H3]-[N;H0](-[C;H3])-[C;H0:1](=[O;H0:2])-[c;H0:3]"
+        },
+        {
+          "tid": "RR:03-6DB79C-7A4776-46036E",
+          "src": "uspto",
+          "rcnt": 6,
+          "smarts": "[Cl;H0]-[S;H0:1](-[c;H0:2])(=[O;H0:3])=[O;H0:4]>>[C;H2]1-[C;H2]-[N;H0](-[S;H0:1](-[c;H0:2]"
+        }
+      ]
+    },
+    "-amine->+alkene": {
+      "count": 94,
+      "sources": {
+        "rhea": 11,
+        "metanetx": 62,
+        "uspto": 21
+      },
+      "top_ecs": [
+        "1.14.13",
+        "1.14.14.42",
+        "4.1.99.27",
+        "3.2.1.18"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-5FEC47-8B0C61-B136B2",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[N;H2:1]-[C;H1:2](-[C;H2:3]-[C;H2:4]-[C;H0:5](=[O;H0:6])-[O;H1:7])-[C;H0:8](=[O;H0:9])-[O;"
+        },
+        {
+          "tid": "RR:03-39CC9F-BA240E-4733B9",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H3:1]-[O;H0:2]-[c;H0:3]1:[c;H1:4]:[c;H1:5]:[c;H0:6](-[C;H0:7](=[O;H0:8])-[O;H1:9]):[c;H"
+        },
+        {
+          "tid": "RR:03-E4CE97-548758-B78143",
+          "src": "metanetx",
+          "rcnt": 26,
+          "smarts": "[C;H2:1]-[C;H2:2]-[C;H2:3]-[C;H1:4](-[N;H2:5])-[C;H0:6](=[O;H0:7])-[O;H1:8]>>[C;H0:6](=[O;"
+        },
+        {
+          "tid": "RR:03-F3BF57-BD9B50-4E97FF",
+          "src": "metanetx",
+          "rcnt": 26,
+          "smarts": "[C;H2:1]-[C;H2:2]-[C;H1:3](-[N;H2:4])-[C;H0:5](=[O;H0:6])-[O;H1:7]>>[C;H0:5](=[O;H0:6])=[O"
+        }
+      ]
+    },
+    "-amide->+amine": {
+      "count": 94,
+      "sources": {
+        "metanetx": 16,
+        "uspto": 78
+      },
+      "top_ecs": [
+        "1.7.1",
+        "1.7.1.9",
+        "1",
+        "1.7.2.6"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-4ADC14-779000-6288AB",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[O;H0:1]-[n;H0:2]1:[c;H1:3]:[c;H1:4]:[c;H0:5](-[N;H0;+1:6](-[O;H0;-1:7])=[O;H0:8]):[c;H0:9"
+        },
+        {
+          "tid": "RR:03-D8841E-3C267B-25F5A2",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[c;H1:1]:[c;H1:2]:[c;H0:3](-[N;H0;+1:4](-[O;H0;-1:5])=[O;H0:6]):[c;H0:7](:[c;H1:8]):[c;H0:"
+        },
+        {
+          "tid": "RR:03-BB846B-9AFA77-4B6A5A",
+          "src": "uspto",
+          "rcnt": 25,
+          "smarts": "[O;H0;-1]-[N;H0;+1:1](=[O;H0])-[c;H0:2](:[c;H0:3](-[O;H0:4]):[c;H1:5]):[c;H1:6]:[c;H1:7]>>"
+        },
+        {
+          "tid": "RR:03-D5F4F0-7D98A1-94C4E9",
+          "src": "uspto",
+          "rcnt": 22,
+          "smarts": "[O;H0;-1]-[N;H0;+1:1](=[O;H0])-[c;H0:2]1:[c;H1:3]:[c;H1:4]:[c;H0:5](-[O;H0:6]):[c;H1:7]:[c"
+        }
+      ]
+    },
+    "-carbonyl->+amine": {
+      "count": 80,
+      "sources": {
+        "rhea": 23,
+        "metanetx": 55,
+        "uspto": 2
+      },
+      "top_ecs": [
+        "3.5.99",
+        "1.4.3.4",
+        "4.3.1.30",
+        "4.4.1.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-4F6C0A-B93D9B-3C9C49",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:39647",
+          "eq": "dTDP-4-amino-4,6-dideoxy-alpha-D-glucose + AH2 + S-adenosyl-L-methionine = dTDP-3-dehydro-4,6-dideoxy-alpha-D-glucose + 5'-deoxyadenosine + L-methionine + A + NH4(+) + H(+)"
+        },
+        {
+          "tid": "RR:03-1FF0F1-73F705-5F2197",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[C;H3:1]-[C;H0:2](=[O;H0:3])-[C;H1:4](-[C;H3:5])-[O;H1:6]>>[N;H2]-[C;H1:2](-[C;H3:1])-[C;H"
+        },
+        {
+          "tid": "RR:03-952DE9-2FEAA0-3241A5",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H0:1](-[C;H3:2])(-[C;H0:3])=[O;H0:4]>>[N;H2]-[C;H1:1](-[C;H2:2]-[S;H0]-[C;H0](-[C;H2]-["
+        },
+        {
+          "tid": "RR:03-231956-680234-FBD37B",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H1:1](-[c;H0:2]1:[c;H1:3]:[c;H1:4]:[c;H0:5](-[O;H1:6]):[c;H0:7](-[O;H1:8]):[c;H1:9]:1)="
+        }
+      ]
+    },
+    "-alkene+amide->": {
+      "count": 74,
+      "sources": {
+        "rhea": 32,
+        "metanetx": 33,
+        "uspto": 9
+      },
+      "top_ecs": [
+        "1.14.13.224",
+        "1.1.1.328",
+        "1.13.11.47",
+        "1.13.11.9"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-E173EA-363044-B5BF24",
+          "src": "rhea",
+          "rcnt": 4,
+          "smarts": "[O;H0:1]=[C;H0:2]1-[N;H1:3]-[C;H0:4](-[c;H0:5]2:[c;H1:6]:[n;H1:7]:[c;H0:8]:[c;H0:9]:2:[c;H"
+        },
+        {
+          "tid": "RR:03-739B71-391A46-91D752",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[O;H0:1]=[C;H0:2]1-[N;H0:3]=[C;H0:4]-[C;H0:5](=[C;H0:6]2-[C;H1:7]=[C;H0:8]-[C;H0:9](=[O;H0"
+        },
+        {
+          "tid": "RR:03-231C96-99002A-784314",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[N;H1:1]=[C;H0:2](-[C;H2:3]-[c;H0:4]1:[c;H1:5]:[n;H1:6]:[c;H0:7]2:[c;H0:8](-[Cl;H0:9]):[c;"
+        },
+        {
+          "tid": "RR:03-027E69-DC29ED-4D2679",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H2:1]-[C;H2:2]-[C;H2:3]-[C;H0:4]1=[C;H1:5]-[C;H0:6](=[O;H0:7])-[C;H0:8](=[O;H0:9])-[C;H"
+        }
+      ]
+    },
+    "-alkene->+amine": {
+      "count": 70,
+      "sources": {
+        "rhea": 13,
+        "metanetx": 38,
+        "uspto": 19
+      },
+      "top_ecs": [
+        "2.8.2",
+        "2.8.2.38",
+        "2.8.2.24",
+        "2.1.1.107"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-03FBFC-1E2F7B-63F73A",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[C;H3:1]-[O;H0:2]-[c;H0:3]1:[c;H1:4]:[c;H0:5]2:[c;H0:6](:[c;H1:7]:[c;H0:8]:1-[O;H1:9])-[C;"
+        },
+        {
+          "tid": "RR:03-08D934-B1C04B-E0D733",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[c;H0:1]:[c;H1:2]:[c;H0:3]1:[c;H0:4](:[c;H1:5])-[C;H2:6]-[N;H0:7]2-[C;H2:8]-[C;H2:9]-[C;H0"
+        },
+        {
+          "tid": "RR:03-519BF2-8DE765-A60F1C",
+          "src": "metanetx",
+          "rcnt": 5,
+          "smarts": "[S;H0:1](=[O;H0:2])(=[O;H0:3])(-[O;H1:4])-[O;H0:5]-[N;H0:6]=[C;H0:7]>>[C;H0:7]=[N;H0:6]-[O"
+        },
+        {
+          "tid": "RR:03-5B9FF6-EB4E95-89C10E",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H1:1]-[C;H0:2](=[O;H0:3])-[S;H0:4]-[C;H2:5]-[C;H2:6]-[N;H0:7]=[C;H0:8](-[O;H1:9])-[C;H2"
+        }
+      ]
+    },
+    "-alkene->+halide": {
+      "count": 65,
+      "sources": {
+        "rhea": 8,
+        "metanetx": 17,
+        "uspto": 40
+      },
+      "top_ecs": [
+        "1.21.98.2",
+        "1.21.3.9",
+        "1.13.99",
+        "1.14.13"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-1C1ADA-6BFBA6-EC61DD",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[N;H1:1]=[C;H0:2](-[C;H0:3](=[O;H0:4])-[O;H1:5])-[C;H2:6]-[c;H0:7](:[c;H1:8]):[c;H0:9]>>[C"
+        },
+        {
+          "tid": "RR:03-F989A5-F07289-963A27",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:25189",
+          "eq": "chloroacetate + H2O = glycolate + chloride + H(+)"
+        },
+        {
+          "tid": "RR:03-74B40E-14F144-9F9041",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[N;H1:1]=[C;H0:2](-[C;H2:3]-[c;H0:4]1:[c;H1:5]:[n;H1:6]:[c;H0:7]:[c;H0:8]:1:[c;H1:9])-[C;H"
+        },
+        {
+          "tid": "RR:03-C70447-6BFBA6-40B4FE",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[N;H1:1]=[C;H0:2](-[C;H2:3]-[c;H0:4](:[c;H1:5]):[c;H0:6])-[C;H0:7](=[O;H0:8])-[O;H1:9]>>[C"
+        }
+      ]
+    },
+    "-halide->+alkene+amide": {
+      "count": 64,
+      "sources": {
+        "uspto": 64
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-C9C5E3-811A5C-C24DDF",
+          "src": "uspto",
+          "rcnt": 13,
+          "smarts": "[Br;H0]-[C;H2:1]>>[O;H0]=[C;H0]1-[N;H0](-[C;H2:1])-[C;H0](=[O;H0])-[c;H0]2:[c;H1]:[c;H1]:["
+        },
+        {
+          "tid": "RR:03-E21F90-811A5C-8BBBF7",
+          "src": "uspto",
+          "rcnt": 11,
+          "smarts": "[Cl;H0]-[C;H2:1]>>[O;H0]=[C;H0]1-[N;H0](-[C;H2:1])-[C;H0](=[O;H0])-[c;H0]2:[c;H1]:[c;H1]:["
+        }
+      ]
+    },
+    "-carbonyl+oh_or_ester->+amine": {
+      "count": 62,
+      "sources": {
+        "rhea": 28,
+        "metanetx": 24,
+        "uspto": 10
+      },
+      "top_ecs": [
+        "1.4.1.28",
+        "1.4.9.1",
+        "4.3.1.15",
+        "3.5.99.13"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-9EC1C2-6119F6-0C0B91",
+          "src": "rhea",
+          "rcnt": 4,
+          "smarts": "[C;H2:1]-[C;H2:2]-[C;H0:3](-[C;H3:4])=[O;H0:5]>>[N;H2]-[C;H1:3](-[C;H2:2]-[C;H2:1])-[C;H3:"
+        },
+        {
+          "tid": "RR:03-34498D-6D89BE-B360A0",
+          "src": "rhea",
+          "rcnt": 3,
+          "smarts": "[C;H2:1]-[C;H2:2]-[C;H2:3]-[C;H0:4](-[C;H3:5])=[O;H0:6]>>[N;H2]-[C;H1:4](-[C;H2:3]-[C;H2:2"
+        },
+        {
+          "tid": "RR:03-952DE9-35B9A1-1335E6",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H0:1](-[C;H3:2])(-[C;H0:3])=[O;H0:4]>>[N;H2]-[C;H1:1](-[C;H2:2]-[S;H0]-[C;H2]-[c;H0]1:["
+        },
+        {
+          "tid": "RR:03-583F54-71F31B-1B893C",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "([C;H3:1].[C;H0:2]=[O;H0:3])>>([C;H3]-[Se;H0]-[C;H2:1].[N;H2]-[C;H1:2]).[O;H2:3]"
+        }
+      ]
+    },
+    "-oh_or_ester->+amine+halide": {
+      "count": 55,
+      "sources": {
+        "uspto": 55
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-BF7F4A-62BBB0-6E118E",
+          "src": "uspto",
+          "rcnt": 11,
+          "smarts": "[O;H1]-[C;H0:1]>>[Cl;H0]-[c;H0]1:[c;H1]:[c;H1]:[c;H0](-[C;H2]-[N;H1]-[C;H0:1]):[c;H1]:[c;H"
+        },
+        {
+          "tid": "RR:03-BF7F4A-3D5641-9FEDE3",
+          "src": "uspto",
+          "rcnt": 10,
+          "smarts": "[O;H1]-[C;H0:1]>>[F;H0]-[C;H0](-[F;H0])(-[F;H0])-[C;H2]-[N;H1]-[C;H0:1]"
+        }
+      ]
+    },
+    "-alkene+amide->+amine": {
+      "count": 54,
+      "sources": {
+        "metanetx": 1,
+        "uspto": 53
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-94DB33-8E1360-77ABE3",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[O;H0]=[C;H0](-[O;H1])-[C;H2]-[C;H0](=[O;H0])-[N;H0:1]>>[N;H1:1]"
+        },
+        {
+          "tid": "RR:03-FA41BD-8E1360-E776F1",
+          "src": "uspto",
+          "rcnt": 136,
+          "smarts": "[O;H0]=[C;H0]1-[c;H0]2:[c;H1]:[c;H1]:[c;H1]:[c;H1]:[c;H0]:2-[C;H0](=[O;H0])-[N;H0:1]-1>>[N"
+        }
+      ]
+    },
+    "-amide+amine->+alkene": {
+      "count": 52,
+      "sources": {
+        "rhea": 21,
+        "metanetx": 29,
+        "uspto": 2
+      },
+      "top_ecs": [
+        "2.8.4.2",
+        "1.2.1.88",
+        "1.3.3.13",
+        "2.3.1.194"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-37F110-7E4464-01B6D5",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "([N;H2:1].[C;H0:2](=[O;H0:3])-[O;H1:4])>>[N;H0:1]=[C;H1:2].[O;H2:3].[O;H2:4]"
+        },
+        {
+          "tid": "RR:03-9EC60E-16FB5D-86BCAF",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "([N;H2:1]-[C;H1:2].[C;H2:3]-[C;H0:4](=[O;H0:5])-[O;H1:6])>>[N;H0:1](-[C;H1:2])=[C;H1:4]-[C"
+        },
+        {
+          "tid": "RR:03-E5E062-09C2F4-A16F48",
+          "src": "metanetx",
+          "rcnt": 4,
+          "smarts": "([C;H1:1]-[N;H2:2].[C;H2:3]-[C;H0:4](=[O;H0:5])-[O;H1:6])>>[C;H1:1]-[N;H0:2]=[C;H1:4]-[C;H"
+        },
+        {
+          "tid": "RR:03-E5E062-09C2F4-A14835",
+          "src": "metanetx",
+          "rcnt": 4,
+          "smarts": "([C;H1:1]-[N;H2:2].[C;H1:3]-[C;H0:4](=[O;H0:5])-[O;H1:6])>>[C;H1:1]-[N;H0:2]=[C;H1:4]-[C;H"
+        }
+      ]
+    },
+    "-halide->+alkene+amine": {
+      "count": 52,
+      "sources": {
+        "uspto": 52
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-E21F90-024D4B-AB4073",
+          "src": "uspto",
+          "rcnt": 9,
+          "smarts": "[Cl;H0]-[c;H0:1]>>[N;H1]=[C;H0](-[N;H2])-[N;H1]-[c;H0:1]"
+        },
+        {
+          "tid": "RR:03-7D88B8-678958-C95396",
+          "src": "uspto",
+          "rcnt": 8,
+          "smarts": "[Cl;H0]-[c;H0:1](:[n;H0:2]):[c;H0:3]>>[N;H1]=[C;H0](-[N;H2])-[N;H1]-[c;H0:1](:[n;H0:2]):[c"
+        }
+      ]
+    },
+    "-alkene+carbonyl->+halide": {
+      "count": 51,
+      "sources": {
+        "metanetx": 8,
+        "uspto": 43
+      },
+      "top_ecs": [
+        "4.5.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-B822E1-FA588E-4B7769",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H2:1]-[C;H0:2](=[C;H2:3])-[C;H0:4]>>[Cl;H0]-[c;H0]1:[c;H1]:[c;H0](-[S;H0]-[C;H2:3]-[C;H"
+        },
+        {
+          "tid": "RR:03-06F045-83C33D-48C3A7",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H2:1]=[C;H0:2](-[c;H0:3](:[c;H1:4]:[c;H1:5]):[c;H1:6]:[c;H1:7])-[c;H0:8](:[c;H1:9]:[c;H"
+        },
+        {
+          "tid": "RR:03-46B7EC-2D112B-F5FA53",
+          "src": "uspto",
+          "rcnt": 16,
+          "smarts": "[O;H0]=[C;H1:1]>>[F;H0]-[C;H0](-[F;H0])(-[F;H0])-[c;H0]1:[n;H0]:[n;H0]:[c;H0]2:[c;H1]:[c;H"
+        },
+        {
+          "tid": "RR:03-6D4CC6-4CA35B-B856A1",
+          "src": "uspto",
+          "rcnt": 16,
+          "smarts": "[O;H0]=[C;H1:1]-[c;H0:2]>>[F;H0]-[C;H0](-[F;H0])(-[F;H0])-[c;H0]1:[n;H0]:[n;H0]:[c;H0]2:[c"
+        }
+      ]
+    },
+    "-alkene+carbonyl->+amine+halide": {
+      "count": 46,
+      "sources": {
+        "uspto": 46
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-88A45C-4F0642-32B065",
+          "src": "uspto",
+          "rcnt": 18,
+          "smarts": "[N;H0:1]=[C;H0:2]>>[Cl;H0]-[C;H0:2]-[Cl;H0].[N;H2:1]"
+        },
+        {
+          "tid": "RR:03-DBED41-A7B3C0-A96B14",
+          "src": "uspto",
+          "rcnt": 16,
+          "smarts": "[c;H0:1]-[N;H0:2]=[C;H0:3]=[S;H0:4]>>[Cl;H0]-[C;H0:3](-[Cl;H0])=[S;H0:4].[c;H0:1]-[N;H2:2]"
+        }
+      ]
+    },
+    "-amide+oh_or_ester->": {
+      "count": 45,
+      "sources": {
+        "rhea": 1,
+        "uspto": 44
+      },
+      "top_ecs": [
+        "3.5.4.24"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-20ADD6-FD4727-F9BFF8",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:14025",
+          "eq": "L-sepiapterin + H2O + H(+) = (S)-xanthopterin-B2 + NH4(+)"
+        },
+        {
+          "tid": "RR:03-FEEC21-AC7213-A4D14D",
+          "src": "uspto",
+          "rcnt": 25,
+          "smarts": "[O;H0;-1]-[N;H0;+1:1](=[O;H0])-[c;H0:2](:[c;H0:3](-[N;H1:4]):[c;H1:5]):[c;H1:6]:[c;H0:7]>>"
+        },
+        {
+          "tid": "RR:03-C69824-22D378-7A6486",
+          "src": "uspto",
+          "rcnt": 9,
+          "smarts": "[O;H0;-1]-[N;H0;+1:1](=[O;H0])-[c;H0:2](:[c;H1:3]:[c;H1:4]):[c;H0:5](:[c;H1:6])-[N;H1:7]>>"
+        }
+      ]
+    },
+    "-carbonyl+halide->": {
+      "count": 40,
+      "sources": {
+        "uspto": 40
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-802D08-B7BA94-C6561E",
+          "src": "uspto",
+          "rcnt": 8,
+          "smarts": "[Cl;H0]-[S;H0:1](=[O;H0])=[O;H0]>>[S;H1:1]"
+        },
+        {
+          "tid": "RR:03-C964FE-455864-448820",
+          "src": "uspto",
+          "rcnt": 7,
+          "smarts": "[F;H0]-[C;H0](-[F;H0])(-[F;H0])-[S;H0](=[O;H0])(=[O;H0])-[O;H0]-[c;H0:1]>>[C;H3]-[Si;H0](-"
+        }
+      ]
+    },
+    "-amine->+halide+oh_or_ester": {
+      "count": 27,
+      "sources": {
+        "metanetx": 1,
+        "uspto": 26
+      },
+      "top_ecs": [
+        "1.4.3.4"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-3754BA-D47E8B-1D6F51",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H3:1]-[N;H1:2]-[C;H3:3]>>[F;H0]-[c;H0]1:[c;H1]:[c;H1]:[c;H0](-[C;H0]2(-[C;H2]-[C;H2]-[C"
+        },
+        {
+          "tid": "RR:03-8E1360-A160D5-85BB38",
+          "src": "uspto",
+          "rcnt": 10,
+          "smarts": "[N;H1:1]>>[Cl;H0]-[c;H0]1:[n;H0]:[c;H0](-[N;H0]2-[C;H2]-[C;H2]-[O;H0]-[C;H2]-[C;H2]-2):[c;"
+        },
+        {
+          "tid": "RR:03-3754BA-777B93-D65278",
+          "src": "uspto",
+          "rcnt": 8,
+          "smarts": "[C;H2:1]-[N;H1:2]-[C;H2:3]>>[Cl;H0]-[c;H0]1:[n;H0]:[c;H0](-[N;H0]2-[C;H2]-[C;H2]-[O;H0]-[C"
+        }
+      ]
+    },
+    "-alkene->+amide+oh_or_ester": {
+      "count": 25,
+      "sources": {
+        "rhea": 9,
+        "metanetx": 13,
+        "uspto": 3
+      },
+      "top_ecs": [
+        "3.2.2.19",
+        "4.4.1.4",
+        "2.1.3",
+        "2.1.1.107"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-8249FE-C26B85-D53B50",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[N;H1:1]=[C;H0:2](-[N;H2:3])-[N;H1:4]-[C;H2:5]-[C;H2:6]-[C;H2:7]-[C;H2:8]-[N;H2:9]>>[N;H2]"
+        },
+        {
+          "tid": "RR:03-0CD385-6ED71F-71D7F4",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:43028",
+          "eq": "D-cysteate = 2-aminoprop-2-enoate + sulfite + H(+)"
+        },
+        {
+          "tid": "RR:03-0CD385-399909-66A29E",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H2:1]=[C;H0:2](-[N;H2:3])-[C;H0:4]>>[C;H3]-[S;H0](=[O;H0])-[C;H2:1]-[C;H1:2](-[N;H2:3])"
+        },
+        {
+          "tid": "RR:03-0CD385-C2588D-37B6ED",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H2:1]=[C;H0:2](-[N;H2:3])-[C;H0:4]>>[C;H3]-[C;H2]-[S;H0](=[O;H0])-[C;H2:1]-[C;H1:2](-[N"
+        }
+      ]
+    },
+    "-amine+oh_or_ester->": {
+      "count": 24,
+      "sources": {
+        "rhea": 4,
+        "metanetx": 6,
+        "uspto": 14
+      },
+      "top_ecs": [
+        "4.2.1.172",
+        "3.5.2.1",
+        "1.5.1.12"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-041FE2-7707F4-72DB28",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:54644",
+          "eq": "trans-4-hydroxy-L-proline = (S)-1-pyrroline-5-carboxylate + H2O + H(+)"
+        },
+        {
+          "tid": "RR:03-5203B7-DBF3B1-C599E6",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:18653",
+          "eq": "barbiturate + H2O = 3-oxo-3-ureidopropanoate"
+        },
+        {
+          "tid": "RR:03-69F673-534C04-AD64F7",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "([O;H0]=[C;H0:1](-[C;H1:2])-[O;H1:3].[C;H1:4]-[N;H2:5])>>[C;H1:4]-[N;H0:5]=[C;H1:1]-[C;H1:"
+        },
+        {
+          "tid": "RR:03-7CA981-D227C9-408D2C",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H0:1]-[C;H1:2]1-[C;H2:3]-[C;H1:4](-[O;H1:5])-[C;H2:6]-[N;H1:7]-1>>[C;H0:1]-[C;H1:2]1-[C"
+        }
+      ]
+    },
+    "-alkene+amine->+amide": {
+      "count": 21,
+      "sources": {
+        "rhea": 11,
+        "metanetx": 3,
+        "uspto": 7
+      },
+      "top_ecs": [
+        "6.3.3.4",
+        "1.14.99.68",
+        "1.7.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-0BE93C-8C3D1B-DBE2A5",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "([O;H0:1]=[C;H0:2]-[O;H1:3].[N;H1:4])>>[N;H0:4]-[C;H0:2]=[O;H0:3].[O;H0]=[P;H0](-[O;H1])(-"
+        },
+        {
+          "tid": "RR:03-2370C0-AD5DAE-DC8CF8",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[O;H0:1]=[C;H0:2](-[O;H1:3])-[c;H0:4]1:[c;H1:5]:[c;H1:6]:[c;H0:7](-[N;H2;+0:8]):[c;H1:9]:["
+        },
+        {
+          "tid": "RR:03-233C90-BEDE06-8B887A",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[O;H0:1]=[C;H0:2]1-[C;H2:3]-[C;H2:4]-[C;H0:5]2(-[C;H2:6]-[C;H2:7]-1)-[C;H2:8]-[C;H1:9]1-[C"
+        },
+        {
+          "tid": "RR:03-AE0D08-0FCFBF-B3A36F",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[O;H0:1]=[C;H0:2](-[O;H1:3])-[c;H0:4]1:[c;H1:5]:[c;H1:6]:[c;H1:7]:[c;H1:8]:[c;H0:9]:1-[N;H"
+        }
+      ]
+    },
+    "-carbonyl+halide->+amine": {
+      "count": 21,
+      "sources": {
+        "uspto": 21
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-02209F-2FD423-39A702",
+          "src": "uspto",
+          "rcnt": 17,
+          "smarts": "[Br;H0]-[C;H2:1]-[C;H0:2]=[O;H0]>>[N;H2]-[c;H0]1:[n;H0]:[c;H0:2]:[c;H1:1]:[s;H0]:1"
+        },
+        {
+          "tid": "RR:03-02209F-2FD423-B41B49",
+          "src": "uspto",
+          "rcnt": 14,
+          "smarts": "[Br;H0]-[C;H1:1]-[C;H0:2]=[O;H0]>>[N;H2]-[c;H0]1:[n;H0]:[c;H0:2]:[c;H0:1]:[s;H0]:1"
+        }
+      ]
+    },
+    "->+alkene+halide": {
+      "count": 18,
+      "sources": {
+        "rhea": 4,
+        "metanetx": 10,
+        "uspto": 4
+      },
+      "top_ecs": [
+        "2.1.3",
+        "2.2.1.8",
+        "2.7.2.2"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-DA2FFB-667807-1D775A",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:11748",
+          "eq": "fluoroacetaldehyde + L-threonine = 4-fluoro-L-threonine + acetaldehyde"
+        },
+        {
+          "tid": "RR:03-0AE247-9F3A34-84A283",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:59892",
+          "eq": "L-2-amino-4-chloropent-4-enoate = L-propargylglycine + chloride + H(+)"
+        },
+        {
+          "tid": "RR:03-DB1747-83241B-F9E3D6",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[O;H0:1]=[P;H0:2](-[O;H0:3]-[C;H0:4](-[N;H2:5])=[O;H0:6])(-[O;H1:7])-[O;H1:8]>>[C;H3]-[O;H"
+        },
+        {
+          "tid": "RR:03-3570B5-9000B0-0EDF0B",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H2:1]-[C;H0:2](=[O;H0:3])-[O;H0:4]-[P;H0:5](=[O;H0:6])(-[O;H1:7])-[O;H1:8]>>[C;H3]-[O;H"
+        }
+      ]
+    },
+    "-carbonyl+halide->+amide+amine": {
+      "count": 17,
+      "sources": {
+        "uspto": 17
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-1F26DE-25BDD2-689D48",
+          "src": "uspto",
+          "rcnt": 3,
+          "smarts": "[Cl;H0]-[S;H0:1](=[O;H0:2])(=[O;H0:3])-[c;H0:4]>>[O;H1]-[c;H0]1:[c;H1]:[c;H1]:[c;H0](-[N;H"
+        },
+        {
+          "tid": "RR:03-2D0029-A94C4E-FAA398",
+          "src": "uspto",
+          "rcnt": 3,
+          "smarts": "[Cl;H0]-[S;H0:1](-[c;H0:2](:[c;H1:3]):[c;H1:4])(=[O;H0:5])=[O;H0:6]>>[N;H1](-[c;H0]1:[n;H0"
+        }
+      ]
+    },
+    "-carbonyl->+halide": {
+      "count": 15,
+      "sources": {
+        "uspto": 15
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-7D429F-40D8BB-4B90BF",
+          "src": "uspto",
+          "rcnt": 12,
+          "smarts": "[P;H0:1](=[O;H0:2])-[C;H2:3]>>[Br;H0]-[C;H2:3].[C;H3]-[C;H2]-[O;H0:2]-[P;H0:1]"
+        },
+        {
+          "tid": "RR:03-78A23F-6A78EB-2D594B",
+          "src": "uspto",
+          "rcnt": 11,
+          "smarts": "[O;H0:1]-[P;H0:2](=[O;H0:3])(-[C;H2:4]-[c;H0:5])-[O;H0:6]>>[Br;H0]-[C;H2:4]-[c;H0:5].[C;H3"
+        }
+      ]
+    },
+    "-alkene+carbonyl->+amide": {
+      "count": 14,
+      "sources": {
+        "rhea": 3,
+        "metanetx": 10,
+        "uspto": 1
+      },
+      "top_ecs": [
+        "1.14.13.166",
+        "1.14.13.167",
+        "1.13.11.64",
+        "1.13.12"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-7874A7-7C8C58-DA8617",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[O;H0:1]=[C;H0:2]1-[C;H1:3]=[C;H1:4]-[C;H0:5](=[C;H1:6]-[C;H0:7]=[O;H0:8])-[O;H0:9]-1>>[O;"
+        },
+        {
+          "tid": "RR:03-07130F-7D42DD-D19FE3",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H0:1]1=[C;H1:2]-[C;H0:3](=[O;H0:4])-[C;H0:5](=[O;H0:6])-[C;H1;-1:7]-[C;H0:8]-1=[O;H0:9]"
+        },
+        {
+          "tid": "RR:03-19C216-7C8C58-C3802C",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H0:1]1(=[O;H0:2])-[C;H1:3]=[C;H1:4]-[C;H0:5](=[O;H0:6])-[C;H1:7]=[C;H1:8]-1>>[O;H0;-1]-"
+        },
+        {
+          "tid": "RR:03-5C2214-C8C53D-6E05FB",
+          "src": "uspto",
+          "rcnt": 2,
+          "smarts": "[O;H0]=[C;H0:1]-[O;H1]>>[O;H0;-1]-[N;H0;+1](=[O;H0])-[c;H0]1:[c;H1]:[c;H1]:[c;H0]2:[n;H1]:"
+        }
+      ]
+    },
+    "-halide->+alkene": {
+      "count": 14,
+      "sources": {
+        "metanetx": 1,
+        "uspto": 13
+      },
+      "top_ecs": [
+        "4.5.1.5"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-04DE1C-47D1D2-4E22FB",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[Cl;H0]-[C;H2:1]-[C;H1:2](-[N;H2:3])-[C;H0:4](=[O;H0:5])-[O;H1:6]>>[O;H0]=[C;H0](-[O;H1])-"
+        },
+        {
+          "tid": "RR:03-B7105D-F13213-49E905",
+          "src": "uspto",
+          "rcnt": 4,
+          "smarts": "([Cl;H0]-[C;H0:1](=[O;H0:2])-[C;H2:3].[c;H0:4]:[c;H1:5]:[c;H1:6])>>[O;H0:2]=[C;H0:1](-[C;H"
+        },
+        {
+          "tid": "RR:03-06A276-84735C-40331A",
+          "src": "uspto",
+          "rcnt": 2,
+          "smarts": "[Cl;H0]-[c;H0:1]1:[c;H1:2]:[c;H0:3]2:[c;H0:4](:[c;H1:5]:[n;H0:6]:1)-[O;H0:7]-[C;H0:8](-[C;"
+        }
+      ]
+    },
+    "-alkene+amine->+oh_or_ester": {
+      "count": 12,
+      "sources": {
+        "rhea": 2,
+        "uspto": 10
+      },
+      "top_ecs": [
+        "1.14.14.50"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-68A881-822A52-360ACB",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[C;H0:1](-[N;H1:2])=[C;H0:3]>>[O;H1]-[C;H0:3]-[C;H0:1]=[N;H0:2]"
+        },
+        {
+          "tid": "RR:03-6BC0A4-28B185-CBBFCB",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[C;H0:1]-[C;H0:2](-[N;H1:3]-[c;H0:4])=[C;H0:5](-[C;H0:6])-[C;H2:7]>>[O;H1]-[C;H0:5](-[C;H0"
+        },
+        {
+          "tid": "RR:03-31C208-CD3E15-743D9C",
+          "src": "uspto",
+          "rcnt": 10,
+          "smarts": "[S;H0:1]=[C;H0:2]-[N;H2:3]>>[C;H3]-[C;H2]-[O;H0]-[C;H0](=[O;H0])-[c;H0]1:[c;H1]:[s;H0:1]:["
+        },
+        {
+          "tid": "RR:03-2B0EEE-1C387C-F7192A",
+          "src": "uspto",
+          "rcnt": 3,
+          "smarts": "[S;H0:1]=[C;H0:2](-[c;H0:3](:[c;H1:4]):[c;H1:5])-[N;H2:6]>>[C;H3]-[C;H2]-[O;H0]-[C;H0](=[O"
+        }
+      ]
+    },
+    "-alkene+amine->+amide+oh_or_ester": {
+      "count": 12,
+      "sources": {
+        "rhea": 5,
+        "metanetx": 4,
+        "uspto": 3
+      },
+      "top_ecs": [
+        "3.1.1.123"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-BE25F4-1E324E-ED8504",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H0:1](=[C;H0:2])-[N;H1:3]>>[C;H3]-[O;H0]-[C;H0](=[O;H0])-[C;H0:2]-[C;H0:1]=[N;H0:3]"
+        },
+        {
+          "tid": "RR:03-C330FF-B69480-E87E92",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H0:1]-[C;H0:2](=[C;H0:3](-[C;H1:4])-[C;H1:5])-[N;H1:6]-[c;H0:7]>>[C;H3]-[O;H0]-[C;H0](="
+        },
+        {
+          "tid": "RR:03-68A881-1E324E-8A2578",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H0:1](-[N;H1:2])=[C;H0:3]>>[C;H3]-[O;H0]-[C;H0](=[O;H0])-[C;H0:3]-[C;H0:1]=[N;H0:2]"
+        },
+        {
+          "tid": "RR:03-6BC0A4-B69480-30DEE2",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H0:1]-[C;H0:2](-[N;H1:3]-[c;H0:4])=[C;H0:5](-[C;H1:6])-[C;H1:7]>>[C;H3]-[O;H0]-[C;H0](="
+        }
+      ]
+    },
+    "-amine+halide->": {
+      "count": 12,
+      "sources": {
+        "uspto": 12
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-2BFBB5-71D873-35287B",
+          "src": "uspto",
+          "rcnt": 14,
+          "smarts": "([Cl;H0]-[C;H2:1].[N;H1:2])>>[N;H0:2]-[C;H2:1]"
+        },
+        {
+          "tid": "RR:03-2BFBB5-E618DF-AC0A7F",
+          "src": "uspto",
+          "rcnt": 6,
+          "smarts": "([Cl;H0]-[C;H2:1].[N;H1:2])>>[C;H2:1]-[N;H0:2]"
+        }
+      ]
+    },
+    "-amide->+alkene+amine": {
+      "count": 10,
+      "sources": {
+        "rhea": 3,
+        "uspto": 7
+      },
+      "top_ecs": [
+        "6.3.3.4"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-21541A-C1CFF7-3EC4A9",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H1:1]-[N;H0:2]1-[C;H2:3]-[C;H2:4]-[C;H0:5]-1=[O;H0:6]>>[O;H0]=[C;H0:5](-[C;H2:4]-[C;H2:"
+        },
+        {
+          "tid": "RR:03-64F1D5-0BE93C-C21464",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[N;H0:1]-[C;H0:2]=[O;H0:3]>>([O;H0]=[C;H0:2]-[O;H1:3].[N;H1:1])"
+        },
+        {
+          "tid": "RR:03-64F1D5-9C7D33-6FF1ED",
+          "src": "uspto",
+          "rcnt": 11,
+          "smarts": "[N;H0:1]-[C;H0:2]=[O;H0:3]>>[N;H1:1].[O;H0]=[C;H0:2]-[O;H1:3]"
+        },
+        {
+          "tid": "RR:03-33E616-DC6678-4E3F81",
+          "src": "uspto",
+          "rcnt": 3,
+          "smarts": "[C;H3]-[C;H0](-[C;H3])(-[C;H3])-[O;H0]-[C;H0](=[O;H0])-[N;H0:1]1-[C;H2:2]-[C;H2:3]-[N;H0:4"
+        }
+      ]
+    },
+    "-alkene->+oh_or_ester": {
+      "count": 10,
+      "sources": {
+        "rhea": 4,
+        "metanetx": 5,
+        "uspto": 1
+      },
+      "top_ecs": [
+        "1.3.1.96",
+        "2.5.1.39",
+        "2.2.1.12",
+        "2.2.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-889FC9-E62F6B-5CEA52",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H2:1]-[C;H1:2]=[C;H1:3]-[C;H1:4]>>[C;H3]-[C;H0](=[O;H0])-[C;H1:2](-[C;H2:1])-[C;H2:3]-["
+        },
+        {
+          "tid": "RR:03-B0BEC9-F77F19-B4EE23",
+          "src": "rhea",
+          "rcnt": 2,
+          "smarts": "[C;H2:1]-[C;H2:2]-[C;H1:3]=[C;H0:4]>>[O;H0]=[P;H0](-[O;H1])(-[O;H1])-[O;H0]-[P;H0](=[O;H0]"
+        },
+        {
+          "tid": "RR:03-889FC9-E62F6B-E92A08",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H2:1]-[C;H1:2]=[C;H1:3]-[C;H0:4]>>[C;H3]-[C;H0](=[O;H0])-[C;H1:2](-[C;H2:1])-[C;H2:3]-["
+        },
+        {
+          "tid": "RR:03-D7FC99-C05DA4-502A57",
+          "src": "metanetx",
+          "rcnt": 5,
+          "smarts": "[C;H1:1]-[C;H2:2]-[C;H2:3]-[C;H1:4]=[C;H0:5]>>[O;H0]=[P;H0](-[O;H1])(-[O;H1])-[O;H0]-[P;H0"
+        }
+      ]
+    },
+    "-halide->+carbonyl": {
+      "count": 10,
+      "sources": {
+        "uspto": 10
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-82A2D2-7E4C47-3839B3",
+          "src": "uspto",
+          "rcnt": 3,
+          "smarts": "[Cl;H0]-[C;H2:1]-[c;H0:2]1:[c;H1:3]:[c;H1:4]:[c;H0:5](-[O;H0:6]-[C;H2:7]):[n;H0:8]:[c;H1:9"
+        },
+        {
+          "tid": "RR:03-CCE46B-A8C075-87281B",
+          "src": "uspto",
+          "rcnt": 3,
+          "smarts": "[Br;H0]-[c;H0:1]1:[c;H1:2]:[c;H1:3]:[c;H0:4](-[c;H0:5]2:[o;H0:6]:[n;H0:7]:[c;H0:8](-[C;H3:"
+        }
+      ]
+    },
+    "-amine->+amide+halide": {
+      "count": 9,
+      "sources": {
+        "uspto": 9
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-8E1360-8CD2A9-61A827",
+          "src": "uspto",
+          "rcnt": 9,
+          "smarts": "[N;H1:1]>>[Br;H0]-[c;H0]1:[c;H1]:[c;H1]:[c;H0](-[S;H0](=[O;H0])(=[O;H0])-[N;H0:1]):[c;H1]:"
+        },
+        {
+          "tid": "RR:03-8E1360-D6C42C-9CCFF8",
+          "src": "uspto",
+          "rcnt": 8,
+          "smarts": "[N;H1:1]>>[F;H0]-[c;H0]1:[c;H1]:[c;H1]:[c;H0](-[S;H0](=[O;H0])(=[O;H0])-[N;H0:1]):[c;H1]:["
+        }
+      ]
+    },
+    "-amine->+carbonyl+oh_or_ester": {
+      "count": 9,
+      "sources": {
+        "uspto": 9
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-22CC22-797A98-86881A",
+          "src": "uspto",
+          "rcnt": 3,
+          "smarts": "[N;H2:1]-[c;H0:2](:[c;H1:3]:[c;H1:4]):[c;H1:5]:[c;H0:6]>>[C;H3]-[C;H2]-[O;H0]-[C;H0](=[O;H"
+        },
+        {
+          "tid": "RR:03-71D873-D6D417-B36DCD",
+          "src": "uspto",
+          "rcnt": 3,
+          "smarts": "[N;H2:1]-[c;H0:2]>>[C;H3]-[C;H2]-[O;H0]-[C;H0](=[O;H0])-[c;H0]1:[c;H1]:[c;H0](-[c;H0]2:[c;"
+        }
+      ]
+    },
+    "rearr:amide+oh_or_ester": {
+      "count": 8,
+      "sources": {
+        "rhea": 1,
+        "metanetx": 7
+      },
+      "top_ecs": [
+        "1.14.12.23",
+        "1.14.12.24",
+        "1.14.12",
+        "3.1.3"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-2DC175-6422B0-5F082C",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:21664",
+          "eq": "4-nitrophenyl phosphate + H2O = 4-nitrophenol + phosphate + H(+)"
+        },
+        {
+          "tid": "RR:03-4DF674-2F2DE2-EE5762",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[c;H1:1]:[c;H1:2]:[c;H0:3](-[N;H0;+1:4](=[O;H0:5])-[O;H0:6]):[c;H1:7]>>[N;H0;+0:4](=[O;H0:"
+        },
+        {
+          "tid": "RR:03-AB102C-2F2DE2-4AB87C",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[c;H1:1]:[c;H0:2](-[N;H0;+1:3](=[O;H0:4])-[O;H0:5]):[c;H1:6]:[c;H0:7]>>[N;H0;+0:3](=[O;H0:"
+        }
+      ]
+    },
+    "-halide->+amide+oh_or_ester": {
+      "count": 8,
+      "sources": {
+        "uspto": 8
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-C9C5E3-AB7079-BEF1B3",
+          "src": "uspto",
+          "rcnt": 8,
+          "smarts": "[Br;H0]-[c;H0:1]>>[O;H0;-1]-[N;H0;+1](=[O;H0])-[c;H0]1:[c;H1]:[c;H1]:[c;H1]:[c;H0](-[c;H0:"
+        },
+        {
+          "tid": "RR:03-EAD243-2F74EB-A354AE",
+          "src": "uspto",
+          "rcnt": 4,
+          "smarts": "[Br;H0]-[c;H0:1](:[c;H1:2]):[c;H1:3]>>[O;H0;-1]-[N;H0;+1](=[O;H0])-[c;H0]1:[c;H1]:[c;H1]:["
+        }
+      ]
+    },
+    "-alkene->+amine+halide": {
+      "count": 8,
+      "sources": {
+        "uspto": 8
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-43A6F8-53CCF8-A37903",
+          "src": "uspto",
+          "rcnt": 3,
+          "smarts": "[C;H2:1]-[N;H0:2]=[C;H0:3]=[O;H0:4]>>[C;H3]-[O;H0]-[C;H0](=[O;H0])-[C;H1](-[C;H3])-[c;H0]1"
+        },
+        {
+          "tid": "RR:03-A480A3-71F83E-162FB6",
+          "src": "uspto",
+          "rcnt": 3,
+          "smarts": "[C;H2:1]-[C;H2:2]-[N;H0:3]=[C;H0:4]=[O;H0:5]>>[C;H3]-[O;H0]-[C;H0](=[O;H0])-[C;H1](-[C;H3]"
+        }
+      ]
+    },
+    "-oh_or_ester->+alkene+amine": {
+      "count": 7,
+      "sources": {
+        "rhea": 2,
+        "metanetx": 3,
+        "uspto": 2
+      },
+      "top_ecs": [
+        "3.5.99.5",
+        "3.5.2.18",
+        "4.4.1.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-28ED39-CB987A-ED7DC6",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:51916",
+          "eq": "(2S)-2-amino-3-butenoate + H2O = 2-oxobutanoate + NH4(+)"
+        },
+        {
+          "tid": "RR:03-41E728-CD811A-DF35D2",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "([C;H0:1]-[O;H1:2].[C;H1:3]-[C;H1:4]=[O;H0:5])>>[N;H1](-[C;H0:1])-[C;H1:4]=[C;H0:3].[O;H2:"
+        },
+        {
+          "tid": "RR:03-A81700-ADE39B-2B68BE",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H0:1](-[C;H2:2]-[C;H1:3])(-[C;H0:4])=[O;H0:5]>>[N;H2]-[C;H0:1](=[C;H1:2]-[C;H1:3])-[C;H"
+        },
+        {
+          "tid": "RR:03-BF7F4A-4958A8-25E78A",
+          "src": "uspto",
+          "rcnt": 6,
+          "smarts": "[O;H1]-[C;H0:1]>>[C;H2]=[C;H1]-[C;H2]-[N;H1]-[C;H0:1]"
+        }
+      ]
+    },
+    "->+amine+carbonyl": {
+      "count": 6,
+      "sources": {
+        "rhea": 2,
+        "metanetx": 4
+      },
+      "top_ecs": [
+        "2.8.2.24",
+        "2.8.2",
+        "1.14.13",
+        "2.8.2.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-B86649-5051D3-4B87CD",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:20281",
+          "eq": "(Z)-desulfoglucotropeolin + 3'-phosphoadenylyl sulfate = (Z)-glucotropeolin + adenosine 3',5'-bisphosphate + H(+)"
+        },
+        {
+          "tid": "RR:03-BA2595-8B7397-998FA9",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:69068",
+          "eq": "2 N(delta)-hydroxy-N(omega)-methyl-N(omega)-nitroso-L-citrulline + AH2 = 2 N(delta)-hydroxy-N(omega)-methyl-L-citrulline + 2 nitric oxide + A"
+        },
+        {
+          "tid": "RR:03-7D4978-1E50F6-126F19",
+          "src": "metanetx",
+          "rcnt": 11,
+          "smarts": "[N;H0:1]-[O;H0:2]-[S;H0:3](=[O;H0:4])(=[O;H0:5])-[O;H1:6]>>[N;H0:1]-[O;H1:2].[N;H2]-[c;H0]"
+        },
+        {
+          "tid": "RR:03-0389D4-1E50F6-30293E",
+          "src": "metanetx",
+          "rcnt": 5,
+          "smarts": "[S;H0:1](=[O;H0:2])(=[O;H0:3])(-[O;H1:4])-[O;H0:5]-[N;H0:6]>>[N;H0:6]-[O;H1:5].[N;H2]-[c;H"
+        }
+      ]
+    },
+    "-alkene+amide->+halide": {
+      "count": 6,
+      "sources": {
+        "rhea": 3,
+        "metanetx": 3
+      },
+      "top_ecs": [
+        "1.21.98.2",
+        "1.21.3.9"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-1C1ADA-09F39D-F8EEF8",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[N;H1:1]=[C;H0:2](-[C;H0:3](=[O;H0:4])-[O;H1:5])-[C;H2:6]-[c;H0:7](:[c;H1:8]):[c;H0:9]>>[C"
+        },
+        {
+          "tid": "RR:03-74B40E-8C1519-F56DC5",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[N;H1:1]=[C;H0:2](-[C;H2:3]-[c;H0:4]1:[c;H1:5]:[n;H1:6]:[c;H0:7]:[c;H0:8]:1:[c;H1:9])-[C;H"
+        },
+        {
+          "tid": "RR:03-C70447-09F39D-54C461",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[N;H1:1]=[C;H0:2](-[C;H2:3]-[c;H0:4](:[c;H1:5]):[c;H0:6])-[C;H0:7](=[O;H0:8])-[O;H1:9]>>[C"
+        }
+      ]
+    },
+    "-amine->+carbonyl": {
+      "count": 6,
+      "sources": {
+        "rhea": 2,
+        "metanetx": 3,
+        "uspto": 1
+      },
+      "top_ecs": [
+        "1.14.19.52",
+        "2.3.1.230",
+        "3.2.1.18"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-656C99-DE66BC-579F33",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[C;H0:1](-[O;H1:2])-[C;H1:3](-[N;H2:4])-[C;H2:5]-[S;H0:6]-[C;H1:7]-[C;H0:8]>>[C;H0:1]=[O;H"
+        },
+        {
+          "tid": "RR:03-A884D3-C8CC2D-8520C3",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:62676",
+          "eq": "5-amino-1-(5-phospho-D-ribosyl)imidazole-4-thiocarboxamide + 10-formyldihydrofolate = 6-thio-IMP + 7,8-dihydrofolate + H2O"
+        },
+        {
+          "tid": "RR:03-D106E9-6733BF-D6F051",
+          "src": "metanetx",
+          "rcnt": 4,
+          "smarts": "[C;H0:1]-[C;H1:2]-[S;H0:3]-[C;H2:4]-[C;H1:5](-[N;H2:6])-[C;H0:7]-[O;H1:8]>>[C;H0:7]=[O;H0:"
+        },
+        {
+          "tid": "RR:03-75751D-61A859-A1311C",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H0:1](-[O;H1:2])-[C;H2:3]-[C;H0:4]-[c;H0:5]:[c;H0:6]-[N;H2:7]>>[C;H0:1]=[O;H0:2].[C;H3]"
+        }
+      ]
+    },
+    "-amide+oh_or_ester->+alkene": {
+      "count": 6,
+      "sources": {
+        "rhea": 2,
+        "metanetx": 4
+      },
+      "top_ecs": [
+        "3.5.3.13",
+        "3.5.3.5",
+        "1.5.1.55",
+        "3.5.3"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-9031A8-850236-8F534B",
+          "src": "rhea",
+          "rcnt": 1,
+          "rhea": "RHEA:79567",
+          "eq": "guanidine + H2O = urea + NH4(+)"
+        },
+        {
+          "tid": "RR:03-3A84E0-5D6F96-985093",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[N;H2:1]-[C;H1:2](-[C;H2:3]-[C;H1:4]=[O;H0:5])-[C;H0:6]>>[N;H1]=[C;H0](-[N;H2])-[N;H1]-[C;"
+        },
+        {
+          "tid": "RR:03-8397ED-AA381C-F5CE1A",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H1:1](-[N;H1:2]-[C;H1:3](-[C;H2:4])-[C;H0:5])=[O;H0:6]>>[N;H1]=[C;H1:1]-[N;H1:2]-[C;H1:"
+        },
+        {
+          "tid": "RR:03-B3E55D-49123F-9BD2F8",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H1:1](-[N;H1:2])=[O;H0:3]>>[N;H1]=[C;H1:1]-[N;H1:2].[O;H2:3]"
+        }
+      ]
+    },
+    "-alkene+amine->+halide+oh_or_ester": {
+      "count": 4,
+      "sources": {
+        "rhea": 2,
+        "metanetx": 1,
+        "uspto": 1
+      },
+      "top_ecs": [
+        "1.21.98.2",
+        "1.21.3.9"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-2DF0CE-4FA4F8-883CBD",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[N;H1:1]=[C;H0:2](-[C;H0:3])-[C;H2:4]-[c;H0:5]>>[Cl;H0]-[c;H0]1:[c;H1]:[c;H1]:[c;H1]:[c;H0"
+        },
+        {
+          "tid": "RR:03-8D2CEA-4D0181-48136E",
+          "src": "rhea",
+          "rcnt": 1,
+          "smarts": "[N;H1:1]=[C;H0:2]-[C;H2:3]>>[Cl;H0]-[c;H0]1:[c;H1]:[c;H1]:[c;H1]:[c;H0]2:[c;H0](-[c;H0]3:["
+        },
+        {
+          "tid": "RR:03-5D5823-4FA4F8-9CB8F1",
+          "src": "metanetx",
+          "rcnt": 3,
+          "smarts": "[N;H1:1]=[C;H0:2](-[C;H2:3]-[c;H0:4])-[C;H0:5]>>[Cl;H0]-[c;H0]1:[c;H1]:[c;H1]:[c;H1]:[c;H0"
+        },
+        {
+          "tid": "RR:03-31C208-6D1936-517059",
+          "src": "uspto",
+          "rcnt": 2,
+          "smarts": "[S;H0:1]=[C;H0:2]-[N;H2:3]>>[C;H3]-[n;H0]1:[c;H0](=[O;H0]):[c;H0](-[c;H0]2:[c;H1]:[c;H1]:["
+        }
+      ]
+    },
+    "-carbonyl+oh_or_ester->+halide": {
+      "count": 4,
+      "sources": {
+        "metanetx": 3,
+        "uspto": 1
+      },
+      "top_ecs": [
+        "3.8.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-96F500-265557-0583A8",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H0:1]-[C;H0:2](=[O;H0:3])-[O;H1:4]>>[Cl;H0]-[C;H0:2](-[Cl;H0])(-[Cl;H0])-[C;H0:1].[O;H2"
+        },
+        {
+          "tid": "RR:03-EB3931-5A0DEB-103815",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H0:1]=[O;H0:2]>>[Cl;H0]-[C;H0:1]-[Cl;H0].[O;H2:2]"
+        },
+        {
+          "tid": "RR:03-220389-6E3593-62C931",
+          "src": "uspto",
+          "rcnt": 2,
+          "smarts": "[C;H3]-[S;H0](=[O;H0])(=[O;H0])-[O;H0]-[C;H2:1]>>[F;H0]-[c;H0]1:[c;H1]:[c;H1]:[c;H0]2:[c;H"
+        }
+      ]
+    },
+    "-alkene+amine->+amide+halide": {
+      "count": 4,
+      "sources": {
+        "uspto": 4
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-2C2D91-BB5310-195E77",
+          "src": "uspto",
+          "rcnt": 4,
+          "smarts": "[O;H0:1]=[C;H0:2](-[c;H0:3])-[N;H0:4]1-[C;H2:5]-[C;H2:6]-[C;H1:7](-[N;H1:8]-[C;H2:9]-[c;H0"
+        },
+        {
+          "tid": "RR:03-123EB5-58335F-C22BCF",
+          "src": "uspto",
+          "rcnt": 2,
+          "smarts": "[O;H0:1]=[C;H0:2](-[c;H0:3])-[C;H1:4]1-[C;H2:5]-[C;H2:6]-[N;H1:7]-[C;H2:8]-[C;H2:9]-1>>[F;"
+        }
+      ]
+    },
+    "-alkene+amine->+halide": {
+      "count": 4,
+      "sources": {
+        "uspto": 4
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-31C208-502A10-803472",
+          "src": "uspto",
+          "rcnt": 4,
+          "smarts": "[S;H0:1]=[C;H0:2]-[N;H2:3]>>[Cl;H0]-[C;H2]-[c;H0]1:[c;H1]:[s;H0:1]:[c;H0:2]:[n;H0:3]:1"
+        },
+        {
+          "tid": "RR:03-86656B-B30F3C-C2AE42",
+          "src": "uspto",
+          "rcnt": 4,
+          "smarts": "[S;H0:1]=[C;H0:2](-[c;H0:3])-[N;H2:4]>>[Cl;H0]-[C;H2]-[c;H0]1:[c;H1]:[s;H0:1]:[c;H0:2](-[c"
+        }
+      ]
+    },
+    "-oh_or_ester->+alkene": {
+      "count": 3,
+      "sources": {
+        "rhea": 1,
+        "metanetx": 2
+      },
+      "top_ecs": [
+        "1.17.99.11",
+        "1.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-1E589A-933EC0-8A2E65",
+          "src": "rhea",
+          "rcnt": 2,
+          "rhea": "RHEA:65860",
+          "eq": "Delta(1)-dihydrotestosterone + A + H2O = 17beta-hydroxyandrostan-1,3-dione + AH2"
+        },
+        {
+          "tid": "RR:03-D31F01-933EC0-46DF93",
+          "src": "metanetx",
+          "rcnt": 2,
+          "smarts": "[C;H0:1](-[C;H2:2])=[O;H0:3]>>[C;H1:1]=[C;H1:2].[O;H2:3]"
+        },
+        {
+          "tid": "RR:03-D31F01-933EC0-94AE78",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H0:1](-[C;H1;-1:2])=[O;H0:3]>>[C;H1:1]=[C;H1;+0:2].[O;H2:3]"
+        }
+      ]
+    },
+    "-amine->+alkene+halide": {
+      "count": 3,
+      "sources": {
+        "uspto": 3
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-04F686-7DBF83-88F98B",
+          "src": "uspto",
+          "rcnt": 2,
+          "smarts": "[C;H3:1]-[N;H1:2]-[C;H2:3]-[C;H2:4]-[C;H2:5]-[C;H2:6]-[S;H0:7](=[O;H0:8])(=[O;H0:9])-[C;H2"
+        },
+        {
+          "tid": "RR:03-23A1B5-469298-D3F00E",
+          "src": "uspto",
+          "rcnt": 2,
+          "smarts": "[C;H0:1]1=[N;H0:2]-[N;H0:3](-[C;H1:4]2-[C;H2:5]-[C;H2:6]-[N;H1:7]-[C;H2:8]-[C;H2:9]-2)-[C;"
+        }
+      ]
+    },
+    "-oh_or_ester->+alkene+halide": {
+      "count": 2,
+      "sources": {
+        "metanetx": 2
+      },
+      "top_ecs": [
+        "3.8.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-28ED39-92B3AC-2DD554",
+          "src": "metanetx",
+          "rcnt": 4,
+          "smarts": "[C;H0:1]-[C;H2:2]-[C;H1:3]=[O;H0:4]>>[Cl;H0]-[C;H1:3]=[C;H1:2]-[C;H0:1].[O;H2:4]"
+        },
+        {
+          "tid": "RR:03-28ED39-310612-B9C833",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H0:1]-[C;H2:2]-[C;H1:3]=[O;H0:4]>>[Br;H0]-[C;H1:3]=[C;H1:2]-[C;H0:1].[O;H2:4]"
+        }
+      ]
+    },
+    "-alkene+carbonyl->+amine+oh_or_ester": {
+      "count": 2,
+      "sources": {
+        "metanetx": 1,
+        "uspto": 1
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-8D2CEA-041FE2-2F2E53",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H0:1]=[C;H0:2]-[C;H1:3]>>[O;H1]-[C;H0:3]-[C;H1:2]-[N;H1:1]"
+        },
+        {
+          "tid": "RR:03-88A45C-ED0568-9DEC41",
+          "src": "uspto",
+          "rcnt": 2,
+          "smarts": "[N;H0:1]=[C;H0:2]>>[C;H3]-[O;H0]-[c;H0]1:[c;H1]:[c;H0](-[O;H0]-[C;H3]):[n;H0]:[c;H0](-[N;H"
+        }
+      ]
+    },
+    "-amide+halide->+alkene+amine": {
+      "count": 2,
+      "sources": {
+        "uspto": 2
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-BB5310-2C2D91-7DBA33",
+          "src": "uspto",
+          "rcnt": 4,
+          "smarts": "[F;H0]-[C;H0](-[F;H0])(-[F;H0])-[C;H0](=[O;H0])-[N;H0:1](-[C;H1:2]1-[C;H2:3]-[C;H2:4]-[N;H"
+        }
+      ]
+    },
+    "-alkene+carbonyl->+halide+oh_or_ester": {
+      "count": 2,
+      "sources": {
+        "uspto": 2
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-0103AB-732DED-FB2B7C",
+          "src": "uspto",
+          "rcnt": 3,
+          "smarts": "[N;H0:1]=[C;H0:2](-[c;H0:3](:[c;H1:4]):[c;H1:5])-[C;H2:6]>>[C;H3]-[C;H0]1(-[C;H3])-[O;H0]-"
+        },
+        {
+          "tid": "RR:03-0B7589-990FA9-11BC10",
+          "src": "uspto",
+          "rcnt": 3,
+          "smarts": "[N;H0:1]1-[N;H0:2]=[C;H0:3](-[c;H0:4](:[c;H1:5]:[c;H1:6]):[c;H1:7]:[c;H0:8])-[C;H2:9]-[C;H"
+        }
+      ]
+    },
+    "-amide+halide->+alkene": {
+      "count": 2,
+      "sources": {
+        "uspto": 2
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-147E32-58EEDD-DBE1DE",
+          "src": "uspto",
+          "rcnt": 2,
+          "smarts": "[Cl;H0]-[C;H2:1]-[C;H0:2](=[O;H0:3])-[N;H1:4]-[c;H0:5]:[c;H0:6](-[O;H1:7]):[c;H1:8]>>[O;H0"
+        },
+        {
+          "tid": "RR:03-5504EA-48B996-2F101E",
+          "src": "uspto",
+          "rcnt": 2,
+          "smarts": "[Cl;H0]-[C;H2:1]-[C;H2:2]-[N;H1:3]-[C;H0:4](=[O;H0:5])-[N;H1:6]-[c;H0:7](:[c;H1:8]):[c;H1:"
+        }
+      ]
+    },
+    "-carbonyl+oh_or_ester->+amine+halide": {
+      "count": 1,
+      "sources": {
+        "metanetx": 1
+      },
+      "top_ecs": [
+        "4.4.1.13"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-952DE9-966B3A-E4FAB6",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[C;H0:1](-[C;H3:2])(-[C;H0:3])=[O;H0:4]>>[Cl;H0]-[c;H0]1:[c;H1]:[c;H0](-[S;H0]-[C;H2:2]-[C"
+        }
+      ]
+    },
+    "-amine+oh_or_ester->+alkene+carbonyl": {
+      "count": 1,
+      "sources": {
+        "metanetx": 1
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-EB65B0-895310-0C9C5F",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[N;H1:1]-[C;H1:2]-[C;H0:3]-[O;H1:4]>>[N;H0:1]=[C;H0:2]-[C;H1:3].[O;H2:4]"
+        }
+      ]
+    },
+    "-amide->+alkene+halide": {
+      "count": 1,
+      "sources": {
+        "metanetx": 1
+      },
+      "top_ecs": [
+        "1.17.4.1"
+      ],
+      "examples": [
+        {
+          "tid": "RR:03-6A9EFB-DAFD40-38549B",
+          "src": "metanetx",
+          "rcnt": 1,
+          "smarts": "[O;H0]=[P;H0](-[O;H1])(-[O;H1])-[O;H0]-[P;H0](=[O;H0])(-[O;H1])-[O;H0]-[C;H2:1]-[C;H1:2]1-"
+        }
+      ]
+    },
+    "-halide+oh_or_ester->": {
+      "count": 1,
+      "sources": {
+        "uspto": 1
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-FD5371-E26E04-27CF7C",
+          "src": "uspto",
+          "rcnt": 7,
+          "smarts": "[Cl;H0]-[C;H0](-[Cl;H0])(-[Cl;H0])-[C;H2]-[O;H0]-[C;H0:1]>>[C;H2]1-[C;H2]-[N;H0](-[C;H0:1]"
+        }
+      ]
+    },
+    "-halide+oh_or_ester->+alkene": {
+      "count": 1,
+      "sources": {
+        "uspto": 1
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-C964FE-5A170E-663022",
+          "src": "uspto",
+          "rcnt": 6,
+          "smarts": "[F;H0]-[C;H0](-[F;H0])(-[F;H0])-[S;H0](=[O;H0])(=[O;H0])-[O;H0]-[c;H0:1]>>[C;H2]=[C;H1]-[c"
+        }
+      ]
+    },
+    "-amide+amine->+halide": {
+      "count": 1,
+      "sources": {
+        "uspto": 1
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-0A7747-25B0AF-69B7EE",
+          "src": "uspto",
+          "rcnt": 2,
+          "smarts": "[N;H2]-[c;H0:1]1:[s;H0:2]:[c;H1:3]:[c;H0:4](-[C;H0:5](-[O;H0:6])=[O;H0:7]):[n;H0:8]:1>>[I;"
+        }
+      ]
+    },
+    "-amide+oh_or_ester->+alkene+amine": {
+      "count": 1,
+      "sources": {
+        "uspto": 1
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-256157-A0B5A6-3F12F6",
+          "src": "uspto",
+          "rcnt": 2,
+          "smarts": "[O;H0;-1]-[N;H0;+1:1](=[O;H0])-[c;H0:2]1:[c;H1:3]:[c;H1:4]:[c;H0:5](-[C;H0:6](=[N;H0:7])-["
+        }
+      ]
+    },
+    "-halide->+amine+carbonyl": {
+      "count": 1,
+      "sources": {
+        "uspto": 1
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-565896-B05881-8C0664",
+          "src": "uspto",
+          "rcnt": 2,
+          "smarts": "[F;H0]-[c;H0:1]1:[c;H1:2]:[c;H1:3]:[c;H0:4]:[c;H1:5]:[c;H0:6]:1-[N;H0:7](=[O;H0:8])-[O;H0:"
+        }
+      ]
+    },
+    "-carbonyl->+amide+amine": {
+      "count": 1,
+      "sources": {
+        "uspto": 1
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-6DB79C-51EAC0-DEEA5D",
+          "src": "uspto",
+          "rcnt": 2,
+          "smarts": "[Cl;H0]-[S;H0:1](-[c;H0:2])(=[O;H0:3])=[O;H0:4]>>[F;H0]-[c;H0]1:[c;H1]:[c;H0](-[I;H0]):[c;"
+        }
+      ]
+    },
+    "-amide->+halide": {
+      "count": 1,
+      "sources": {
+        "uspto": 1
+      },
+      "top_ecs": [],
+      "examples": [
+        {
+          "tid": "RR:03-84C9A4-C3CED7-D2093D",
+          "src": "uspto",
+          "rcnt": 2,
+          "smarts": "[O;H0:1]-[C;H0:2](=[O;H0:3])-[c;H0:4]1:[c;H1:5]:[c;H0:6]2:[c;H1:7]:[c;H0:8](-[C;H2:9]-[N;H"
+        }
+      ]
+    }
+  }
+}

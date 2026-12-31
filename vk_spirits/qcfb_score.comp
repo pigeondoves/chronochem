@@ -1,0 +1,47 @@
+#version 450
+layout(local_size_x = 256, local_size_y = 1, local_size_z = 1) in;
+
+layout(std430, binding = 0) readonly buffer BaseBuf { uint B_u32[]; };
+layout(std430, binding = 1) readonly buffer PhiBuf  { uint P_u32[]; };
+layout(std430, binding = 2) readonly buffer QBuf    { float Q[]; };
+layout(std430, binding = 3) writeonly buffer OutBuf { float scores[]; };
+
+layout(push_constant) uniform PC {
+    uint N;
+    uint d_pairs;
+    uint spirit_id;
+    uint q_stride;
+} pc;
+
+void main() {
+    uint idx = gl_GlobalInvocationID.x;
+    if (idx >= pc.N) return;
+
+    uint base_off = idx * pc.d_pairs;
+    uint q_off = pc.spirit_id * pc.q_stride;
+    uint d_base = pc.d_pairs * 2u;
+
+    float s1 = 0.0;
+    float s2 = 0.0;
+    for (uint k = 0u; k < pc.d_pairs; ++k) {
+        vec2 v = unpackHalf2x16(B_u32[base_off + k]);
+        uint j = k * 2u;
+        float ds0 = v.x - Q[q_off + j];
+        float ds1 = v.y - Q[q_off + j + 1u];
+        s1 += ds0 * ds0 + ds1 * ds1;
+        float dd0 = v.x - Q[q_off + d_base + j];
+        float dd1 = v.y - Q[q_off + d_base + j + 1u];
+        s2 += dd0 * dd0 + dd1 * dd1;
+    }
+
+    vec2 ph2 = unpackHalf2x16(P_u32[idx >> 1u]);
+    float phi_x = ((idx & 1u) == 0u) ? ph2.x : ph2.y;
+
+    float ps = Q[q_off + 2u * d_base + 0u];
+    float pd = Q[q_off + 2u * d_base + 1u];
+    float sb = Q[q_off + 2u * d_base + 2u];
+    float sh = Q[q_off + 2u * d_base + 3u];
+
+    float hinge = max(0.0, ps - phi_x) + max(0.0, phi_x - pd);
+    scores[pc.spirit_id * pc.N + idx] = sb * (sqrt(s1) + sqrt(s2)) + sh * hinge;
+}

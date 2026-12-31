@@ -1,0 +1,73 @@
+#version 450
+layout(local_size_x = 64, local_size_y = 1, local_size_z = 1) in;
+
+layout(std430, binding = 0) readonly buffer BaseBuf   { uint B_u32[]; };
+layout(std430, binding = 1) readonly buffer FiberBuf  { uint F_u32[]; };
+layout(std430, binding = 2) readonly buffer WgBuf     { float Wg[]; };
+layout(std430, binding = 3) readonly buffer TmpSrcBuf { float tmp_src[]; };
+layout(std430, binding = 4) readonly buffer QBuf      { float Q[]; };
+layout(std430, binding = 5) readonly buffer CandBuf   { uint cand[]; };
+layout(std430, binding = 6) writeonly buffer OutBuf   { float dG_out[]; };
+
+layout(push_constant) uniform PC {
+    uint start_m;
+    uint count_m;
+} pc;
+
+shared float s_db1[128];
+shared float s_db2[128];
+shared float s_fx[64];
+shared float s_e1[64];
+shared float s_e2[64];
+
+void main() {
+    uint m_local = gl_WorkGroupID.x;
+    if (m_local >= pc.count_m) return;
+    uint m = pc.start_m + m_local;
+    uint o = gl_LocalInvocationID.x; // 0..63
+    uint idx = cand[m];
+
+    // Cooperatively load db1, db2 (128 floats = 64 half2 pairs) and fx (64 floats = 32 half2 pairs)
+    vec2 bv = unpackHalf2x16(B_u32[idx * 64u + o]);
+    uint i0 = o * 2u;
+    s_db1[i0]      = bv.x - Q[i0];
+    s_db1[i0 + 1u] = bv.y - Q[i0 + 1u];
+    s_db2[i0]      = Q[128u + i0] - bv.x;
+    s_db2[i0 + 1u] = Q[128u + i0 + 1u] - bv.y;
+
+    if (o < 32u) {
+        vec2 fv = unpackHalf2x16(F_u32[idx * 32u + o]);
+        s_fx[o * 2u]      = fv.x;
+        s_fx[o * 2u + 1u] = fv.y;
+    }
+    barrier();
+
+    float g1 = Q[384u + o];
+    float g2 = Q[384u + o];
+    uint t_base = o * 128u;
+    uint w_base = o * 8192u;
+    for (uint i = 0u; i < 128u; ++i) {
+        g1 += s_db1[i] * tmp_src[t_base + i];
+        uint wi = w_base + i * 64u;
+        float acc = 0.0;
+        for (uint j = 0u; j < 64u; ++j) {
+            acc += Wg[wi + j] * s_fx[j];
+        }
+        g2 += s_db2[i] * acc;
+    }
+    float e1 = (s_fx[o] - Q[256u + o]) - 0.1 * g1;
+    float e2 = (Q[320u + o] - s_fx[o]) - 0.1 * g2;
+    s_e1[o] = e1 * e1;
+    s_e2[o] = e2 * e2;
+    barrier();
+
+    if (o == 0u) {
+        float sum1 = 0.0;
+        float sum2 = 0.0;
+        for (uint k = 0u; k < 64u; ++k) {
+            sum1 += s_e1[k];
+            sum2 += s_e2[k];
+        }
+        dG_out[m] = sqrt(sum1) + sqrt(sum2);
+    }
+}
